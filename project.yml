@@ -1,0 +1,40 @@
+name: GitHubStore
+options:
+  bundleIdPrefix: com.dlyuanfen
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  GitHubStore:
+    type: application
+    platform: iOS
+    sources:
+      - path: GitHubStore
+    info:
+      path: GitHubStore/Info.plist
+      properties:
+        CFBundleDisplayName: GitHub 商店
+        CFBundleName: GitHubStore
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIBackgroundModes:
+          - fetch
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.dlyuanfen.githubstore.refresh
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dlyuanfen.githubstore
+        PRODUCT_NAME: GitHubStore
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: NO
+        CODE_SIGNING_ALLOWED: NO
