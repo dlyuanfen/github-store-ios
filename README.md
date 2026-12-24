@@ -2,6 +2,14 @@
 
 原生 SwiftUI 的 GitHub release 浏览器，专为在 iPhone 上下载 IPA / TIPA / Gnoix 插件而做。
 
+## 牛哥的订阅源
+
+把下面这个地址添加到 AltStore / SideStore / Gnoix 等商店的源里，即可订阅牛哥自己的插件、IPA 和收藏应用：
+
+```
+https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json
+```
+
 ## 截图
 
 | 发现 | 关注 | 搜索 | 下载 |
