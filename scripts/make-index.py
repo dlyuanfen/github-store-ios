@@ -192,9 +192,14 @@ for repo, name, plugin, bundle in OWN:
     tag, urls = latest_assets(repo)
     version = tag.lstrip("v")
     changelog = ""
+    plugin_sha = {}
     if plugin:
         try:
-            changelog = get_json(f"https://raw.githubusercontent.com/{repo}/main/update.json").get("changelog") or ""
+            upd = get_json(f"https://raw.githubusercontent.com/{repo}/main/update.json")
+            changelog = upd.get("changelog") or ""
+            # 1.6.5：插件 sha 从 update.json 取，空 sha 会让插件源客户端不显示该插件
+            if upd.get("downloadURL") and upd.get("sha256"):
+                plugin_sha[upd["downloadURL"]] = upd["sha256"]
         except Exception:
             pass
     for url in urls:
@@ -203,7 +208,7 @@ for repo, name, plugin, bundle in OWN:
             size, date = head(url)
             plugins.append({"id": plugin[0], "name": name, "filename": fn, "version": version,
                             "apiVersion": 1, "entryClass": plugin[1], "fileSize": size,
-                            "sha256": old_sha.get(url), "downloadURL": url,
+                            "sha256": plugin_sha.get(url) or old_sha.get(url), "downloadURL": url,
                             "updatedAt": date, "changelog": changelog})
             print(f"  插件 {name} {version}")
         elif fn.endswith(".ipa") and bundle:
