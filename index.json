@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-24T22:38:36+08:00",
+  "updatedAt": "2026-12-24T22:41:23+08:00",
   "apps": [
     {
       "name": "imusic",
@@ -694,6 +694,77 @@
       "versionDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n- **Unified In-Bundle `Light / Dark` State Trees** *(Special thanks to [@skyblue-girl](https://github.com/skyblue-girl) in [#10](https://github.com/Kianuni/Camlo/issues/10) for the on-device investigation and reference patch)*: Because `PosterBoard / CollectionsPoster` drives appearance inside a single `.ca` set rather than swapping to a separate `7401` bundle on the Lock Screen, `LayeredAnimation` Day and Night layer trees are now compiled together inside `7400.WWDC_2022_*` using native `<Stage> Light` / `<Stage> Dark` states (automatically zeroing hidden `CAEmitterLayer` `birthRate` to save battery).\n- **Clean Mutual Exclusion with 3D Gyroscope (`ParameterizedCA`)**: Since `ParameterizedCA` `<wallpaperPropertyGroups>` only interpolates `v_sleep` / `v_lock` / `v_home` without an appearance axis, Studio now cleanly toggles between Day/Night (`LayeredAnimation`) and 3D Gyro (`ParameterizedCA`) with inline guidance and drops unused duplicate dark `.ca` bundles.\n- **Studio Swap Fix & 120Hz Stage / X-Ray Upgrade**: Swapping Lock and Unlock media in Slide-to-Morph Studio now swaps paired Night images and Night cutouts in lockstep; `LiveCAPreviewView` animates `Light ↔ Dark` states seamlessly in-memory at 120Hz, and X-Ray reports `Light` / `Dark` state coverage.\n\n---\n\n### Install & Checksum / 下载安装与校验\n- **SideStore / AltStore / Feather Source / 官方软件源**：`https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json`\n- **IPA Asset / 安装包**：`Camlo_v1.3.5_Bilingual.ipa` (`9,566,762` bytes; preserve `App Group` entitlements when signing for direct on-device apply)\n- **SHA-256**：`69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d`\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
       "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
       "size": 9566762
+    },
+    {
+      "name": "香色闺阁",
+      "bundleIdentifier": "com.appbox.StandarReader",
+      "developerName": "香色闺阁",
+      "subtitle": "小说阅读器",
+      "localizedDescription": "香色闺阁 2.56.1，牛哥收藏托管。",
+      "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.png",
+      "tintColor": "0A84FF",
+      "category": "books",
+      "version": "2.56.1",
+      "versionDate": "2026-12-24T14:40:00Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.ipa",
+      "size": 2256340,
+      "sha256": "fa8ae345442d1700724ebdf5c543fd62306eca366282fc0445db463f21ea7bcd",
+      "versions": [
+        {
+          "version": "2.56.1",
+          "buildVersion": "2.56.1",
+          "date": "2026-12-24T14:40:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.ipa",
+          "size": 2256340,
+          "sha256": "fa8ae345442d1700724ebdf5c543fd62306eca366282fc0445db463f21ea7bcd",
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "需要您的同意,才能存储图片,是否允许我们使用相册权限?",
+          "NSPhotoLibraryUsageDescription": "需要您的同意,才能读取照片用于自定义阅读背景,是否允许读取照片?"
+        }
+      }
+    },
+    {
+      "name": "源阅读",
+      "bundleIdentifier": "com.yuedu.sourceread",
+      "developerName": "源阅读",
+      "subtitle": "小说阅读器",
+      "localizedDescription": "源阅读 1.5.0（已下架），牛哥收藏托管，支持书源导入。",
+      "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.png",
+      "tintColor": "0A84FF",
+      "category": "books",
+      "version": "1.5.0",
+      "versionDate": "2026-12-24T14:40:00Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.ipa",
+      "size": 30988826,
+      "sha256": "a0943c90b26e3f75318e04e241effb03c1f1fd9023ac87bef6e9c3869138ab6a",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "132",
+          "date": "2026-12-24T14:40:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.ipa",
+          "size": 30988826,
+          "sha256": "a0943c90b26e3f75318e04e241effb03c1f1fd9023ac87bef6e9c3869138ab6a",
+          "minOSVersion": "11.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "通过二维码导入源需要用到相机权限",
+          "NSLocalNetworkUsageDescription": "启用访问本地网络设备进行投屏",
+          "NSPhotoLibraryUsageDescription": "通过二维码图片导入源需要用到相册权限"
+        }
+      }
     },
     {
       "name": "Beans Music",
@@ -5589,6 +5660,28 @@
       "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
       "updatedAt": "2026-12-12T13:40:40Z",
       "changelog": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n- **Unified In-Bundle `Light / Dark` State Trees** *(Special thanks to [@skyblue-girl](https://github.com/skyblue-girl) in [#10](https://github.com/Kianuni/Camlo/issues/10) for the on-device investigation and reference patch)*: Because `PosterBoard / CollectionsPoster` drives appearance inside a single `.ca` set rather than swapping to a separate `7401` bundle on the Lock Screen, `LayeredAnimation` Day and Night layer trees are now compiled together inside `7400.WWDC_2022_*` using native `<Stage> Light` / `<Stage> Dark` states (automatically zeroing hidden `CAEmitterLayer` `birthRate` to save battery).\n- **Clean Mutual Exclusion with 3D Gyroscope (`ParameterizedCA`)**: Since `ParameterizedCA` `<wallpaperPropertyGroups>` only interpolates `v_sleep` / `v_lock` / `v_home` without an appearance axis, Studio now cleanly toggles between Day/Night (`LayeredAnimation`) and 3D Gyro (`ParameterizedCA`) with inline guidance and drops unused duplicate dark `.ca` bundles.\n- **Studio Swap Fix & 120Hz Stage / X-Ray Upgrade**: Swapping Lock and Unlock media in Slide-to-Morph Studio now swaps paired Night images and Night cutouts in lockstep; `LiveCAPreviewView` animates `Light ↔ Dark` states seamlessly in-memory at 120Hz, and X-Ray reports `Light` / `Dark` state coverage.\n\n---\n\n### Install & Checksum / 下载安装与校验\n- **SideStore / AltStore / Feather Source / 官方软件源**：`https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json`\n- **IPA Asset / 安装包**：`Camlo_v1.3.5_Bilingual.ipa` (`9,566,762` bytes; preserve `App Group` entitlements when signing for direct on-device apply)\n- **SHA-256**：`69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d`\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions."
+    },
+    {
+      "id": "com.appbox.StandarReader",
+      "name": "香色闺阁",
+      "filename": "xiangse.ipa",
+      "version": "2.56.1",
+      "fileSize": 2256340,
+      "sha256": "fa8ae345442d1700724ebdf5c543fd62306eca366282fc0445db463f21ea7bcd",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.ipa",
+      "updatedAt": "2026-12-24T14:40:00Z",
+      "changelog": ""
+    },
+    {
+      "id": "com.yuedu.sourceread",
+      "name": "源阅读",
+      "filename": "yuanyuedu.ipa",
+      "version": "1.5.0",
+      "fileSize": 30988826,
+      "sha256": "a0943c90b26e3f75318e04e241effb03c1f1fd9023ac87bef6e9c3869138ab6a",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.ipa",
+      "updatedAt": "2026-12-24T14:40:00Z",
+      "changelog": ""
     },
     {
       "id": "com.beans.app",

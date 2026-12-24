@@ -40,6 +40,32 @@ COLLECTED = [
 ]
 # 收藏但走 AltGallery 条目（图标/版本现成）：排在收藏区、AltGallery 全量之前
 FAVORITES_ALT = ["Beans Music", "DouDuo", "GuoDuo", "i短剧", "KMusic", "Kumone"]
+# 牛哥同意托管到自己 GitHub 的闭源/下架应用：包在 github-store-ios 的
+# hosted-apps 预发布 Release（必须保持 pre-release，否则 latest 会顶掉商店 IPA）。
+# 本地包在 hosted/ 目录（不入仓，浏览器上传 Release 资产）。
+HOSTED = [
+    {"name": "香色闺阁", "bundleIdentifier": "com.appbox.StandarReader",
+     "developerName": "香色闺阁", "subtitle": "小说阅读器",
+     "localizedDescription": "香色闺阁 2.56.1，牛哥收藏托管。",
+     "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.png",
+     "tintColor": "0A84FF", "category": "books", "version": "2.56.1",
+     "buildVersion": "2.56.1", "minOSVersion": "10.0", "size": 2256340,
+     "sha256": "fa8ae345442d1700724ebdf5c543fd62306eca366282fc0445db463f21ea7bcd",
+     "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.ipa",
+     "privacy": {"NSPhotoLibraryAddUsageDescription": "需要您的同意,才能存储图片,是否允许我们使用相册权限?",
+                 "NSPhotoLibraryUsageDescription": "需要您的同意,才能读取照片用于自定义阅读背景,是否允许读取照片?"}},
+    {"name": "源阅读", "bundleIdentifier": "com.yuedu.sourceread",
+     "developerName": "源阅读", "subtitle": "小说阅读器",
+     "localizedDescription": "源阅读 1.5.0（已下架），牛哥收藏托管，支持书源导入。",
+     "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.png",
+     "tintColor": "0A84FF", "category": "books", "version": "1.5.0",
+     "buildVersion": "132", "minOSVersion": "11.0", "size": 30988826,
+     "sha256": "a0943c90b26e3f75318e04e241effb03c1f1fd9023ac87bef6e9c3869138ab6a",
+     "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.ipa",
+     "privacy": {"NSCameraUsageDescription": "通过二维码导入源需要用到相机权限",
+                 "NSLocalNetworkUsageDescription": "启用访问本地网络设备进行投屏",
+                 "NSPhotoLibraryUsageDescription": "通过二维码图片导入源需要用到相册权限"}},
+]
 ALTGALLERY_URL = "https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json"
 APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, build, 实际版本, privacy
     "dlyuanfen/imusic": ("音乐播放器", "imusic：基于 Antunes 的音乐播放器 IPA，与 Gnoix 插件同步发布。",
@@ -218,6 +244,29 @@ for repo, name, prefer, source_url in COLLECTED:
             add_ipa(repo, name, url, repo.split("/")[0])
     except Exception as e:
         print(f"  跳过 {repo}: {e}", file=sys.stderr)
+
+# 托管收藏（香色闺阁/源阅读）：排在收藏区，AltGallery 全量之前
+for h in HOSTED:
+    date = "2026-12-24T14:40:00Z"
+    apps.append({
+        "name": h["name"], "bundleIdentifier": h["bundleIdentifier"],
+        "developerName": h["developerName"], "subtitle": h["subtitle"],
+        "localizedDescription": h["localizedDescription"], "iconURL": h["iconURL"],
+        "tintColor": h["tintColor"], "category": h["category"],
+        "version": h["version"], "versionDate": date, "versionDescription": "",
+        "downloadURL": h["downloadURL"], "size": h["size"], "sha256": h["sha256"],
+        "versions": [{"version": h["version"], "buildVersion": h["buildVersion"],
+                      "date": date, "localizedDescription": "",
+                      "downloadURL": h["downloadURL"], "size": h["size"],
+                      "sha256": h["sha256"], "minOSVersion": h["minOSVersion"]}],
+        "appPermissions": {"entitlements": [], "privacy": h["privacy"]},
+    })
+    ipas.append({"id": h["bundleIdentifier"], "name": h["name"],
+                 "filename": h["downloadURL"].rsplit("/", 1)[-1],
+                 "version": h["version"], "fileSize": h["size"],
+                 "sha256": h["sha256"], "downloadURL": h["downloadURL"],
+                 "updatedAt": date, "changelog": ""})
+    print(f"  托管 {h['name']} {h['version']}")
 
 # AltGallery 全合并：收藏在前（OWN+COLLECTED+FAVORITES_ALT），其余 Alt 应用在后，按 bundle 去重
 try:
