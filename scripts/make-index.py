@@ -5,7 +5,7 @@ Gnoix/商店读 plugins/ipas，AltStore/SideStore 读 apps。
 任一仓库发新版后跑一次并推送 index.json，订阅方下拉刷新即跟上。
 不走 GitHub API（免限流）：latest 跳转 + expanded_assets 解析资产，
 bundle id/版本从 IPA 内 Info.plist 远程 range 读取（不整包下载）。"""
-import json, plistlib, re, struct, sys, urllib.request, zlib
+import json, plistlib, re, struct, sys, urllib.parse, urllib.request, zlib
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -15,7 +15,7 @@ SOURCE_URL = "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/
 
 # 牛哥自己的：repo, 显示名, 插件(id, entryClass)或None, IPA bundle或None
 OWN = [
-    ("dlyuanfen/imusic", "imusic", ("antunes", "AntunesPluginEntry"), "com.antunes.app"),
+    ("dlyuanfen/imusic", "imusic", ("antunes", "AntunesPluginEntry"), "com.dlyuanfen.imusic"),
     ("dlyuanfen/yuedu", "阅读", ("banye", "BanyePluginEntry"), "com.dlyuanfen.yuedu"),
     ("dlyuanfen/hongguo", "红果", ("hongguo", "HongguoPluginEntry"), None),
     ("dlyuanfen/github-store-ios", "GitHub 商店", None, "com.dlyuanfen.githubstore"),
@@ -79,6 +79,16 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
         "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
         "24292F", "utilities", "16.0", "1", "1.0", {}),
 }
+
+
+def png_icon(url):
+    """商店客户端不显示 webp 图标、GitHub 头像跳转也常加载失败，
+    统一经 wsrv.nl 转成直达 PNG。自己的/托管的直达 PNG 不走代理。"""
+    if not url:
+        return url
+    if url.endswith(".webp") or re.fullmatch(r"https://github\.com/[^/]+\.png", url):
+        return "https://wsrv.nl/?url=" + urllib.parse.quote(url.split("://",1)[1], safe="/") + "&output=png&w=256"
+    return url
 
 def fetch(url, headers=None):
     req = urllib.request.Request(url, headers={**UA, **(headers or {})})
@@ -275,10 +285,15 @@ except Exception as e:
     print(f"  AltGallery 拉取失败: {e}", file=sys.stderr)
     alt_apps = []
 alt_by_bundle = {a["bundleIdentifier"]: a for a in alt_apps}
-for a in apps:  # 补图标：收藏应用用 AltGallery 图标替换作者头像
-    alt = alt_by_bundle.get(a["bundleIdentifier"])
-    if alt and alt.get("iconURL"):
-        a["iconURL"] = alt["iconURL"]
+OWN_ICON_NAMES = {"imusic", "阅读", "GitHub 商店"} | {h["name"] for h in HOSTED}
+for a in apps:  # 补图标：只替换作者头像占位，自己的/托管的/官方源真实图标不覆盖
+    # （imusic 与 Antunes 同 bundle，曾被 AltGallery 上游图标覆盖）
+    if a["name"] in OWN_ICON_NAMES:
+        continue
+    if re.fullmatch(r"https://github\.com/[^/]+\.png", a.get("iconURL") or ""):
+        alt = alt_by_bundle.get(a["bundleIdentifier"])
+        if alt and alt.get("iconURL"):
+            a["iconURL"] = alt["iconURL"]
 
 def add_alt(entry):
     v = (entry.get("versions") or [{}])[0]
@@ -310,6 +325,10 @@ for entry in alt_apps:
     if entry["bundleIdentifier"] not in seen:
         seen.add(entry["bundleIdentifier"])
         add_alt(entry)
+
+for a in apps:  # webp/头像/Release资产(octet-stream)图标转 PNG，商店才能显示
+    if a["name"] not in {"imusic", "阅读", "GitHub 商店"}:
+        a["iconURL"] = png_icon(a.get("iconURL"))
 
 now = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
 out = {"name": "牛哥的插件源", "identifier": "com.dlyuanfen.source",
