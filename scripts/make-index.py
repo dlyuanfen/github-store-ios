@@ -40,6 +40,8 @@ COLLECTED = [
 ]
 # 收藏但走 AltGallery 条目（图标/版本现成）：排在收藏区、AltGallery 全量之前
 FAVORITES_ALT = ["Beans Music", "DouDuo", "GuoDuo", "i短剧", "KMusic", "Kumone"]
+# 置顶（牛哥指定 iPadn 最上，2026-12-24）：apps/ipas 都排第一
+PINNED_BUNDLES = ["app.local.iPadn"]
 # 牛哥同意托管到自己 GitHub 的闭源/下架应用：包在 github-store-ios 的
 # hosted-apps 预发布 Release（必须保持 pre-release，否则 latest 会顶掉商店 IPA）。
 # 本地包在 hosted/ 目录（不入仓，浏览器上传 Release 资产）。
@@ -316,6 +318,11 @@ for entry in alt_apps:
     if entry["bundleIdentifier"] not in seen:
         seen.add(entry["bundleIdentifier"])
         add_alt(entry)
+
+# 置顶排序：PINNED_BUNDLES 按顺序排到最前，其余保持原序
+for bundle in reversed(PINNED_BUNDLES):
+    apps.sort(key=lambda a: a["bundleIdentifier"] != bundle)
+    ipas.sort(key=lambda a: a["id"] != bundle)
 
 # 图标一律直连原始地址，不走图片代理（wsrv.nl 代理在牛哥手机商店里全灰，2026-12-24）
 
