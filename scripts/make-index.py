@@ -1,97 +1,227 @@
 #!/usr/bin/env python3
-"""生成订阅源 index.json：汇总 dlyuanfen 各仓库最新 Release 的插件与 IPA。
-用法: python3 scripts/make-index.py [输出路径，默认仓库根 index.json]
-发新版后跑一次并推送 index.json，订阅方下拉刷新即跟上。"""
-import json, sys, urllib.request
+"""生成订阅源 index.json：牛哥自己的插件/IPA + 收藏仓库的 IPA，同一链接双格式。
+Gnoix/商店读 plugins/ipas，AltStore/SideStore 读 apps。
+用法: python3 scripts/make-index.py [输出路径]
+任一仓库发新版后跑一次并推送 index.json，订阅方下拉刷新即跟上。
+不走 GitHub API（免限流）：latest 跳转 + expanded_assets 解析资产，
+bundle id/版本从 IPA 内 Info.plist 远程 range 读取（不整包下载）。"""
+import json, plistlib, re, struct, sys, urllib.request, zlib
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
-# repo, 显示名, 插件 id/entryClass（无插件填 None）, IPA bundle id（无 IPA 填 None）
-REPOS = [
-    ("imusic", "imusic", ("antunes", "AntunesPluginEntry"), "com.antunes.app"),
-    ("yuedu", "阅读", ("banye", "BanyePluginEntry"), "com.dlyuanfen.yuedu"),
-    ("hongguo", "红果", ("hongguo", "HongguoPluginEntry"), None),
-    ("github-store-ios", "GitHub 商店", None, "com.dlyuanfen.githubstore"),
-]
-
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "dlyuanfen-index"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
-
-def entry(asset, version, updated, changelog):
-    return {
-        "filename": asset["name"],
-        "version": version,
-        "fileSize": asset["size"],
-        "sha256": (asset.get("digest") or "").removeprefix("sha256:") or None,
-        "downloadURL": asset["browser_download_url"],
-        "updatedAt": updated,
-        "changelog": changelog,
-    }
-
+UA = {"User-Agent": "Mozilla/5.0 dlyuanfen-index"}
 SOURCE_URL = "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json"
-# AltStore/SideStore app 元数据：repo -> subtitle, 描述, iconURL, tintColor, category, minOS, build, 实际IPA版本(与tag不同时), privacy
-APP_META = {
-    "imusic": ("音乐播放器", "imusic：基于 Antunes 的音乐播放器 IPA，与 Gnoix 插件同步发布。",
+
+# 牛哥自己的：repo, 显示名, 插件(id, entryClass)或None, IPA bundle或None
+OWN = [
+    ("dlyuanfen/imusic", "imusic", ("antunes", "AntunesPluginEntry"), "com.antunes.app"),
+    ("dlyuanfen/yuedu", "阅读", ("banye", "BanyePluginEntry"), "com.dlyuanfen.yuedu"),
+    ("dlyuanfen/hongguo", "红果", ("hongguo", "HongguoPluginEntry"), None),
+    ("dlyuanfen/github-store-ios", "GitHub 商店", None, "com.dlyuanfen.githubstore"),
+]
+# 收藏仓库：repo, 显示名, 优先资产名(子串,None=第一个.ipa), 官方源json(有则直接合并其apps[0])
+COLLECTED = [
+    ("Wow-CaiCai/Coda", "Coda", None, "https://github.com/Wow-CaiCai/Coda/releases/latest/download/altstore.json"),
+    ("soci-art/3uFPSync-iOS", "3uFPSync", None, None),
+    ("huami1314/Facet", "Facet", None, None),
+    ("OOIUa/hongguo-ios", "红果独立版", None, "https://github.com/OOIUa/hongguo-ios/releases/latest/download/source.json"),
+    ("Anyu1014/Antunes", "Antunes", None, None),
+    ("huami1314/WCLab", "WCLab", None, None),
+    ("LiveContainer/LiveContainer", "LiveContainer", "LiveContainer.ipa", None),
+    ("Re13orn/IPA-Decrypt", "IPA-Decrypt", None, None),
+    ("hseons/WQManager", "WQManager", "WQManager-", None),
+    ("FrizzleM/SideInstaller", "SideInstaller", None, None),
+    ("oilycn/Gnoix", "Gnoix", None, None),
+    ("Sami-Wali/ryP0", "ryP0", None, None),
+    ("ResistanceTo/MiniWatts", "MiniWatts", None, "https://github.com/ResistanceTo/MiniWatts/releases/latest/download/apps.json"),
+    ("mengangs/Cloudn", "Cloudn", None, "https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json"),
+    ("Kianuni/Camlo", "Camlo", None, "https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json"),
+]
+APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, build, 实际版本, privacy
+    "dlyuanfen/imusic": ("音乐播放器", "imusic：基于 Antunes 的音乐播放器 IPA，与 Gnoix 插件同步发布。",
         "https://raw.githubusercontent.com/dlyuanfen/imusic/main/ipa/AppIcon.appiconset/AppIcon.png",
         "FF2D55", "music", "16.0", "1", "1.14.0",
         {"NSPhotoLibraryAddUsageDescription": "用于把分享的评论卡片保存到相册。"}),
-    "yuedu": ("小说阅读器", "阅读：小说阅读器 IPA，与 Gnoix 插件同步发布，支持书源、本地导入与听书。",
+    "dlyuanfen/yuedu": ("小说阅读器", "阅读：小说阅读器 IPA，与 Gnoix 插件同步发布，支持书源、本地导入与听书。",
         "https://raw.githubusercontent.com/dlyuanfen/yuedu/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
         "0A84FF", "books", "17.0", "2", None, {}),
-    "github-store-ios": ("GitHub 仓库商店", "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
+    "dlyuanfen/github-store-ios": ("GitHub 仓库商店", "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
         "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
         "24292F", "utilities", "16.0", "1", "1.0", {}),
 }
 
+def fetch(url, headers=None):
+    req = urllib.request.Request(url, headers={**UA, **(headers or {})})
+    return urllib.request.urlopen(req, timeout=60)
+
+def get_json(url):
+    with fetch(url) as r:
+        return json.load(r)
+
+def latest_assets(repo):
+    with fetch(f"https://github.com/{repo}/releases/latest") as r:
+        tag = r.geturl().rstrip("/").split("/")[-1]
+    with fetch(f"https://github.com/{repo}/releases/expanded_assets/{tag}") as r:
+        html = r.read().decode("utf-8", "ignore")
+    urls = ["https://github.com" + u for u in
+            re.findall(r'href="(/[^"]+/releases/download/[^"]+)"', html)]
+    return tag, urls
+
+def head(url):
+    req = urllib.request.Request(url, headers=UA, method="HEAD")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        size = int(r.headers.get("Content-Length") or 0)
+        lm = r.headers.get("Last-Modified")
+    date = parsedate_to_datetime(lm).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if lm else None
+    return size, date
+
+def remote_plist(url, size):
+    """range 读 zip 中央目录，取出 Payload/*.app/Info.plist 解析。失败返回 {}。"""
+    try:
+        def rng(a, b):
+            with fetch(url, {"Range": f"bytes={a}-{b}"}) as r:
+                return r.read()
+        tail = rng(max(0, size - 65557), size - 1)
+        i = tail.rfind(b"PK\x05\x06")
+        cd_size, cd_off = struct.unpack_from("<II", tail, i + 12)
+        cd = rng(cd_off, cd_off + cd_size - 1)
+        pos = 0
+        while pos < len(cd):
+            assert cd[pos:pos+4] == b"PK\x01\x02"
+            method, csize = struct.unpack_from("<H", cd, pos + 10)[0], struct.unpack_from("<I", cd, pos + 20)[0]
+            nlen, elen, clen = struct.unpack_from("<HHH", cd, pos + 28)
+            lho = struct.unpack_from("<I", cd, pos + 42)[0]
+            name = cd[pos+46:pos+46+nlen].decode()
+            if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist", name):
+                lh = rng(lho, lho + 29)
+                ln, le = struct.unpack_from("<HH", lh, 26)
+                data = rng(lho + 30 + ln + le, lho + 30 + ln + le + csize - 1)
+                if method == 8:
+                    data = zlib.decompress(data, -15)
+                return plistlib.loads(data)
+            pos += 46 + nlen + elen + clen
+    except Exception as e:
+        print(f"  plist 读取失败 {url}: {e}", file=sys.stderr)
+    return {}
+
+# 旧 index 里同 URL 的 sha256 沿用（expanded_assets 拿不到 digest）
+old_sha = {}
+out_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).parent.parent / "index.json"
+if out_path.exists():
+    try:
+        old = json.loads(out_path.read_text())
+        for sec in ("plugins", "ipas", "apps"):
+            for e in old.get(sec, []):
+                if e.get("downloadURL") and e.get("sha256"):
+                    old_sha[e["downloadURL"]] = e["sha256"]
+    except Exception:
+        pass
+
 plugins, ipas, apps = [], [], []
-for repo, name, plugin, bundle in REPOS:
-    rel = get(f"https://api.github.com/repos/dlyuanfen/{repo}/releases/latest")
-    version = rel["tag_name"].lstrip("v")
-    updated = rel["published_at"]
-    body = (rel.get("body") or "").strip().splitlines()
-    changelog = body[0] if body else ""
-    upd = {}
+
+def add_ipa(repo, name, url, developer, meta=None, app_entry=None):
+    size, date = head(url)
+    filename = url.rsplit("/", 1)[-1]
+    if app_entry:  # 官方源条目：版本/bundle/icon 以官方为准
+        ver = (app_entry.get("versions") or [{}])[0].get("version") or app_entry.get("version")
+        bundle = app_entry["bundleIdentifier"]
+        changelog = app_entry.get("versionDescription") or ""
+        apps.append(app_entry)
+    else:
+        pl = remote_plist(url, size)
+        bundle = pl.get("CFBundleIdentifier") or f"unknown.{repo.replace('/', '.').lower()}"
+        ver = pl.get("CFBundleShortVersionString")
+        changelog = ""
+        subtitle, desc, icon, tint, category, min_os, build, actual, privacy = meta or (
+            f"{repo} 收藏应用", f"{name}（{repo}），牛哥收藏，来自作者 GitHub Release。",
+            f"https://github.com/{repo.split('/')[0]}.png", "0A84FF", "utilities",
+            pl.get("MinimumOSVersion") or "16.0", pl.get("CFBundleVersion") or "1", None,
+            {k: v for k, v in pl.items() if k.startswith("NS") and k.endswith("UsageDescription")})
+        ver = actual or ver
+        apps.append({
+            "name": name, "bundleIdentifier": bundle, "developerName": developer,
+            "subtitle": subtitle, "localizedDescription": desc, "iconURL": icon,
+            "tintColor": tint, "category": category,
+            "version": ver, "versionDate": date, "versionDescription": changelog,
+            "downloadURL": url, "size": size, "sha256": old_sha.get(url),
+            "versions": [{"version": ver, "buildVersion": str(build), "date": date,
+                          "localizedDescription": changelog, "downloadURL": url,
+                          "size": size, "sha256": old_sha.get(url), "minOSVersion": min_os}],
+            "appPermissions": {"entitlements": [], "privacy": privacy},
+        })
+    ipas.append({"id": bundle, "name": name, "filename": filename, "version": ver,
+                 "fileSize": size, "sha256": old_sha.get(url), "downloadURL": url,
+                 "updatedAt": date, "changelog": changelog})
+    print(f"  {name} {ver} {size}B")
+
+for repo, name, plugin, bundle in OWN:
+    print(repo)
+    tag, urls = latest_assets(repo)
+    version = tag.lstrip("v")
+    changelog = ""
     if plugin:
         try:
-            upd = get(f"https://raw.githubusercontent.com/dlyuanfen/{repo}/main/update.json")
+            changelog = get_json(f"https://raw.githubusercontent.com/{repo}/main/update.json").get("changelog") or ""
         except Exception:
             pass
-    for a in rel.get("assets", []):
-        if a["name"].endswith(".gnoixplugin") and plugin:
-            e = {"id": plugin[0], "name": name, **entry(a, version, updated, upd.get("changelog") or changelog),
-                 "apiVersion": 1, "entryClass": plugin[1]}
-            # 字段顺序对齐 Alxa 源
-            plugins.append({k: e[k] for k in
-                ("id","name","filename","version","apiVersion","entryClass","fileSize","sha256","downloadURL","updatedAt","changelog")})
-        elif a["name"].endswith(".ipa") and bundle:
-            e = {"id": bundle, "name": name, **entry(a, version, updated, changelog)}
-            ipas.append({k: e[k] for k in
-                ("id","name","filename","version","fileSize","sha256","downloadURL","updatedAt","changelog")})
-            subtitle, desc, icon, tint, category, min_os, build, actual, privacy = APP_META[repo]
-            ver = actual or version
-            apps.append({
-                "name": name, "bundleIdentifier": bundle, "developerName": "牛哥 (dlyuanfen)",
-                "subtitle": subtitle, "localizedDescription": desc, "iconURL": icon,
-                "tintColor": tint, "category": category,
-                "version": ver, "versionDate": updated, "versionDescription": changelog,
-                "downloadURL": a["browser_download_url"], "size": a["size"],
-                "sha256": e["sha256"],
-                "versions": [{"version": ver, "buildVersion": build, "date": updated,
-                              "localizedDescription": changelog,
-                              "downloadURL": a["browser_download_url"], "size": a["size"],
-                              "sha256": e["sha256"], "minOSVersion": min_os}],
-                "appPermissions": {"entitlements": [], "privacy": privacy},
-            })
+    for url in urls:
+        fn = url.rsplit("/", 1)[-1]
+        if fn.endswith(".gnoixplugin") and plugin:
+            size, date = head(url)
+            plugins.append({"id": plugin[0], "name": name, "filename": fn, "version": version,
+                            "apiVersion": 1, "entryClass": plugin[1], "fileSize": size,
+                            "sha256": old_sha.get(url), "downloadURL": url,
+                            "updatedAt": date, "changelog": changelog})
+            print(f"  插件 {name} {version}")
+        elif fn.endswith(".ipa") and bundle:
+            add_ipa(repo, name, url, "牛哥 (dlyuanfen)", meta=APP_META[repo])
+
+for repo, name, prefer, source_url in COLLECTED:
+    print(repo)
+    try:
+        if source_url:
+            entry = get_json(source_url)["apps"][0]
+            # 红果独立版 source.json 是旧格式，补齐 AltStore 字段
+            if "versions" not in entry:
+                entry = {
+                    "name": entry["name"], "bundleIdentifier": entry["bundleIdentifier"],
+                    "developerName": repo.split("/")[0], "subtitle": name,
+                    "localizedDescription": entry.get("versionDescription") or name,
+                    "iconURL": entry.get("iconURL"), "tintColor": entry.get("tintColor") or "0A84FF",
+                    "category": "entertainment", "version": entry["version"],
+                    "versionDate": entry.get("versionDate"),
+                    "versionDescription": entry.get("versionDescription") or "",
+                    "downloadURL": entry["downloadURL"], "size": int(entry["size"]),
+                    "sha256": entry.get("sha256"),
+                    "versions": [{"version": entry["version"], "buildVersion": str(entry.get("build") or "1"),
+                                  "date": entry.get("versionDate"),
+                                  "localizedDescription": entry.get("versionDescription") or "",
+                                  "downloadURL": entry["downloadURL"], "size": int(entry["size"]),
+                                  "sha256": entry.get("sha256"),
+                                  "minOSVersion": entry.get("minimumOSVersion") or "16.0"}],
+                    "appPermissions": {"entitlements": [], "privacy": {}},
+                }
+            dl = entry.get("downloadURL") or entry["versions"][0]["downloadURL"]
+            entry.setdefault("downloadURL", dl)
+            entry.setdefault("size", entry["versions"][0].get("size"))
+            entry.setdefault("version", entry["versions"][0].get("version"))
+            entry.setdefault("versionDate", entry["versions"][0].get("date"))
+            add_ipa(repo, entry["name"], dl, repo.split("/")[0], app_entry=entry)
+        else:
+            tag, urls = latest_assets(repo)
+            ipas_url = [u for u in urls if u.endswith(".ipa")]
+            url = next((u for u in ipas_url if prefer and prefer in u), ipas_url[0])
+            add_ipa(repo, name, url, repo.split("/")[0])
+    except Exception as e:
+        print(f"  跳过 {repo}: {e}", file=sys.stderr)
 
 now = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
 out = {"name": "牛哥的插件源", "identifier": "com.dlyuanfen.source",
-       "subtitle": "imusic / 阅读 / 红果 / GitHub 商店",
-       "description": "牛哥的插件与 IPA 订阅源：Gnoix 插件看 plugins，AltStore/SideStore 看 apps，同一链接通用。",
-       "iconURL": APP_META["github-store-ios"][2], "tintColor": "0A84FF",
+       "subtitle": "imusic / 阅读 / 红果 / GitHub 商店 + 收藏应用",
+       "description": "牛哥的插件与 IPA 订阅源：Gnoix 插件看 plugins，AltStore/SideStore 看 apps，同一链接通用。收藏应用来自各作者 GitHub Release。",
+       "iconURL": APP_META["dlyuanfen/github-store-ios"][2], "tintColor": "0A84FF",
        "sourceURL": SOURCE_URL, "updatedAt": now,
        "apps": apps, "news": [], "plugins": plugins, "ipas": ipas}
-path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).parent.parent / "index.json"
-path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
-print(f"{path}: {len(plugins)} plugins, {len(ipas)} ipas, {len(apps)} altstore apps")
+out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
+print(f"{out_path}: {len(plugins)} plugins, {len(ipas)} ipas, {len(apps)} altstore apps")
