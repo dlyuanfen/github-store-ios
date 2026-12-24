@@ -38,6 +38,9 @@ COLLECTED = [
     ("mengangs/Cloudn", "Cloudn", None, "https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json"),
     ("Kianuni/Camlo", "Camlo", None, "https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json"),
 ]
+# 收藏但走 AltGallery 条目（图标/版本现成）：排在收藏区、AltGallery 全量之前
+FAVORITES_ALT = ["Beans Music", "DouDuo", "GuoDuo", "i短剧", "KMusic", "Kumone"]
+ALTGALLERY_URL = "https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json"
 APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, build, 实际版本, privacy
     "dlyuanfen/imusic": ("音乐播放器", "imusic：基于 Antunes 的音乐播放器 IPA，与 Gnoix 插件同步发布。",
         "https://raw.githubusercontent.com/dlyuanfen/imusic/main/ipa/AppIcon.appiconset/AppIcon.png",
@@ -215,6 +218,49 @@ for repo, name, prefer, source_url in COLLECTED:
             add_ipa(repo, name, url, repo.split("/")[0])
     except Exception as e:
         print(f"  跳过 {repo}: {e}", file=sys.stderr)
+
+# AltGallery 全合并：收藏在前（OWN+COLLECTED+FAVORITES_ALT），其余 Alt 应用在后，按 bundle 去重
+try:
+    alt_apps = get_json(ALTGALLERY_URL).get("apps", [])
+except Exception as e:
+    print(f"  AltGallery 拉取失败: {e}", file=sys.stderr)
+    alt_apps = []
+alt_by_bundle = {a["bundleIdentifier"]: a for a in alt_apps}
+for a in apps:  # 补图标：收藏应用用 AltGallery 图标替换作者头像
+    alt = alt_by_bundle.get(a["bundleIdentifier"])
+    if alt and alt.get("iconURL"):
+        a["iconURL"] = alt["iconURL"]
+
+def add_alt(entry):
+    v = (entry.get("versions") or [{}])[0]
+    dl = v.get("downloadURL") or entry.get("downloadURL")
+    if not dl:
+        return
+    entry.setdefault("downloadURL", dl)
+    entry.setdefault("size", v.get("size"))
+    entry.setdefault("version", v.get("version"))
+    entry.setdefault("versionDate", v.get("date"))
+    entry.setdefault("versionDescription", v.get("localizedDescription") or "")
+    entry.setdefault("appPermissions", {"entitlements": [], "privacy": {}})
+    apps.append(entry)
+    ipas.append({"id": entry["bundleIdentifier"], "name": entry["name"],
+                 "filename": dl.rsplit("/", 1)[-1], "version": v.get("version"),
+                 "fileSize": v.get("size"), "sha256": v.get("sha256"),
+                 "downloadURL": dl, "updatedAt": v.get("date"),
+                 "changelog": v.get("localizedDescription") or ""})
+    print(f"  Alt {entry['name']} {v.get('version')}")
+
+seen = {a["bundleIdentifier"] for a in apps}
+alt_by_name = {a["name"]: a for a in alt_apps}
+for name in FAVORITES_ALT:
+    entry = alt_by_name.get(name)
+    if entry and entry["bundleIdentifier"] not in seen:
+        seen.add(entry["bundleIdentifier"])
+        add_alt(entry)
+for entry in alt_apps:
+    if entry["bundleIdentifier"] not in seen:
+        seen.add(entry["bundleIdentifier"])
+        add_alt(entry)
 
 now = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
 out = {"name": "牛哥的插件源", "identifier": "com.dlyuanfen.source",
