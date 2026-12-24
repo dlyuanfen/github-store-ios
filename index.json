@@ -1,6 +1,113 @@
 {
   "name": "牛哥的插件源",
-  "updatedAt": "2026-12-24T21:41:44+08:00",
+  "identifier": "com.dlyuanfen.source",
+  "subtitle": "imusic / 阅读 / 红果 / GitHub 商店",
+  "description": "牛哥的插件与 IPA 订阅源：Gnoix 插件看 plugins，AltStore/SideStore 看 apps，同一链接通用。",
+  "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+  "tintColor": "0A84FF",
+  "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
+  "updatedAt": "2026-12-24T21:49:29+08:00",
+  "apps": [
+    {
+      "name": "imusic",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "牛哥 (dlyuanfen)",
+      "subtitle": "音乐播放器",
+      "localizedDescription": "imusic：基于 Antunes 的音乐播放器 IPA，与 Gnoix 插件同步发布。",
+      "iconURL": "https://raw.githubusercontent.com/dlyuanfen/imusic/main/ipa/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "FF2D55",
+      "category": "music",
+      "version": "1.14.0",
+      "versionDate": "2026-12-24T12:17:19Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v1.14.1/imusic.ipa",
+      "size": 9992635,
+      "sha256": "9fb7f62eb8c633e6cfaa238654db8a6b974407f9a484e29c98606ca81d692310",
+      "versions": [
+        {
+          "version": "1.14.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T12:17:19Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v1.14.1/imusic.ipa",
+          "size": 9992635,
+          "sha256": "9fb7f62eb8c633e6cfaa238654db8a6b974407f9a484e29c98606ca81d692310",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把分享的评论卡片保存到相册。"
+        }
+      }
+    },
+    {
+      "name": "阅读",
+      "bundleIdentifier": "com.dlyuanfen.yuedu",
+      "developerName": "牛哥 (dlyuanfen)",
+      "subtitle": "小说阅读器",
+      "localizedDescription": "阅读：小说阅读器 IPA，与 Gnoix 插件同步发布，支持书源、本地导入与听书。",
+      "iconURL": "https://raw.githubusercontent.com/dlyuanfen/yuedu/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "0A84FF",
+      "category": "books",
+      "version": "1.5.26",
+      "versionDate": "2026-12-24T10:07:00Z",
+      "versionDescription": "v1.5.26",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.5.26/yuedu.ipa",
+      "size": 5060494,
+      "sha256": "186e6c8e0adb8bb647c2978d650afffe1016a8db1a79309ce56784e45d737991",
+      "versions": [
+        {
+          "version": "1.5.26",
+          "buildVersion": "2",
+          "date": "2026-12-24T10:07:00Z",
+          "localizedDescription": "v1.5.26",
+          "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.5.26/yuedu.ipa",
+          "size": 5060494,
+          "sha256": "186e6c8e0adb8bb647c2978d650afffe1016a8db1a79309ce56784e45d737991",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "GitHub 商店",
+      "bundleIdentifier": "com.dlyuanfen.githubstore",
+      "developerName": "牛哥 (dlyuanfen)",
+      "subtitle": "GitHub 仓库商店",
+      "localizedDescription": "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
+      "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "24292F",
+      "category": "utilities",
+      "version": "1.0",
+      "versionDate": "2026-12-22T01:38:18Z",
+      "versionDescription": "iOS 版 GitHub 商店首版：登录 GitHub（设备码授权）后自动拉取星标+关注仓库，有新版本地通知提醒；浏览/搜索仓库，详情页列 IPA 与 Gnoix 插件资产，下载后分享给签名工具。未经手机验证。",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
+      "size": 344529,
+      "sha256": "db982d840f5f307d4ae10cc74234158d18a9fcc7701a95685d43b5ba847f49ea",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-22T01:38:18Z",
+          "localizedDescription": "iOS 版 GitHub 商店首版：登录 GitHub（设备码授权）后自动拉取星标+关注仓库，有新版本地通知提醒；浏览/搜索仓库，详情页列 IPA 与 Gnoix 插件资产，下载后分享给签名工具。未经手机验证。",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
+          "size": 344529,
+          "sha256": "db982d840f5f307d4ae10cc74234158d18a9fcc7701a95685d43b5ba847f49ea",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": [],
   "plugins": [
     {
       "id": "antunes",
