@@ -11,5 +11,9 @@ enum Config {
 
     static let bundleID = "com.dlyuanfen.githubstore"
     static let backgroundRefreshTaskID = "com.dlyuanfen.githubstore.refresh"
-    static let appVersion = "1.0.0"
+    static let appVersion = "1.1.0"
+
+    /// 内置插件源（Alxa）
+    static let pluginSourceName = "Alxa 插件源"
+    static let pluginSourceURL = "https://raw.githubusercontent.com/iLuxb/Alxa-GnoixPlugin/main/index.json"
 }

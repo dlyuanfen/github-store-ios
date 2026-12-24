@@ -33,6 +33,10 @@ final class AppStore: ObservableObject {
     // 下载
     @Published private(set) var downloads: [DownloadedFile] = []
 
+    // 插件源
+    @Published private(set) var sourcePlugins: [SourcePlugin] = []
+    @Published private(set) var sourceError: String?
+
     private let defaults = UserDefaults.standard
 
     private enum Keys {
@@ -286,6 +290,45 @@ final class AppStore: ObservableObject {
         let record = DownloadedFile(fileName: asset.name,
                                     repoFullName: repo.fullName,
                                     tag: tag,
+                                    size: asset.size,
+                                    downloadedAt: Date())
+        downloads.removeAll { $0.fileName == asset.name }
+        downloads.insert(record, at: 0)
+        save(downloads, key: Keys.downloads)
+        return destination
+    }
+
+    /// 拉取插件源索引，失败保留旧列表并记错误。
+    func refreshPluginSource() async {
+        guard let url = URL(string: Config.pluginSourceURL) else { return }
+        do {
+            var req = URLRequest(url: url)
+            req.cachePolicy = .reloadIgnoringLocalCacheData
+            req.setValue("GitHubStore-iOS/\(Config.appVersion)", forHTTPHeaderField: "User-Agent")
+            let (data, response) = try await URLSession.shared.data(for: req)
+            if let http = response as? HTTPURLResponse,
+               !(200...299).contains(http.statusCode) {
+                throw GitHubError.http(http.statusCode, "插件源加载失败")
+            }
+            sourcePlugins = try JSONDecoder().decode(PluginSourceIndex.self, from: data).plugins
+            sourceError = nil
+        } catch {
+            sourceError = (error as? LocalizedError)?.errorDescription
+                ?? error.localizedDescription
+        }
+    }
+
+    /// 下载插件源里的插件，登记到下载列表（来源记插件源名，版本记插件版本）。
+    func download(sourcePlugin plugin: SourcePlugin) async throws -> URL {
+        let asset = plugin.asset
+        let staging = try await downloader.download(asset: asset)
+        let destination = Downloader.downloadsDirectory
+            .appendingPathComponent(asset.name)
+        try? FileManager.default.removeItem(at: destination)
+        try FileManager.default.moveItem(at: staging, to: destination)
+        let record = DownloadedFile(fileName: asset.name,
+                                    repoFullName: Config.pluginSourceName,
+                                    tag: plugin.version,
                                     size: asset.size,
                                     downloadedAt: Date())
         downloads.removeAll { $0.fileName == asset.name }

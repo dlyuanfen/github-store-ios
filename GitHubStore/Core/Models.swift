@@ -211,3 +211,36 @@ enum Format {
         return "\(count)"
     }
 }
+
+/// 插件源索引（index.json，如 Alxa 源）
+struct PluginSourceIndex: Codable {
+    let updatedAt: String?
+    let plugins: [SourcePlugin]
+}
+
+struct SourcePlugin: Codable, Identifiable, Hashable {
+    var id: String { pluginID }
+    let pluginID: String
+    let name: String
+    let filename: String
+    let version: String
+    let fileSize: Int64?
+    let sha256: String?
+    let downloadURL: String
+    let updatedAt: String?
+    let changelog: String?
+
+    enum CodingKeys: String, CodingKey {
+        case pluginID = "id"
+        case name, filename, version, fileSize, sha256, downloadURL, updatedAt, changelog
+    }
+
+    /// 转成下载器认识的资产（id 用文件名哈希，保证进度互不串）
+    var asset: ReleaseAsset {
+        ReleaseAsset(id: -abs(filename.hashValue % 1_000_000) - 7,
+                     name: filename,
+                     size: fileSize ?? 0,
+                     downloadCount: 0,
+                     browserDownloadURL: downloadURL)
+    }
+}
