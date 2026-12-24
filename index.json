@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-24T22:54:01+08:00",
+  "updatedAt": "2026-12-24T22:59:20+08:00",
   "apps": [
     {
       "name": "imusic",
@@ -142,7 +142,7 @@
       "developerName": "soci-art",
       "subtitle": "soci-art/3uFPSync-iOS 收藏应用",
       "localizedDescription": "3uFPSync（soci-art/3uFPSync-iOS），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=github.com/soci-art.png&output=png&w=256",
+      "iconURL": "https://github.com/soci-art.png",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "1.0.6",
@@ -176,7 +176,7 @@
       "developerName": "huami1314",
       "subtitle": "huami1314/Facet 收藏应用",
       "localizedDescription": "Facet（huami1314/Facet），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "0.2.6",
@@ -210,7 +210,7 @@
       "developerName": "OOIUa",
       "subtitle": "红果独立版",
       "localizedDescription": "修复部分剧集无法开始播放、声音偏小以及返回首页后试看进度丢失的问题。\n首页新增「真人剧」，发现页支持左右滑动切换频道。片单新增「概览」和「追更」，可在「我的」查看观看统计。\n支持 0.5× 至 3× 无级调速、画面比例切换、横屏调节亮度和音量，以及边看边读评论。\n优化首页续播、推荐预加载、云端收藏和真人剧预约，支持境外手机号验证码登录。\n未签名 IPA，需使用本人的证书签名后安装。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "tintColor": "E8463F",
       "category": "entertainment",
       "version": "0.2.2",
@@ -242,7 +242,7 @@
       "developerName": "Anyu1014",
       "subtitle": "Anyu1014/Antunes 收藏应用",
       "localizedDescription": "Antunes（Anyu1014/Antunes），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "4.9",
@@ -276,7 +276,7 @@
       "developerName": "huami1314",
       "subtitle": "huami1314/WCLab 收藏应用",
       "localizedDescription": "WCLab（huami1314/WCLab），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WCLab/icon.webp",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "2.0.5",
@@ -308,7 +308,7 @@
       "developerName": "LiveContainer",
       "subtitle": "LiveContainer/LiveContainer 收藏应用",
       "localizedDescription": "LiveContainer（LiveContainer/LiveContainer），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer%2BSideStore/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "3.8.0",
@@ -371,7 +371,7 @@
       "developerName": "Re13orn",
       "subtitle": "Re13orn/IPA-Decrypt 收藏应用",
       "localizedDescription": "IPA-Decrypt（Re13orn/IPA-Decrypt），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=github.com/Re13orn.png&output=png&w=256",
+      "iconURL": "https://github.com/Re13orn.png",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "1.1.6",
@@ -405,7 +405,7 @@
       "developerName": "hseons",
       "subtitle": "hseons/WQManager 收藏应用",
       "localizedDescription": "WQManager（hseons/WQManager），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "0.7.3",
@@ -441,7 +441,7 @@
       "developerName": "FrizzleM",
       "subtitle": "FrizzleM/SideInstaller 收藏应用",
       "localizedDescription": "SideInstaller（FrizzleM/SideInstaller），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=github.com/FrizzleM.png&output=png&w=256",
+      "iconURL": "https://github.com/FrizzleM.png",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "2.6.0",
@@ -477,7 +477,7 @@
       "developerName": "oilycn",
       "subtitle": "oilycn/Gnoix 收藏应用",
       "localizedDescription": "Gnoix（oilycn/Gnoix），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=github.com/oilycn.png&output=png&w=256",
+      "iconURL": "https://github.com/oilycn.png",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "1.3.40",
@@ -543,7 +543,7 @@
       "developerName": "Sami-Wali",
       "subtitle": "Sami-Wali/ryP0 收藏应用",
       "localizedDescription": "ryP0（Sami-Wali/ryP0），牛哥收藏，来自作者 GitHub Release。",
-      "iconURL": "https://wsrv.nl/?url=github.com/Sami-Wali.png&output=png&w=256",
+      "iconURL": "https://github.com/Sami-Wali.png",
       "tintColor": "0A84FF",
       "category": "utilities",
       "version": "2.3.2",
@@ -577,7 +577,7 @@
       "developerName": "ResistanceTo",
       "subtitle": "Live charge power, battery and thermal sensors.",
       "localizedDescription": "MiniWatts reads the iPhone's own power management sensors and shows what is actually flowing: charger input in watts, what reaches the battery, rail voltages and currents, every temperature sensor placed on a map of the phone, the USB-PD profiles the charger offers, and a history of each charge.\n\nIt reads private system frameworks, so it is sideload-only and can never be on the App Store. It was built and verified on an iPhone Air; sensor names and scaling differ between models, so some readings may be wrong on yours.\n\nIncludes a Home Screen and Lock Screen widget, a charging Live Activity and a floating Picture in Picture meter. The widget and the Live Activity live in an app extension: signing it takes one more App ID, and LiveContainer cannot run extensions, so installed there MiniWatts has neither.\n\nFree and open source: https://github.com/ResistanceTo/MiniWatts",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/icon.webp",
       "tintColor": "#0086B3",
       "category": "utilities",
       "screenshots": [
@@ -628,7 +628,7 @@
       "developerName": "mengangs",
       "subtitle": "网盘分享与短视频高速解析下载",
       "localizedDescription": "粘贴一个链接，剩下的交给它。\n\n• 支持 19+ 网盘分享浏览与高速下载（夸克、UC、百度、迅雷、115、123、阿里、天翼、OneDrive、Google Drive、Dropbox、PikPak 等）\n• 支持近 50 个短视频与图集平台去水印、原图与实况照片保存\n• 支持 GitHub Release/源码下载、BT 磁力链与内置浏览器视频嗅探/录屏\n• 所有解析均在本地完成，账号凭证保存在系统钥匙串中",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
       "tintColor": "B4532F",
       "category": "utilities",
       "screenshotURLs": [
@@ -664,7 +664,7 @@
       "developerName": "Kianuni",
       "subtitle": "开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊",
       "localizedDescription": "Camlo（开幕）是一款零门槛 iOS / iPadOS 原生 Core Animation (.tendies / CAML) 动态与滑动变身锁屏制作工坊。内置 120Hz 原生 `.ca` 实时交互试穿、陀螺仪 3D 裸眼视差 (ParameterizedCA)、昼夜双生壁纸 (appearanceAware)、智能时钟配色字体与主屏柔焦配套、6 套内置获奖风光双态预设与 70 套零体积馆藏大师级官方云端壁纸、8 款异形粒子与体积流光特效、AI 主体抠图遮挡时钟、视频/实况抽帧无缝循环与免电脑一键直写 iOS 26 / iOS 27 锁屏画廊。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Camlo/icon.webp",
       "tintColor": "#6B4EFF",
       "category": "utilities",
       "screenshots": [],
@@ -701,7 +701,7 @@
       "developerName": "香色闺阁",
       "subtitle": "小说阅读器",
       "localizedDescription": "香色闺阁 2.56.1，牛哥收藏托管。",
-      "iconURL": "https://wsrv.nl/?url=github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.png&output=png&w=256",
+      "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.png",
       "tintColor": "0A84FF",
       "category": "books",
       "version": "2.56.1",
@@ -736,7 +736,7 @@
       "developerName": "源阅读",
       "subtitle": "小说阅读器",
       "localizedDescription": "源阅读 1.5.0（已下架），牛哥收藏托管，支持书源导入。",
-      "iconURL": "https://wsrv.nl/?url=github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.png&output=png&w=256",
+      "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.png",
       "tintColor": "0A84FF",
       "category": "books",
       "version": "1.5.0",
@@ -772,7 +772,7 @@
       "developerName": "XIaodou0416",
       "subtitle": "使用 SwiftUI 开发的多平台音乐播放器",
       "localizedDescription": "面向 iOS 15 及以上的开源 SwiftUI 音乐播放器，内置网易云音乐、QQ 音乐与酷狗音乐，支持本地歌单、离线下载、逐字歌词、多种播放页布局与均衡器等自定义能力。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Beans-Music/images/player.webp",
@@ -809,7 +809,7 @@
       "developerName": "81199000",
       "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
       "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
       ],
@@ -841,7 +841,7 @@
       "developerName": "81199000",
       "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
       "localizedDescription": "GuoDuo：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/play.webp",
@@ -875,7 +875,7 @@
       "developerName": "my-name-is-alan",
       "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
@@ -913,7 +913,7 @@
       "developerName": "Mac-XK",
       "subtitle": "基于 SwiftUI 的多源音乐聚合播放器",
       "localizedDescription": "基于 SwiftUI 开发的多源音乐聚合播放器，支持 iOS/macOS。内置酷我、酷狗、QQ 音乐、网易云、咪咕等多平台音源，支持 LRC 歌词同步、全局搜索、后台播放与深色主题，并可通过 JS 脚本导入自定义音源。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/recommendation.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/KMusic/images/playlist.webp",
@@ -947,7 +947,7 @@
       "developerName": "missuo",
       "subtitle": "原生 NetEase Cloud Music iOS 客户端（雲の音）",
       "localizedDescription": "Kumone（雲の音）— native NetEase Cloud Music client for iOS. Talks directly to NetEase's real API with no third-party server: QR-code login, gray-track unblocking, synced lyrics with translation, immersive artwork-tinted now-playing, and playlist management.\n\nSupports English and Simplified Chinese localization.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/search.webp",
@@ -981,7 +981,7 @@
       "developerName": "Ckxkx",
       "subtitle": "记录邮箱和手机号绑定的各类账号",
       "localizedDescription": "记录每个邮箱、手机号注册或绑定了哪些网站和 App。支持卡包视图、关系图、隐私打码与可选的端到端加密同步，数据默认仅保存在本地。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/images/wallet.webp"
       ],
@@ -1013,7 +1013,7 @@
       "developerName": "Skitty",
       "subtitle": "Free and open source manga reader for iOS and iPadOS",
       "localizedDescription": "A free and open source manga reading application for iOS and iPadOS.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Aidoku/images/source.webp",
@@ -1047,7 +1047,7 @@
       "developerName": "LinkPass888",
       "subtitle": "Silence iOS call-recording disclosure tones",
       "localizedDescription": "An iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time. Requires iOS 18.1+.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
       ],
@@ -1079,7 +1079,7 @@
       "developerName": "Mak5er",
       "subtitle": "Apple Wallet card skins, passcode themes and wallpapers",
       "localizedDescription": "Customize Apple Wallet card artwork, lock screen passcode dialers and PosterBoard wallpapers directly on device, without a jailbreak. Requires iOS 27 or newer, LocalDevVPN running in loopback mode, and Developer Mode pairing.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallet.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/pairing.webp",
@@ -1113,7 +1113,7 @@
       "developerName": "Riley & Shane",
       "subtitle": "Sideload non-notarized apps with AltServer.",
       "localizedDescription": "AltStore Classic allows you to sideload non-notarized .ipa files with AltServer on a Mac or PC.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/myapps.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AltStore/images/app-detail.webp",
@@ -1150,7 +1150,7 @@
       "developerName": "imxieyi",
       "subtitle": "Android on iPhone and iPad",
       "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal. It needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/images/2.webp",
@@ -1185,7 +1185,7 @@
       "developerName": "AniBakaBaka",
       "subtitle": "跨平台番剧聚合、媒体播放与弹幕客户端",
       "localizedDescription": "AniBaka 是一个基于 Flutter 的跨平台番剧聚合与媒体播放客户端，支持多番剧源、弹幕、字幕、离线缓存与本地媒体库，并提供动漫实时超分辨率画质增强。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/detail.webp",
@@ -1220,7 +1220,7 @@
       "developerName": "Sle2p",
       "subtitle": "支持超分辨率的在线动漫弹幕播放器",
       "localizedDescription": "支持超分辨率、多平台、多番剧源与多弹幕的在线动漫播放应用，高清无广告。提供番剧索引与搜索、倍速播放、观看记录、追番管理、弹幕过滤与举报、分集评论和离线缓存。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniCh/images/detail.webp",
@@ -1254,7 +1254,7 @@
       "developerName": "openAnimeFlow",
       "subtitle": "跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕",
       "localizedDescription": "AnimeFlow 是一个跨平台动漫视频播放应用，支持 Android、iOS、Windows、macOS 与 Linux。内置多数据源与自定义 XPath 爬虫配置，支持基于 Anime4K 的实时视频 4K 超分辨率，对接 Bangumi 同步收藏与追番数据，并支持多平台弹幕源与丰富的弹幕设置。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/detail.webp",
@@ -1288,7 +1288,7 @@
       "developerName": "open-ani",
       "subtitle": "一站式弹幕追番平台",
       "localizedDescription": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/images/subject-details.webp",
@@ -1322,7 +1322,7 @@
       "developerName": "Christian Selig (& Apollo-Reborn contributors)",
       "subtitle": "Apollo-Reborn build with Liquid Glass patch",
       "localizedDescription": "Apollo-Reborn is the community-maintained Apollo sideload build powered by the Apollo-Reborn tweak.\n\nIt restores custom API support, media fixes, uploads, inline media, translation, saved categories, Home Screen and Lock Screen widgets, Liquid Glass support on iOS 26+, and the rest of the project’s ongoing fixes and enhancements.\n\nThis full build includes Apollo’s working app extensions and Apollo-Reborn widgets. It is intended for AltStore Classic, SideStore, and Feather. Apollo-Reborn is not compatible with AltStore PAL.\n\nThis project is not affiliated with Apollo or Christian Selig.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/avatar-profile.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/settings.webp",
@@ -1358,7 +1358,7 @@
       "developerName": "pxx917144686",
       "subtitle": "iOS 应用下载与签名工具",
       "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/2.webp",
@@ -1393,7 +1393,7 @@
       "developerName": "Unofficial iOS port contributors",
       "subtitle": "A playful emulator for iOS",
       "localizedDescription": "Plays supported 32-bit iPhone games on modern devices, carrying both the HyperHLE v1.0.6 and touchHLE 0.2.3 emulator cores so you can pick which one runs each game. An unaffiliated fork, endorsed by neither project. JIT must be enabled for each new app process. No games are included.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/library-games.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/settings.webp",
@@ -1427,7 +1427,7 @@
       "developerName": "ARMSX2",
       "subtitle": "PlayStation 2 emulator for ARM64",
       "localizedDescription": "A free and open-source PlayStation 2 (PS2) emulator based on PCSX2, with native ARM64 JIT recompilers. Play PS2 games on your phone, PC, or gaming handheld.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/game.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/list.webp",
@@ -1461,7 +1461,7 @@
       "developerName": "Lakr233",
       "subtitle": "The ultimate multi-region App Store manager",
       "localizedDescription": "Manage multiple Apple IDs across App Store regions: switch stores instantly, browse and download official IPAs from anywhere, and keep a searchable IPA library with older versions — no signing out of your device required.\n\nDownloads go through Apple's servers with your own Apple ID. Because the underlying protocol is the same one ipatool uses, a secondary or burner account is strongly recommended.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Asspp/images/app.webp",
@@ -1495,7 +1495,7 @@
       "developerName": "KaiC",
       "subtitle": "BiliBili 第三方客户端，还是熟悉的味道，就是快了亿点点",
       "localizedDescription": "从零写的 BiliBili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与BiliBili无关。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/video.webp",
@@ -1529,7 +1529,7 @@
       "developerName": "CKopoer",
       "subtitle": "专注观看体验的跨平台 BiliBili 第三方客户端",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
@@ -1563,7 +1563,7 @@
       "developerName": "lcmovie",
       "subtitle": "官方BiliBili iOS App 的 SponsorBlock 空降助手插件",
       "localizedDescription": "适用于官方BiliBili iOS App 的空降助手插件，通过注入 dylib 的方式提供 SponsorBlock 片段识别、提示与自动跳过功能。可分别为赞助、自我推广、互动提醒、片头片尾、离题等片段分类设置处理方式，并在播放器进度条上以分类颜色标记片段。借助 BiliBiliSponsorBlock 项目获取空降片段数据。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-2.webp",
@@ -1597,7 +1597,7 @@
       "developerName": "Hero154",
       "subtitle": "Open-source YouTube Music client for iPhone and iPad",
       "localizedDescription": "A native SwiftUI port of BitChord for Android. Search, browse and play the YouTube Music catalogue, with synced lyrics from a dozen providers, downloads, crossfade, Automix, SMB and WebDAV libraries, Last.fm scrobbling and Listen Together. Requires iOS 17 or later.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/images/explore.webp",
@@ -1631,7 +1631,7 @@
       "developerName": "deretame",
       "subtitle": "使用 Flutter 开发的插件化漫画阅读器",
       "localizedDescription": "使用 Flutter 构建的跨平台漫画阅读器，漫画源以插件形式提供，内置插件商店，支持本地与云收藏。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Breeze/images/plugin.webp"
@@ -1664,7 +1664,7 @@
       "developerName": "LinkPass",
       "subtitle": "Custom CarPlay wallpapers",
       "localizedDescription": "Replace CarPlay wallpapers with your own photos, with original-cache backup and restore. Requires iOS 16.0–27.3 RC; later versions are not blocked.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/images/guide.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarCanvas/images/home.webp"
@@ -1697,7 +1697,7 @@
       "developerName": "xmz28",
       "subtitle": "在 iPhone 上运行并操作 CarPlay",
       "localizedDescription": "CarWithin 可在 iPhone 本机运行和操作 CarPlay，也可将画面投送到局域网内的车机、平板、电脑或其他手机。浏览器接收端支持触控回传。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CarWithin/images/settings.webp"
@@ -1730,7 +1730,7 @@
       "developerName": "Callum Moffat",
       "subtitle": "Imageboard browser for iOS and Android",
       "localizedDescription": "Chance is an imageboard browser built with Flutter for iOS and Android, with features like multi-column layout, media gallery, saved threads, filters, and archive support.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/images/main.webp"
       ],
@@ -1762,7 +1762,7 @@
       "developerName": "Rone89",
       "subtitle": "使用 SwiftUI 开发的BiliBili第三方客户端",
       "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 BiliBili浏览、动态、视频播放和弹幕体验。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/images/play.webp"
@@ -1795,7 +1795,7 @@
       "developerName": "coolapk-desktop",
       "subtitle": "非官方酷安第三方客户端",
       "localizedDescription": "基于 Tauri 2、Vue 3 和 Rust 的非官方酷安第三方客户端，支持浏览动态、搜索、收藏、私信等功能。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/comment.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/doscovery.webp",
@@ -1829,7 +1829,7 @@
       "developerName": "d2r-mobile",
       "subtitle": "Play Diablo II: Resurrected on iPhone and iPad",
       "localizedDescription": "Play Diablo II: Resurrected offline on iPhone and iPad with touch or controller support. Bring your own Nintendo Switch game files — the app includes no game content.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/map.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/trove.webp",
@@ -1864,7 +1864,7 @@
       "developerName": "aayush2622",
       "subtitle": "Multiplatform anime and manga tracking client",
       "localizedDescription": "A Flutter rewrite of Dantotsu: track and manage your anime, manga and novel lists across AniList, MyAnimeList, Simkl, Kitsu, MangaBaka and MangaUpdates, on Android, iOS, Windows, Linux and macOS.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dartotsu/images/anime.webp",
@@ -1898,7 +1898,7 @@
       "developerName": "Ahmed Bafkir",
       "subtitle": "Download, install and share App Store IPAs",
       "localizedDescription": "An iOS app inspired by ipatool. Sign in with your Apple ID to search the App Store, download any app as an IPA, including older versions, and install or share it without a jailbreak.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DLiPA/images/versions.webp",
@@ -1932,7 +1932,7 @@
       "developerName": "moliango",
       "subtitle": "A native iOS client for Linux.do",
       "localizedDescription": "A native iOS client for Linux.do — UIKit + Swift, no SwiftUI in the main app.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/images/detail.webp",
@@ -1966,7 +1966,7 @@
       "developerName": "OatmealDome",
       "subtitle": "GameCube and Wii emulator for iOS/iPadOS",
       "localizedDescription": "Dolphin for iOS, reborn. A GameCube and Wii emulator for iPhone and iPad.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DolphiniOS/images/game.webp",
@@ -2000,7 +2000,7 @@
       "developerName": "kuroyukihime0",
       "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
       "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/01_auth_light.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/images/02_dashboard_light.webp",
@@ -2037,7 +2037,7 @@
       "developerName": "Manic EMU Development Team",
       "subtitle": "Original Xbox emulation for iOS",
       "localizedDescription": "DukeX is an experimental iOS-focused frontend for xemu. It embeds the xemu core in a native Swift shell and presents the Vulkan renderer through MoltenVK and native Metal.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DukeX/images/activity.webp",
@@ -2071,7 +2071,7 @@
       "developerName": "Twilit Realm",
       "subtitle": "A native port of a classic adventure",
       "localizedDescription": "Dusklight brings a classic adventure natively to the iPhone and iPad with modern rendering, flexible controls and quality-of-life options. You must provide a dump of your own copy of the original game to play.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-01.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-02.webp"
@@ -2104,7 +2104,7 @@
       "developerName": "yangokok886",
       "subtitle": "iPhone / iPad 上的 AI 插件开发工作台",
       "localizedDescription": "原生 iOS 插件开发工作台：在手机上管理源码、编辑代码，调用内嵌 Clang / LLD 和 Logos 生成本机编译的 dylib 与 deb；AI 助手可按权限读取头文件、解释代码并修改项目。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/projects.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/images/editor.webp",
@@ -2142,7 +2142,7 @@
       "developerName": "EhPanda-Team",
       "subtitle": "An unofficial E-Hentai App for iOS built with SwiftUI & TCA",
       "localizedDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery browsing with filters, gallery details with tags & related galleries, posting / editing / replying to comments, H@H archiving, torrent listing, E-Hentai settings, and SNI-bypass (domain fronting) for restricted networks. Localization is built in and the app icon and accent color are customizable.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/01-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/02-detail.webp",
@@ -2180,7 +2180,7 @@
       "developerName": "EmuPC",
       "subtitle": "Play the Windows games you own",
       "localizedDescription": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse; JIT is required.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
@@ -2213,7 +2213,7 @@
       "developerName": "Kianuni",
       "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱",
       "localizedDescription": "Erosion MobileGestalt 工具箱的简体中文本地化版本，针对 iOS / iPadOS 27.x 的系统配置强化了写入与备份流程，并部分支持 iOS / iPadOS 26.x。重签名时至少需要一个 App Group 权限。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Erosion-CN/images/tweaks.webp",
@@ -2247,7 +2247,7 @@
       "developerName": "pwnapplehat",
       "subtitle": "On-device file browser and backup tool for another app's Data container",
       "localizedDescription": "Browse, edit, back up and restore another app's Data container on device: Documents, Library and tmp, file copy and compress/extract (zip, 7z, tar, gz, bz2, xz, lz4, lzma, deb), SQLite viewing, and SHA-256 manifests on every backup. No jailbreak, no Keychain. Requires iOS 26.0 or later, LocalDevVPN and a pairing file placed by iPASide.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/pair.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/settings.webp"
@@ -2280,7 +2280,7 @@
       "developerName": "Leviidev",
       "subtitle": "x86-64 PC emulator for iOS",
       "localizedDescription": "An x86-64 PC emulator for iOS. Fathom runs x86-64 Linux programs on an iPhone or iPad by translating them to ARM64 as they execute, using FEXCore - the dynamic recompiler behind FEX-Emu - with a native SwiftUI front end.\n\nImport a statically linked x86-64 Linux executable, open it, press Run. Fathom maps it into a guest address space, hands its instructions to FEXCore's JIT, answers its Linux syscalls, and shows you its output.\n\nJIT requires StikDebug to attach to the process and service the executable-memory traps; Fathom asks for this automatically on launch when it is missing.\n\nPlease note: only statically linked, position-independent executables (-static-pie) run today. Dynamically linked binaries and 32-bit x86 are not supported yet, and threads are not implemented, so a guest runs single-threaded.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fathom/images/settings.webp"
@@ -2313,7 +2313,7 @@
       "developerName": "Samara",
       "subtitle": "On-device signing application",
       "localizedDescription": "Free on-device iOS/iPadOS application manager and installer. Feather uses certificates from the Apple Developer Program to sign and install ipas on stock iOS, with built-in app management.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Feather/images/repos.webp",
@@ -2348,7 +2348,7 @@
       "developerName": "DonutWare",
       "subtitle": "A cross-platform Jellyfin frontend built on Flutter",
       "localizedDescription": "A cross-platform Jellyfin frontend built on top of Flutter, for iOS. Stream or sync media locally, switch between multiple servers and profiles, and download items with their progress kept in sync.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Dashboard.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Details.webp",
@@ -2383,7 +2383,7 @@
       "developerName": "huamidev",
       "subtitle": "MobileGestalt editor for iOS 27 with region-code tweaks and presets",
       "localizedDescription": "A MobileGestalt editor for iOS 27.x with region-code and sales-region tweaks, device presets, backups, and a typed field editor. Powered by worse_query; requires iOS 27 for on-device MobileGestalt access and a common App Group when re-signing.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
       ],
@@ -2415,7 +2415,7 @@
       "developerName": "公众号少年歌行pro",
       "subtitle": "轻量版 iOS IPA 商店客户端",
       "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
@@ -2448,7 +2448,7 @@
       "developerName": "OwnGoal Studio",
       "subtitle": "Open terminals on your other iGhostVT devices",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/settings.webp"
@@ -2482,7 +2482,7 @@
       "developerName": "Yoroin",
       "subtitle": "基于 iOS 画中画的悬浮窗高刷辅助工具",
       "localizedDescription": "基于 iOS 画中画的悬浮窗工具，可辅助解锁 ProMotion 120Hz 表现，支持自定义悬浮窗大小（可完全隐藏）、后台保活以及多悬浮窗共存。适配 iOS 15–27。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/frame_rate.webp",
@@ -2517,7 +2517,7 @@
       "developerName": "Weiran Zhang",
       "subtitle": "A native Hacker News reader for iPhone and iPad",
       "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
@@ -2551,7 +2551,7 @@
       "developerName": "hseons",
       "subtitle": "Hotd0g-powered app data manager and cleaner for iOS 16+",
       "localizedDescription": "An open-source iOS app data manager, backup tool and per-app cache cleaner for iOS 16.0 and later, powered by hotd0g. It can back up and restore app data, clean selected cache and temporary directories, and browse accessible app containers; access depends on the iOS build and signing environment. All data is processed locally.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
       "tintColor": "#242529",
       "category": "utilities",
       "versions": [
@@ -2580,7 +2580,7 @@
       "developerName": "pookjw",
       "subtitle": "Enable Hermès Watch Faces on any Apple Watch",
       "localizedDescription": "Enable Hermès and Ultra watch faces on any Apple Watch, along with display, sensor, and Siri tweaks backed by MobileGestalt changes and automatic backups. Requires watchOS 27.0 through 27.3 beta 1 and a paid Apple Developer account.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/images/watch.webp"
       ],
@@ -2612,7 +2612,7 @@
       "developerName": "zxsos",
       "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
       "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
@@ -2646,7 +2646,7 @@
       "developerName": "Leviidev",
       "subtitle": "Android app launcher for iOS",
       "localizedDescription": "Run Android apps on iOS: drop in an APK, tap it, and the Android app opens full-screen on a QEMU guest with hardware-accelerated display and audio. Needs JIT plus a debugger attached at runtime, so it requires a sideloading setup that can provide get-task-allow rather than a plain re-sign.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Husk/images/settings.webp"
@@ -2679,7 +2679,7 @@
       "developerName": "Absenti",
       "subtitle": "Switch games, built on your iPhone",
       "localizedDescription": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game.\n\nNo game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/build.webp",
@@ -2713,7 +2713,7 @@
       "developerName": "kuscholar",
       "subtitle": "Steam Big Picture on iPhone and iPad",
       "localizedDescription": "Run Valve’s Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. Experimental; requires iOS 26+, JIT, and user-provided Steam files.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/configuration.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/steam-home.webp"
@@ -2747,7 +2747,7 @@
       "developerName": "mengangs",
       "subtitle": "下载 App Store 的历史版本与已下架应用",
       "localizedDescription": "在 iPhone 与 iPad 上搜索、下载并安装你已拥有的应用——包括历史版本与已下架应用，支持区域价格比较与原生安装。支持 iPhone、iPad、Apple TV 与 Mac 应用，提供 11 种语言。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/detail.webp",
@@ -2782,7 +2782,7 @@
       "developerName": "NexSideloading",
       "subtitle": "Enable Increased Memory Limit for sideloaded apps on device",
       "localizedDescription": "Grant sideloaded apps the Increased Memory Limit and Extended Virtual Addressing entitlements directly on device: sign in with the Apple Account that signed them, pick an app and add the entitlement, then reinstall it. Works only with apps signed by an Apple account, not with enterprise certificates.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/start.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/app.webp",
@@ -2816,7 +2816,7 @@
       "developerName": "copymuse",
       "subtitle": "面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具",
       "localizedDescription": "iReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用，通过系统 CoreAccessories 创建虚拟外设并以标准 GPS 配件身份注入实时坐标。无需实体外设、电脑、VPN 或 Wi-Fi，可在蜂窝网络下独立运行。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
       "tintColor": "#007AFF",
       "category": "utilities",
       "versions": [
@@ -2845,7 +2845,7 @@
       "developerName": "intraducine",
       "subtitle": "Experimental Windows-game runtime for iPhone and iPad",
       "localizedDescription": "An experimental iPhone and iPad Windows-game runtime, with a native game library and touch, keyboard, mouse, and controller integration. Requires iOS 18+, JIT, and your own game files; compatibility varies by game and device.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/images/all-games.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/images/settings.webp"
@@ -2878,7 +2878,7 @@
       "developerName": "XITRIX",
       "subtitle": "Torrent client for iOS",
       "localizedDescription": "iTorrent is an ordinary torrent client for iOS with Files app support and much more.\n\nWhat can this app do:\n\n• Download in the background\n• Live Activity and Dynamic Island progress bar\n• Downloading on external drives\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app\n• File sharing directly from app\n• Download torrent by url\n• Download torrent by magnet\n• Send notification on torrent downloaded\n• Web/WebDav Server\n• Select files download priority\n• Change UI to dark theme\n• Color personalization\n• RSS Feed",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/detail.webp",
@@ -2912,7 +2912,7 @@
       "developerName": "Altria",
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
@@ -2947,7 +2947,7 @@
       "developerName": "Predidit",
       "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。",
       "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。\n\n其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/images/timetable.webp",
@@ -2984,7 +2984,7 @@
       "developerName": "LinkPass888",
       "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。",
       "localizedDescription": "基于自定义规则的番剧采集与在线观看客户端，带弹幕。原生 SwiftUI 实现，界面使用 iOS 26 的液态玻璃材质，随系统外观与辅助功能设置变化。\n\n内置 mpv 播放内核与 Anime4K 实时超分辨率，支持弹弹play 弹幕、Bangumi 追番绑定、时间表、下载与 WebDAV 备份。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/02-detail.webp",
@@ -3018,7 +3018,7 @@
       "developerName": "LightNovelShelf",
       "subtitle": "轻书架官方 Flutter 客户端",
       "localizedDescription": "轻书架官方 Flutter 客户端，面向 iOS、iPadOS 与 Android，支持书架管理、在线阅读、翻页动画、双页阅读与自动更新。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LightNovelShelf/images/community.webp"
@@ -3051,7 +3051,7 @@
       "developerName": "liuliuya2333",
       "subtitle": "轻盈顺滑的第三方BiliBili客户端",
       "localizedDescription": "使用 SwiftUI / UIKit 从头编写的原生第三方BiliBili客户端，支持 mpv / AVPlayer 双内核、弹幕、画中画与离线缓存，适配 iOS 26 Liquid Glass。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/play.webp",
@@ -3086,7 +3086,7 @@
       "developerName": "Leminos",
       "subtitle": "Run ARM64 Linux apps and desktops on iOS",
       "localizedDescription": "Run ARM64 Linux applications and desktop environments on iOS without a jailbreak, virtual machine, or JIT.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LinuxRunner/images/terminal.webp",
@@ -3120,7 +3120,7 @@
       "developerName": "zhosix",
       "subtitle": "为多款 iPhone 应用开启液态玻璃界面",
       "localizedDescription": "在非 iPhone Duo 的直板 iPhone 上，以数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评和 TikTok 开启液态玻璃界面。仅修改应用本地的实验/灰度配置，不注入、不重签、不越狱；需 iOS 26 或更新版本。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/guide.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/main.webp"
@@ -3153,7 +3153,7 @@
       "developerName": "ChrisMack32",
       "subtitle": "Free and open-source iPhone location teleport",
       "localizedDescription": "Free and open-source iPhone location teleport. Tap the map, search a place, or drive a route — Locus injects coordinates through Apple's developer location service, so Maps and other apps see the spoofed GPS. Requires iOS 18+ and a one-time pairing setup.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/map.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/spoofing.webp",
@@ -3188,7 +3188,7 @@
       "developerName": "lpfoj",
       "subtitle": "Open-source PS4/PS5 emulator",
       "localizedDescription": "An open-source PlayStation 4/5 emulator for Android and iOS. The current iOS build supports PS4 gameplay and requires iOS 26+ with JIT.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LSX4/images/settings.webp"
@@ -3222,7 +3222,7 @@
       "developerName": "Will Faust",
       "subtitle": "Windows PC games on your iPhone",
       "localizedDescription": "Madeira runs unmodified x86-64 Windows PC games inside a single jailed iOS app: FEX-Emu translates the game's x86 code to ARM64 as it runs, Wine 11.4 built for ARM64EC provides Windows itself, and DXMT plus Madeira's own Direct3D 12 runtime draw Direct3D 9, 10, 11 and 12 through Metal. Games come with a library, Steam sign-in and installs, controller and touch controls, and keyboard, mouse and trackpad input. Requires an iPhone on iOS 26 or later with JIT enabled through StikDebug.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/introduction.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/images/main.webp",
@@ -3256,7 +3256,7 @@
       "developerName": "Manic EMU Development Team",
       "subtitle": "All-in-one retro game emulator for iOS",
       "localizedDescription": "All-in-one retro game emulator for iOS, bringing console, arcade, computer, and mobile Java systems into one clean app with saves, cheats, custom skins, RetroAchievements, and more.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/library.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
@@ -3290,7 +3290,7 @@
       "developerName": "EPXiaohua",
       "subtitle": "基于酷狗音乐 API 的 Material 3 音乐播放器",
       "localizedDescription": "基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。提供 MD3 与 Apple Music 风格播放页、逐字歌词与多种音频输出能力。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/player.webp",
@@ -3326,7 +3326,7 @@
       "developerName": "999sian",
       "subtitle": "Native port of Super Smash Bros. Melee",
       "localizedDescription": "A native port of Super Smash Bros. Melee (NTSC-U 1.02) built from the decompilation project, with modern rendering and quality-of-life options. You must provide your own dump of the original game disc to play; no game data is included.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/title.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Melee-PC/images/character-select.webp",
@@ -3361,7 +3361,7 @@
       "developerName": "youshen2",
       "subtitle": "使用 SwiftUI 开发的网易云音乐第三方客户端",
       "localizedDescription": "面向 iPhone、iPad 与 Apple Watch 的原生网易云音乐客户端，使用 SwiftUI 构建，参考 Apple Music 的 Liquid Glass 设计，支持逐字歌词、文字 PV 歌词、全屏天际歌词等特色功能。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/library.webp",
@@ -3396,7 +3396,7 @@
       "developerName": "abooodix0",
       "subtitle": "CocoaTop-inspired iOS process monitor",
       "localizedDescription": "A CocoaTop-inspired process monitor for iPhone, showing live device-wide CPU and RAM usage alongside process snapshots from performance traces. Inspect memory, CPU time, thread states, and I/O counters, and share the latest trace; requires iOS 26.0 or later.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/images/main.webp"
       ],
@@ -3428,7 +3428,7 @@
       "developerName": "coflyn",
       "subtitle": "Client-side media downloader for 16 platforms",
       "localizedDescription": "Save videos, photos and audio from TikTok, Instagram, YouTube, Twitter/X, Spotify, Apple Music, Pinterest, Facebook, Threads, Bandcamp, Pixiv, BiliBili, Douyin, RedNote, Reddit and TeraBox, with built-in tools for stream sniffing, audio extraction, image conversion and PDF compression. Everything runs on-device — no accounts, ads or tracking.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/2.webp",
@@ -3467,7 +3467,7 @@
       "developerName": "zarzet",
       "subtitle": "Hi-res music player with downloads",
       "localizedDescription": "Mornye is a Flutter and Rust music app with a full-screen player, hi-res and bit-perfect output, synced word-by-word lyrics, and installable extensions for metadata and audio downloads. Downloads and your own music folders share one local library, and SMB, WebDAV, HTTP or Subsonic servers can stream straight to the phone.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/nowplaying.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mornye/images/lyrics.webp",
@@ -3502,7 +3502,7 @@
       "developerName": "jxxghp",
       "subtitle": "MoviePilot 的 iOS 原生客户端",
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/images/recommend.webp",
@@ -3536,7 +3536,7 @@
       "developerName": "singleton-altman",
       "subtitle": "MoviePilot 移动端，基于 Flutter 实现",
       "localizedDescription": "基于 MoviePilot 的 Flutter 跨端客户端，对接 MoviePilot v2 API，在手机上完成订阅、搜索、下载、整理与系统运维等常用操作。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/recommend.webp",
@@ -3570,7 +3570,7 @@
       "developerName": "dddevid",
       "subtitle": "Free Navidrome client & Subsonic music player",
       "localizedDescription": "Musly is a free Navidrome client and Subsonic music player with an Apple Music-inspired interface. Stream your self-hosted library from Navidrome, Subsonic, or Airsonic servers on iOS, Android, desktop, and more.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Musly/images/detail.webp",
@@ -3604,7 +3604,7 @@
       "developerName": "margbug01",
       "subtitle": "开源原生十合一视频、直播、小说与有声书客户端",
       "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
@@ -3638,7 +3638,7 @@
       "developerName": "NeoFreeBird",
       "subtitle": "Modified Twitter with classic branding and QoL tweaks",
       "localizedDescription": "NeoFreeBird is a modified Twitter app with classic branding reverts, BHTwitter, and other quality-of-life modifications. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline3.webp",
@@ -3673,7 +3673,7 @@
       "developerName": "optimalabsistem",
       "subtitle": "Convert Switch game containers into native iOS/iPadOS apps on device",
       "localizedDescription": "Transforms legal Nintendo Switch game containers (.nsp/.xci) into standalone native iOS/iPadOS apps directly on-device — ARM64 game code runs natively while Switch NVN/OpenGL shaders are translated to Apple Metal. Requires an M1 iPad or A17 Pro iPhone with iOS/iPadOS 26 or newer.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
       ],
@@ -3705,7 +3705,7 @@
       "developerName": "NuvioMedia",
       "subtitle": "Open-source media client for your own sources",
       "localizedDescription": "A free, open-source media app that turns your own sources into a library with artwork, ratings, subtitles and your place saved on every screen. Built with Kotlin Multiplatform and Compose Multiplatform; requires iOS 16.1 or later.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/images/main.webp"
       ],
@@ -3737,7 +3737,7 @@
       "developerName": "verback2308",
       "subtitle": "YouTube client for iOS 12+",
       "localizedDescription": "A lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and up to 1080p playback. No ads, no tracking, no dependencies.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/player.webp",
@@ -3771,7 +3771,7 @@
       "developerName": "nekohasekai",
       "subtitle": "Remote desktop client optimized for Mac screen sharing",
       "localizedDescription": "Open Screen Sharing is a free and open-source remote desktop client optimized for Mac screen sharing and public networks, while also offering first-class support for standard VNC and RDP.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
       ],
@@ -3803,7 +3803,7 @@
       "developerName": "hugeBlack",
       "subtitle": "Open Parsec client for iOS/iPadOS",
       "localizedDescription": "An open-source Parsec client for iOS/iPadOS with mouse, keyboard, and touch-screen support.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/images/login.webp"
       ],
@@ -3835,7 +3835,7 @@
       "developerName": "huami1314",
       "subtitle": "iPhone client for Orca, the agent development environment",
       "localizedDescription": "Community-maintained iPhone client for Orca, the agent development environment: pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal, with Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
@@ -3869,7 +3869,7 @@
       "developerName": "MakrSas",
       "subtitle": "Apple Silicon macOS Ventura running inside an iPhone app",
       "localizedDescription": "Boots a real arm64 macOS Ventura guest on iPhone through Apple's own chain (AVPBooter, iBoot and XNU) on QEMU's apple-vm machine, with the GPU drawn through Metal by reims-vgpu. Requires JIT, a signing tool that adds the increased memory limit, and a macOS VM you make yourself. It is slow — light scenes reach 30–40 fps at best.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
       ],
@@ -3901,7 +3901,7 @@
       "developerName": "g8row",
       "subtitle": "On-device Google Photos backup",
       "localizedDescription": "An experimental, fully on-device iPhone app for backing up selected photos, videos, and albums to Google Photos.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/activity.webp"
@@ -3934,7 +3934,7 @@
       "developerName": "ComicSparks",
       "subtitle": "Ad-free Bika manga client for iOS and other platforms",
       "localizedDescription": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and transferring downloads between devices.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
@@ -3969,7 +3969,7 @@
       "developerName": "Starfallan",
       "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
       "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
@@ -4007,7 +4007,7 @@
       "developerName": "bggRGjQaUbCoE",
       "subtitle": "使用Flutter开发的BiliBili第三方客户端",
       "localizedDescription": "使用Flutter开发的BiliBili第三方客户端",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliPlus/images/bangumi.webp",
@@ -4042,7 +4042,7 @@
       "developerName": "Duke486",
       "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
       "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
@@ -4080,7 +4080,7 @@
       "developerName": "Eslzzyl",
       "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端",
       "localizedDescription": "基于 SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS/iPadOS/macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论系统、批量下载、数据导入导出、深色模式与主题自定义。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/detail.webp",
@@ -4114,7 +4114,7 @@
       "developerName": "playportdev",
       "subtitle": "PC games on your iPhone. Natively, no streaming.",
       "localizedDescription": "Playport runs Windows games, 64-bit and 32-bit, on a stock, non-jailbroken iPhone: install a game from your library onto the phone, pick up a controller and press Play. The game runs on the phone's own CPU and GPU — no PC, no cloud, no stream. Requires iOS 26 or later with JIT enabled through LocalDevVPN or StikDebug.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/library.webp",
@@ -4148,7 +4148,7 @@
       "developerName": "xmiguel911x",
       "subtitle": "PlayStation 3 emulator for iPhone and iPad",
       "localizedDescription": "A PlayStation 3 emulator for iPhone and iPad, built on RPCS3. Real games boot and play — the whole emulator core is exposed, with community game patches, trophies, play time, save data and 14 languages. Works with or without JIT.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/install.webp",
@@ -4182,7 +4182,7 @@
       "developerName": "liuchuancong",
       "subtitle": "基于 Flutter 的开源多平台直播聚合播放器",
       "localizedDescription": "纯粹直播（Pure Live）是一款基于 Flutter 的开源第三方多平台直播聚合播放器，支持 BiliBili、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 等平台，以及自定义 M3U/M3U8 直播源。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
@@ -4216,7 +4216,7 @@
       "developerName": "Michael-128",
       "subtitle": "Remote client for qBittorrent",
       "localizedDescription": "qBitControl is the definitive remote client for managing your qBittorrent downloads on iOS devices. With qBitControl, you can effortlessly add torrents, browse files, monitor your download progress, and manage your torrents, all while enjoying real-time statistics and a native iOS user interface.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/sc2.webp",
@@ -4252,7 +4252,7 @@
       "developerName": "TMaume",
       "subtitle": "Open-source Valorant companion for iOS",
       "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
@@ -4288,7 +4288,7 @@
       "developerName": "wm0104",
       "subtitle": "在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目",
       "localizedDescription": "借助 Codex 辅助开发的 iOS 简易 GitHub 工具：浏览仓库与代码、编辑提交、管理发行版与 Actions，并支持本地 Git 操作。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-repository.webp",
@@ -4324,7 +4324,7 @@
       "developerName": "TarbleFR",
       "subtitle": "Emulation frontend for iPhone and iPad",
       "localizedDescription": "An independently maintained iOS/iPadOS fork of NeoStation with a gamepad-friendly, console-style game library and embedded Libretro cores, MeloNX, Dolphin, ARMSX2 and RPCS3 runtimes, JIT workflows and support for user-supplied firmware, keys and BIOS.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/settings.webp"
@@ -4357,7 +4357,7 @@
       "developerName": "iam567",
       "subtitle": "大富翁4 高清重制版，新增歌舞伎町地图与大富豪模式",
       "localizedDescription": "《大富翁4》的高清重制版：Vite + TypeScript 重写的游戏本体，Capacitor 打包成 iOS App，规则依原版反组译还原，并加入新玩法「大富豪模式」与新地图「歌舞伎町」。支持 iPhone 与 iPad，iOS 15.0 及以上。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/01-title.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Rich4Renew/images/02-classic-taiwan.webp",
@@ -4396,7 +4396,7 @@
       "developerName": "seanhowarthdev",
       "subtitle": "Choose, test and move your iPhone's reported location",
       "localizedDescription": "Set a fixed reported location, preview and simulate Apple Maps walking routes, and save favourites and history — all from one map. Requires iOS 27 or newer, and guided LocalDevVPN-compatible sessions for Wi-Fi and mobile data.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/welcome.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Roam-Control/images/fixed-location.webp",
@@ -4430,7 +4430,7 @@
       "developerName": "ekomlenovic",
       "subtitle": "Slide the cars, free the red one.",
       "localizedDescription": "A free sliding-block traffic puzzle: slide the cars and trucks along their lanes to drive the red car out. 700+ campaign levels, daily and weekly challenges, a level creator and optional self-hosted multiplayer — no ads, no in-app purchases, no tracking.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/images/gameplay.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/images/map.webp",
@@ -4465,7 +4465,7 @@
       "developerName": "faroukbmiled",
       "subtitle": "On-device iOS app signer and installer",
       "localizedDescription": "RyukSign is an on-device app signer and installer for iOS, derived from Feather (by claration). Sign and install apps with a .p12 / .mobileprovision pair, manage tweaks (.dylib/.deb/.framework/.bundle/.appex), transfer files over HTTP/WebDAV, and track app updates — entirely on-device.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/main.webp"
       ],
@@ -4497,7 +4497,7 @@
       "developerName": "donbytyqi",
       "subtitle": "Torrent streaming client",
       "localizedDescription": "Torrent streaming client for iOS, iPadOS, tvOS and Mac (Catalyst), written in SwiftUI. Streams come from Stremio-compatible addons and play through a vendored libtorrent engine feeding VLC.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SceneBox/images/search.webp",
@@ -4531,7 +4531,7 @@
       "developerName": "lollipopkit",
       "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
       "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
@@ -4569,7 +4569,7 @@
       "developerName": "xibrox",
       "subtitle": "Personal anime and manga library manager for iOS",
       "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/home.webp",
@@ -4604,7 +4604,7 @@
       "developerName": "SideStore Team",
       "subtitle": "Untethered alternative app store for iOS",
       "localizedDescription": "SideStore is an untethered, community-driven alternative app store for non-jailbroken iOS devices. It resigns and installs .ipa files with your personal Apple ID and refreshes them in the background, so sideloading no longer requires AltServer.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/apps.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/browse.webp"
@@ -4637,7 +4637,7 @@
       "developerName": "akinal5765-byte",
       "subtitle": "面向 iPhone 与 iPad 的原生胶片与印相模拟器",
       "localizedDescription": "一张照片要经历相机输入、胶片、显影、放印与扫描。选好胶片与相纸，再用曝光、显影反差、滤镜与画幅尺寸塑造影像，颗粒、光晕与片边都在同一条成像管线中生成。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/canvas.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/panel.webp",
@@ -4671,7 +4671,7 @@
       "developerName": "June6699",
       "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器",
       "localizedDescription": "简简单单的看直播（Simple Live）是一款使用 Flutter 开发的开源多平台直播聚合播放器，支持虎牙、斗鱼、BiliBili、抖音、快手等平台的直播与弹幕，并内置公开的 IPTV 直播源。支持关注、标签、历史与弹幕屏蔽词，配置可导入导出，并可通过房间服务、局域网或 WebDAV 同步。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/category.webp",
@@ -4705,7 +4705,7 @@
       "developerName": "team-spotube",
       "subtitle": "Cross-platform open-source music streaming app",
       "localizedDescription": "A cross-platform, extensible open-source music streaming platform. Bring your own music metadata, playlists and audio sources through community plugins, with time-synced lyrics, downloadable tracks and no telemetry or user data collection.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-2.webp",
@@ -4741,7 +4741,7 @@
       "developerName": "ishtiaq156",
       "subtitle": "Your Mac's activity, at a glance",
       "localizedDescription": "View your Mac's system activity on iPhone over a local encrypted connection. A native, local-first system monitor with a lightweight Mac companion and a mobile dashboard.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/images/link.webp"
       ],
@@ -4773,7 +4773,7 @@
       "developerName": "StikDebug",
       "subtitle": "On-device JIT enabler and device toolbox.",
       "localizedDescription": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice. Note: requires LocalDevVPN and cannot be used inside LiveContainer to enable JIT for that same LiveContainer.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
@@ -4807,7 +4807,7 @@
       "developerName": "AsrielXuwu",
       "subtitle": "原生 iOS SwiftUI 酷安客户端",
       "localizedDescription": "原生 SwiftUI 开发的第三方酷安客户端，支持 Liquid Glass 液态玻璃界面、实况/HDR 图片、私信、收藏夹同步与关键词过滤。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed.webp",
@@ -4844,7 +4844,7 @@
       "developerName": "nekohasekai",
       "subtitle": "The universal iOS automation platform",
       "localizedDescription": "Swipt automates this iPhone or iPad with JavaScript swiplets. It bundles a TypeScript SDK built on CoreDevice and the accessibility services, plus an MCP-compatible API for driving and debugging swiplets from your computer.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
@@ -4878,7 +4878,7 @@
       "developerName": "ndgthuan",
       "subtitle": "Turn your private Telegram storage into a cloud drive",
       "localizedDescription": "TDrive turns your private Telegram storage into a drive you can browse, search, preview, share and mount, with an AI assistant, automatic photo backup and client-side encryption. Requires Telegram API credentials from my.telegram.org.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_01_home_drive_switcher.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
@@ -4913,7 +4913,7 @@
       "developerName": "infinityf4p",
       "subtitle": "基于 SwiftUI 的第三方百度贴吧客户端",
       "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端。未登录访客即可浏览首页推荐、进吧与吧内列表、帖子详情与楼中楼、搜索、图片缩放与视频播放；登录后支持消息、关注与粉丝、收藏帖子（与官方客户端同步）、每日签到、点赞与发帖回复。另有关键词/用户/贴吧屏蔽、浏览历史与阅读位置恢复、iPad 双栏布局，以及 `tiebapure://` 深链接。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
@@ -4947,7 +4947,7 @@
       "developerName": "Suwayomi",
       "subtitle": "Native manga & manhwa reader for Suwayomi-Server",
       "localizedDescription": "Tsumiru is a native client for reading manga & manhwa from a Suwayomi-Server instance, built for long webtoon binges. Offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/update.webp"
@@ -4980,7 +4980,7 @@
       "developerName": "Inuka Asith",
       "subtitle": "Use your iPhone and your computers as one desk",
       "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
@@ -5016,7 +5016,7 @@
       "developerName": "Unbound Team",
       "subtitle": "A client modification for Discord on mobile.",
       "localizedDescription": "A client modification for the official Discord mobile app. Install plugins, themes, fonts, and icon packs on Discord without patching the app manually.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/icons.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/images/plugins.webp",
@@ -5050,7 +5050,7 @@
       "developerName": "osy",
       "subtitle": "Virtual machines for iOS",
       "localizedDescription": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad.\n\nThis version requires using AltJIT. Install UTM SE for slower emulation without JIT.\n\nMore information at https://getutm.app/\n\nFeatures:\n\n• Emulate any Processor\n30+ processors supported by qemu including x86_64, ARM64, and RISC-V\n• Run any Operating System\nWindows, Linux, and more natively and securely on iOS within an App\n• Fast Emulation\nPara-virtualization with SPICE and JIT compilation with TCG\n• High Compatibility\niOS 14+ supported. Works on iPhone and iPad. No jailbreak needed\n• Free and Open Source\nUTM and its dependencies are all free and open source\n• Easy to Use\nConfigure and customize your VM in a native UI",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/settings.webp",
@@ -5084,7 +5084,7 @@
       "developerName": "CyrilPeng",
       "subtitle": "跨平台漫画阅读器",
       "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
@@ -5119,7 +5119,7 @@
       "developerName": "vrcm-team",
       "subtitle": "Bring your VRChat social life to your phone",
       "localizedDescription": "VRCM is a cross-platform VRChat companion focused on social connection and convenience. Explore your social circles, remember time spent together, and move smoothly from shared links to worlds, interactions, and real-world meetups.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Friend-Network.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Gallery-Mobile.webp",
@@ -5153,7 +5153,7 @@
       "developerName": "kolbicz",
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
       ],
@@ -5185,7 +5185,7 @@
       "developerName": "Kianuni",
       "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具",
       "localizedDescription": "面向 iOS 26.2+ / iOS 27.x 的零依赖、100% 物理只读沙盒逃逸检测引擎、Mach-O 静态二进制审计与多端固件 CVE 防护系统",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/dashboard.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/firmware.webp",
@@ -5219,7 +5219,7 @@
       "developerName": "MchinaMd57764",
       "subtitle": "File browser and maintenance panel for your own app containers",
       "localizedDescription": "An iOS toolkit built on an App Group container-query primitive: browse, clean and inspect your own app data containers without a jailbreak. Includes a file browser, cache scan, device info, a MobileGestalt cache panel and data lenses, with a bilingual UI and iPhone/iPad layouts.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/files.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/settings.webp",
@@ -5253,7 +5253,7 @@
       "developerName": "suversal",
       "subtitle": "本机虚拟定位与步行路线测试工具",
       "localizedDescription": "WrapPin 是 Sean Howarth 原项目 Roam Control 的非官方社区中文分支，可通过设备配对在 iPhone 上选择固定位置、模拟步行或驾车路线，并在停止时恢复真实位置。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/fixed-location.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
@@ -5288,7 +5288,7 @@
       "developerName": "alibusut",
       "subtitle": "YouTube mod with customizable tweaks",
       "localizedDescription": "YouPro mod of YouTube for iOS. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and a host of customizable tweaks.",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp"
@@ -5322,7 +5322,7 @@
       "developerName": "mcxen",
       "subtitle": "轻量、纯净的多源 RSS 阅读器",
       "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
@@ -5356,7 +5356,7 @@
       "developerName": "huamurui",
       "subtitle": "轻量、纯净的第三方知乎客户端",
       "localizedDescription": "基于 React Native (Expo) 构建的轻量级第三方知乎客户端，无广告，支持多账号切换、游客模式、全局主题色自定义与深色模式，可查看热榜、推荐、回答、文章、想法与评论区，并支持从 GitHub Releases 自动更新。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/detail.webp",
@@ -5390,7 +5390,7 @@
       "developerName": "Aminark",
       "subtitle": "搜书快一点，读书舒服一点",
       "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
-      "iconURL": "https://wsrv.nl/?url=raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp&output=png&w=256",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",

@@ -81,15 +81,6 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
 }
 
 
-def png_icon(url):
-    """商店客户端不显示 webp 图标、GitHub 头像跳转也常加载失败，
-    统一经 wsrv.nl 转成直达 PNG。自己的/托管的直达 PNG 不走代理。"""
-    if not url:
-        return url
-    if url.endswith(".webp") or re.fullmatch(r"https://github\.com/[^/]+\.png", url):
-        return "https://wsrv.nl/?url=" + urllib.parse.quote(url.split("://",1)[1], safe="/") + "&output=png&w=256"
-    return url
-
 def fetch(url, headers=None):
     req = urllib.request.Request(url, headers={**UA, **(headers or {})})
     return urllib.request.urlopen(req, timeout=60)
@@ -326,9 +317,7 @@ for entry in alt_apps:
         seen.add(entry["bundleIdentifier"])
         add_alt(entry)
 
-for a in apps:  # webp/头像/Release资产(octet-stream)图标转 PNG，商店才能显示
-    if a["name"] not in {"imusic", "阅读", "GitHub 商店"}:
-        a["iconURL"] = png_icon(a.get("iconURL"))
+# 图标一律直连原始地址，不走图片代理（wsrv.nl 代理在牛哥手机商店里全灰，2026-12-24）
 
 now = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
 out = {"name": "牛哥的插件源", "identifier": "com.dlyuanfen.source",
