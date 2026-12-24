@@ -81,18 +81,23 @@ struct DiscoverView: View {
                         }
                     }
                 }
-                if filter != .ipa {
-                    Section(Config.pluginSourceName) {
-                        if store.sourcePlugins.isEmpty {
-                            Text(store.sourceError ?? "正在加载插件源…")
-                                .font(.footnote)
-                                .foregroundColor(.secondary)
-                        }
-                        ForEach(store.sourcePlugins) { plugin in
-                            SourcePluginRow(plugin: plugin) { url in
-                                shareItem = ShareItem(url: url)
-                            } onError: { message in
-                                downloadError = message
+                ForEach(store.sourceSections) { section in
+                    let items = filter == .ipa ? section.ipas
+                        : filter == .plugin ? section.plugins
+                        : section.plugins + section.ipas
+                    if !items.isEmpty || section.error != nil {
+                        Section(section.name) {
+                            if items.isEmpty {
+                                Text(section.error ?? "正在加载订阅源…")
+                                    .font(.footnote)
+                                    .foregroundColor(.secondary)
+                            }
+                            ForEach(items) { plugin in
+                                SourcePluginRow(plugin: plugin, sourceName: section.name) { url in
+                                    shareItem = ShareItem(url: url)
+                                } onError: { message in
+                                    downloadError = message
+                                }
                             }
                         }
                     }
@@ -157,13 +162,16 @@ struct SourcePluginRow: View {
     @EnvironmentObject private var store: AppStore
     @ObservedObject private var downloader: Downloader
     let plugin: SourcePlugin
+    let sourceName: String
     let onDownloaded: (URL) -> Void
     let onError: (String) -> Void
 
     init(plugin: SourcePlugin,
+         sourceName: String,
          onDownloaded: @escaping (URL) -> Void,
          onError: @escaping (String) -> Void) {
         self.plugin = plugin
+        self.sourceName = sourceName
         self.onDownloaded = onDownloaded
         self.onError = onError
         self.downloader = AppStore.shared.downloader
@@ -173,7 +181,7 @@ struct SourcePluginRow: View {
         HStack(spacing: 12) {
             ZStack {
                 Color(.secondarySystemFill)
-                Image(systemName: "puzzlepiece.extension")
+                Image(systemName: plugin.filename.hasSuffix(".ipa") ? "app.badge" : "puzzlepiece.extension")
                     .foregroundColor(.secondary)
             }
             .frame(width: 48, height: 48)
@@ -238,7 +246,7 @@ struct SourcePluginRow: View {
 
     private func download() async {
         do {
-            let url = try await store.download(sourcePlugin: plugin)
+            let url = try await store.download(sourcePlugin: plugin, sourceName: sourceName)
             onDownloaded(url)
         } catch {
             onError((error as? LocalizedError)?.errorDescription

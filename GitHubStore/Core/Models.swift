@@ -216,6 +216,16 @@ enum Format {
 struct PluginSourceIndex: Codable {
     let updatedAt: String?
     let plugins: [SourcePlugin]
+    let ipas: [SourcePlugin]?
+}
+
+/// 一个订阅源的加载结果（发现页一个 Section）
+struct SourceSection: Identifiable {
+    var id: String { name }
+    let name: String
+    var plugins: [SourcePlugin] = []
+    var ipas: [SourcePlugin] = []
+    var error: String?
 }
 
 struct SourcePlugin: Codable, Identifiable, Hashable {

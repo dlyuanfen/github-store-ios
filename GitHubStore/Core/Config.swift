@@ -13,7 +13,9 @@ enum Config {
     static let backgroundRefreshTaskID = "com.dlyuanfen.githubstore.refresh"
     static let appVersion = "1.1.0"
 
-    /// 内置插件源（Alxa）
-    static let pluginSourceName = "Alxa 插件源"
-    static let pluginSourceURL = "https://raw.githubusercontent.com/iLuxb/Alxa-GnoixPlugin/main/index.json"
+    /// 内置订阅源：自己的源（插件 + IPA）在前，Alxa 源在后
+    static let pluginSources: [(name: String, url: String)] = [
+        ("牛哥的插件源", "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json"),
+        ("Alxa 插件源", "https://raw.githubusercontent.com/iLuxb/Alxa-GnoixPlugin/main/index.json"),
+    ]
 }
