@@ -72,7 +72,7 @@ ALTGALLERY_URL = "https://raw.githubusercontent.com/bebound/AltGallery/master/al
 APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, build, 实际版本, privacy
     "dlyuanfen/imusic": ("音乐播放器", "imusic：基于 Antunes 的音乐播放器 IPA，与 Gnoix 插件同步发布。",
         "https://raw.githubusercontent.com/dlyuanfen/imusic/main/ipa/AppIcon.appiconset/AppIcon.png",
-        "FF2D55", "music", "16.0", "1", "1.14.0",
+        "FF2D55", "music", "16.0", "1", None,
         {"NSPhotoLibraryAddUsageDescription": "用于把分享的评论卡片保存到相册。"}),
     "dlyuanfen/yuedu": ("小说阅读器", "阅读：小说阅读器 IPA，与 Gnoix 插件同步发布，支持书源、本地导入与听书。",
         "https://raw.githubusercontent.com/dlyuanfen/yuedu/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
@@ -88,8 +88,14 @@ def fetch(url, headers=None):
     return urllib.request.urlopen(req, timeout=60)
 
 def get_json(url):
-    with fetch(url) as r:
-        return json.load(r)
+    last = None
+    for _ in range(3):  # raw CDN 偶发失败/滞后时重试，避免插件 sha/changelog 丢失
+        try:
+            with fetch(url) as r:
+                return json.load(r)
+        except Exception as e:
+            last = e
+    raise last
 
 def latest_assets(repo):
     with fetch(f"https://github.com/{repo}/releases/latest") as r:
@@ -193,6 +199,12 @@ for repo, name, plugin, bundle in OWN:
     version = tag.lstrip("v")
     changelog = ""
     plugin_sha = {}
+    try:  # IPA sha 从 update-ipa.json 取（imusic 有此通道）
+        upd_ipa = get_json(f"https://raw.githubusercontent.com/{repo}/main/update-ipa.json")
+        if upd_ipa.get("downloadURL") and upd_ipa.get("sha256"):
+            old_sha[upd_ipa["downloadURL"]] = upd_ipa["sha256"]
+    except Exception:
+        pass
     if plugin:
         try:
             upd = get_json(f"https://raw.githubusercontent.com/{repo}/main/update.json")
