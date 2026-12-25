@@ -17,7 +17,7 @@ SOURCE_URL = "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/
 OWN = [
     ("dlyuanfen/imusic", "imusic", ("antunes", "AntunesPluginEntry"), "com.dlyuanfen.imusic"),
     ("dlyuanfen/yuedu", "阅读", ("banye", "BanyePluginEntry"), "com.dlyuanfen.yuedu"),
-    ("dlyuanfen/hongguo", "红果", ("hongguo", "HongguoPluginEntry"), None),
+    ("dlyuanfen/hongguo", "红果", ("hongguo", "HongguoPluginEntry"), "com.dlyuanfen.hongguo"),
     ("dlyuanfen/github-store-ios", "GitHub 商店", None, "com.dlyuanfen.githubstore"),
 ]
 # 收藏仓库：repo, 显示名, 优先资产名(子串,None=第一个.ipa), 官方源json(有则直接合并其apps[0])
@@ -78,6 +78,11 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
     "dlyuanfen/yuedu": ("小说阅读器", "阅读：小说阅读器 IPA，与 Gnoix 插件同步发布，支持书源、本地导入与听书。",
         "https://raw.githubusercontent.com/dlyuanfen/yuedu/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
         "0A84FF", "books", "17.0", "2", None, {}),
+    "dlyuanfen/hongguo": ("短剧播放器", "红果：短剧客户端 IPA，与 Gnoix 插件同步发布，无底栏小房子导航。",
+        "https://raw.githubusercontent.com/OOIUa/hongguo-ios/main/distribution/icon.png",
+        "FF3B30", "entertainment", "16.0", "6", None,
+        {"NSLocalNetworkUsageDescription": "用于发现同一局域网内的 DLNA 电视，在你选择设备后投放当前剧集。",
+         "NSPhotoLibraryAddUsageDescription": "用于把红果账号登录二维码保存到相册，便于在另一台设备上扫码。"}),
     "dlyuanfen/github-store-ios": ("GitHub 仓库商店", "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
         "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
         "24292F", "utilities", "16.0", "2", None, {}),
