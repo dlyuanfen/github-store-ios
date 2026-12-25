@@ -28,6 +28,7 @@ COLLECTED = [
     ("OOIUa/hongguo-ios", "红果独立版", None, "https://github.com/OOIUa/hongguo-ios/releases/latest/download/source.json"),
     ("Anyu1014/Antunes", "Antunes", None, None),
     ("huami1314/WCLab", "WCLab", None, None),
+    ("huami1314/mloc", "MLoc", None, None),
     ("LiveContainer/LiveContainer", "LiveContainer", "LiveContainer.ipa", None),
     ("Re13orn/IPA-Decrypt", "IPA-Decrypt", None, None),
     ("hseons/WQManager", "WQManager", "WQManager-", None),
@@ -40,8 +41,8 @@ COLLECTED = [
 ]
 # 收藏但走 AltGallery 条目（图标/版本现成）：排在收藏区、AltGallery 全量之前
 FAVORITES_ALT = ["Beans Music", "DouDuo", "GuoDuo", "i短剧", "KMusic", "Kumone"]
-# 置顶（牛哥指定 iPadn 最上，2026-12-24）：apps/ipas 都排第一
-PINNED_BUNDLES = ["app.local.iPadn"]
+# 置顶（牛哥指定 MLoc 最上、iPadn 第二，2026-12-25）：apps/ipas 都排最前
+PINNED_BUNDLES = ["com.huami.mloc", "app.local.iPadn"]
 # 牛哥同意托管到自己 GitHub 的闭源/下架应用：包在 github-store-ios 的
 # hosted-apps 预发布 Release（必须保持 pre-release，否则 latest 会顶掉商店 IPA）。
 # 本地包在 hosted/ 目录（不入仓，浏览器上传 Release 资产）。
@@ -161,6 +162,9 @@ if out_path.exists():
 old_sha.setdefault(
     "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
     "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c")
+old_sha.setdefault(
+    "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+    "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562")
 
 plugins, ipas, apps = [], [], []
 

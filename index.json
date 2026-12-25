@@ -6,8 +6,43 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-25T16:54:57+08:00",
+  "updatedAt": "2026-12-25T18:44:13+08:00",
   "apps": [
+    {
+      "name": "MLoc",
+      "bundleIdentifier": "com.huami.mloc",
+      "developerName": "huami1314",
+      "subtitle": "huami1314/mloc 收藏应用",
+      "localizedDescription": "MLoc（huami1314/mloc），牛哥收藏，来自作者 GitHub Release。",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "0A84FF",
+      "category": "utilities",
+      "version": "1.4",
+      "versionDate": "2026-12-22T22:00:33Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+      "size": 4095886,
+      "sha256": "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "43",
+          "date": "2026-12-22T22:00:33Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+          "size": 4095886,
+          "sha256": "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "MLoc keeps a low-power location session alive so the simulated location stays active while you switch to other apps.",
+          "NSLocationWhenInUseUsageDescription": "MLoc uses your location to show and recenter on your real position after a location session stops, and to show the weather where you are."
+        }
+      }
+    },
     {
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
@@ -479,20 +514,20 @@
       "iconURL": "https://github.com/FrizzleM.png",
       "tintColor": "0A84FF",
       "category": "utilities",
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T18:52:21Z",
+      "version": "2.7.0",
+      "versionDate": "2026-12-24T21:44:56Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+      "size": 13499342,
       "sha256": null,
       "versions": [
         {
-          "version": "2.6.0",
+          "version": "2.7.0",
           "buildVersion": "1",
-          "date": "2026-12-20T18:52:21Z",
+          "date": "2026-12-24T21:44:56Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-          "size": 13030842,
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+          "size": 13499342,
           "sha256": null,
           "minOSVersion": "17.4"
         }
@@ -5569,6 +5604,17 @@
   ],
   "ipas": [
     {
+      "id": "com.huami.mloc",
+      "name": "MLoc",
+      "filename": "MLoc.ipa",
+      "version": "1.4",
+      "fileSize": 4095886,
+      "sha256": "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562",
+      "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+      "updatedAt": "2026-12-22T22:00:33Z",
+      "changelog": ""
+    },
+    {
       "id": "app.local.iPadn",
       "name": "iPadn",
       "filename": "iPadn-2.3.5-lite-unsigned.ipa",
@@ -5715,11 +5761,11 @@
       "id": "com.frizzlem.sideinstaller",
       "name": "SideInstaller",
       "filename": "SideInstaller.ipa",
-      "version": "2.6.0",
-      "fileSize": 13030842,
+      "version": "2.7.0",
+      "fileSize": 13499342,
       "sha256": null,
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "updatedAt": "2026-12-20T18:52:21Z",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+      "updatedAt": "2026-12-24T21:44:56Z",
       "changelog": ""
     },
     {
