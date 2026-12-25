@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-26T04:20:58+08:00",
+  "updatedAt": "2026-12-26T04:24:37+08:00",
   "apps": [
     {
       "name": "MLoc",
@@ -5597,10 +5597,10 @@
       "apiVersion": 1,
       "entryClass": "HongguoPluginEntry",
       "fileSize": 6189574,
-      "sha256": null,
+      "sha256": "279918570523fa0c689d394a329d0d0be97b7e1bdd684a801aaeb87fdad9afe0",
       "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.5/hongguo.gnoixplugin",
       "updatedAt": "2026-12-25T20:17:04Z",
-      "changelog": "下一集播放失败自动重试（最多5次，不弹错误页）；看当前集时自动预缓冲下一集，预缓冲失败自动重试。未经手机验证。"
+      "changelog": "小窗播放改造：开启后不立即弹出，切换应用或进入后台时自动进入画中画，返回应用时自动恢复原播放器，反复进出后台均可生效。插件版以 Gnoix 宿主后台与画中画能力为准。未经真机验证。"
     }
   ],
   "ipas": [
