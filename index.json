@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-25T15:33:00+08:00",
+  "updatedAt": "2026-12-25T16:54:57+08:00",
   "apps": [
     {
       "name": "iPadn",
@@ -86,20 +86,20 @@
       "iconURL": "https://raw.githubusercontent.com/dlyuanfen/yuedu/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "0A84FF",
       "category": "books",
-      "version": "1.6.7",
-      "versionDate": "2026-12-25T06:20:43Z",
+      "version": "1.6.8",
+      "versionDate": "2026-12-25T08:50:29Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.7/yuedu.ipa",
-      "size": 5338531,
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.8/yuedu.ipa",
+      "size": 5355675,
       "sha256": null,
       "versions": [
         {
-          "version": "1.6.7",
+          "version": "1.6.8",
           "buildVersion": "2",
-          "date": "2026-12-25T06:20:43Z",
+          "date": "2026-12-25T08:50:29Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.7/yuedu.ipa",
-          "size": 5338531,
+          "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.8/yuedu.ipa",
+          "size": 5355675,
           "sha256": null,
           "minOSVersion": "17.0"
         }
@@ -5544,14 +5544,14 @@
       "id": "banye",
       "name": "阅读",
       "filename": "banye.gnoixplugin",
-      "version": "1.6.7",
+      "version": "1.6.8",
       "apiVersion": 1,
       "entryClass": "BanyePluginEntry",
-      "fileSize": 4911345,
-      "sha256": "d5e2123d6567eb9ae724ee3edf43bdf7da9cb97eab61040147755c55134e282b",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.7/banye.gnoixplugin",
-      "updatedAt": "2026-12-25T06:20:39Z",
-      "changelog": "修复 GitHub 登录点打开授权页就取消：授权页改应用内 Safari 打开（不再外部跳转收起登录页）、取消登录改二次确认防连带触发、等待授权独立保存返回自动继续。未经手机验证。"
+      "fileSize": 4936073,
+      "sha256": "87146de5ecf53fcb83a20a97230868a4f2d241704f2c4a4158c37955226f789c",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.8/banye.gnoixplugin",
+      "updatedAt": "2026-12-25T08:50:25Z",
+      "changelog": "修复 GitHub 登录：授权页改插件内嵌网页打开（1.6.7 应用内 Safari 在宿主会把设置页一起关掉），不弹层不外部跳转，取消二次确认，等待授权返回自动继续。未经手机验证。"
     },
     {
       "id": "hongguo",
@@ -5594,11 +5594,11 @@
       "id": "com.dlyuanfen.yuedu",
       "name": "阅读",
       "filename": "yuedu.ipa",
-      "version": "1.6.7",
-      "fileSize": 5338531,
+      "version": "1.6.8",
+      "fileSize": 5355675,
       "sha256": null,
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.7/yuedu.ipa",
-      "updatedAt": "2026-12-25T06:20:43Z",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.8/yuedu.ipa",
+      "updatedAt": "2026-12-25T08:50:29Z",
       "changelog": ""
     },
     {
