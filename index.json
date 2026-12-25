@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-26T02:12:00+08:00",
+  "updatedAt": "2026-12-26T02:31:17+08:00",
   "apps": [
     {
       "name": "MLoc",
@@ -153,21 +153,21 @@
       "iconURL": "https://raw.githubusercontent.com/OOIUa/hongguo-ios/main/distribution/icon.png",
       "tintColor": "FF3B30",
       "category": "entertainment",
-      "version": "1.2.3",
-      "versionDate": "2026-12-25T14:48:01Z",
+      "version": "1.2.4",
+      "versionDate": "2026-12-25T18:27:37Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.3/hongguo.ipa",
-      "size": 5203094,
-      "sha256": "d4bd5ec990071c904ef0d61ee9c816a2843088b9855370c0606ea57902fcc8ef",
+      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.4/hongguo.ipa",
+      "size": 5208723,
+      "sha256": "6fac0425e2174863494d8f2e41517cdad869eaa3cee481de9d8e25943ea221e7",
       "versions": [
         {
-          "version": "1.2.3",
+          "version": "1.2.4",
           "buildVersion": "6",
-          "date": "2026-12-25T14:48:01Z",
+          "date": "2026-12-25T18:27:37Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.3/hongguo.ipa",
-          "size": 5203094,
-          "sha256": "d4bd5ec990071c904ef0d61ee9c816a2843088b9855370c0606ea57902fcc8ef",
+          "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.4/hongguo.ipa",
+          "size": 5208723,
+          "sha256": "6fac0425e2174863494d8f2e41517cdad869eaa3cee481de9d8e25943ea221e7",
           "minOSVersion": "16.0"
         }
       ],
@@ -5593,14 +5593,14 @@
       "id": "hongguo",
       "name": "红果",
       "filename": "hongguo.gnoixplugin",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "apiVersion": 1,
       "entryClass": "HongguoPluginEntry",
-      "fileSize": 6183186,
-      "sha256": "9b08676987bb26d576f9b43578d55b4e09aa6339a38216fef45030276ff4ac95",
-      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.3/hongguo.gnoixplugin",
-      "updatedAt": "2026-12-24T18:20:04Z",
-      "changelog": "去除下滑闪封面。"
+      "fileSize": 6188917,
+      "sha256": "30cbcb6b4eeaea6d5be3bb5a6e2c95b5957a4221328483d38c18e57a6a5bbec8",
+      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.4/hongguo.gnoixplugin",
+      "updatedAt": "2026-12-25T18:27:34Z",
+      "changelog": "下一集播放失败自动重试（最多5次，不弹错误页）；看当前集时自动预缓冲下一集，预缓冲失败自动重试。未经手机验证。"
     }
   ],
   "ipas": [
@@ -5652,11 +5652,11 @@
       "id": "com.dlyuanfen.hongguo",
       "name": "红果",
       "filename": "hongguo.ipa",
-      "version": "1.2.3",
-      "fileSize": 5203094,
-      "sha256": "d4bd5ec990071c904ef0d61ee9c816a2843088b9855370c0606ea57902fcc8ef",
-      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.3/hongguo.ipa",
-      "updatedAt": "2026-12-25T14:48:01Z",
+      "version": "1.2.4",
+      "fileSize": 5208723,
+      "sha256": "6fac0425e2174863494d8f2e41517cdad869eaa3cee481de9d8e25943ea221e7",
+      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.4/hongguo.ipa",
+      "updatedAt": "2026-12-25T18:27:37Z",
       "changelog": ""
     },
     {
