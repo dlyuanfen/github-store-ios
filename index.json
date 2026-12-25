@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-25T09:27:21+08:00",
+  "updatedAt": "2026-12-25T09:32:44+08:00",
   "apps": [
     {
       "name": "iPadn",
@@ -118,21 +118,21 @@
       "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "24292F",
       "category": "utilities",
-      "version": "1.0",
-      "versionDate": "2026-12-22T01:38:15Z",
+      "version": "1.1.0",
+      "versionDate": "2026-12-25T01:30:06Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
-      "size": 344529,
-      "sha256": "db982d840f5f307d4ae10cc74234158d18a9fcc7701a95685d43b5ba847f49ea",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
+      "size": 380116,
+      "sha256": "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c",
       "versions": [
         {
-          "version": "1.0",
-          "buildVersion": "1",
-          "date": "2026-12-22T01:38:15Z",
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-25T01:30:06Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
-          "size": 344529,
-          "sha256": "db982d840f5f307d4ae10cc74234158d18a9fcc7701a95685d43b5ba847f49ea",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
+          "size": 380116,
+          "sha256": "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c",
           "minOSVersion": "16.0"
         }
       ],
@@ -5570,11 +5570,11 @@
       "id": "com.dlyuanfen.githubstore",
       "name": "GitHub 商店",
       "filename": "GitHubStore.ipa",
-      "version": "1.0",
-      "fileSize": 344529,
-      "sha256": "db982d840f5f307d4ae10cc74234158d18a9fcc7701a95685d43b5ba847f49ea",
-      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.0.0/GitHubStore.ipa",
-      "updatedAt": "2026-12-22T01:38:15Z",
+      "version": "1.1.0",
+      "fileSize": 380116,
+      "sha256": "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
+      "updatedAt": "2026-12-25T01:30:06Z",
       "changelog": ""
     },
     {

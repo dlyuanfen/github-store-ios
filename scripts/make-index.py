@@ -79,7 +79,7 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
         "0A84FF", "books", "17.0", "2", None, {}),
     "dlyuanfen/github-store-ios": ("GitHub 仓库商店", "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
         "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-        "24292F", "utilities", "16.0", "1", "1.0", {}),
+        "24292F", "utilities", "16.0", "2", None, {}),
 }
 
 
@@ -155,6 +155,10 @@ if out_path.exists():
                     old_sha[e["downloadURL"]] = e["sha256"]
     except Exception:
         pass
+# 新发版资产 expanded_assets 拿不到 digest，本地自检过的 sha 在此补齐
+old_sha.setdefault(
+    "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
+    "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c")
 
 plugins, ipas, apps = [], [], []
 
