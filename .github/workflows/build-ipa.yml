@@ -42,6 +42,22 @@ jobs:
           zip -qry GitHubStore.ipa Payload
           ls -lh GitHubStore.ipa
 
+      - name: Verify IPA version
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import plistlib
+          with open('Payload/GitHubStore.app/Info.plist', 'rb') as f:
+              info = plistlib.load(f)
+          version = info.get('CFBundleShortVersionString')
+          build = info.get('CFBundleVersion')
+          bundle = info.get('CFBundleIdentifier')
+          print(f'version={version} build={build} bundle={bundle}')
+          assert version == '1.1.0', f'expected version 1.1.0, got {version}'
+          assert str(build) == '2', f'expected build 2, got {build}'
+          assert bundle == 'com.dlyuanfen.githubstore', f'unexpected bundle {bundle}'
+          PY
+
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
