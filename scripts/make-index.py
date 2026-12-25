@@ -89,6 +89,8 @@ def fetch(url, headers=None):
 
 def get_json(url):
     last = None
+    if "raw.githubusercontent.com" in url:  # 防 raw CDN 旧缓存刷出空 sha/旧 changelog
+        url += ("&" if "?" in url else "?") + "t=" + str(int(datetime.now(timezone.utc).timestamp()))
     for _ in range(3):  # raw CDN 偶发失败/滞后时重试，避免插件 sha/changelog 丢失
         try:
             with fetch(url) as r:
