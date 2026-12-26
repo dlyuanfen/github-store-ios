@@ -22,6 +22,7 @@ OWN = [
 ]
 # 收藏仓库：repo, 显示名, 优先资产名(子串,None=第一个.ipa), 官方源json(有则直接合并其apps[0])
 COLLECTED = [
+    ("Kianuni/Erosion-CN", "Erosion-CN", None, "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json"),
     ("Wow-CaiCai/Coda", "Coda", None, "https://github.com/Wow-CaiCai/Coda/releases/latest/download/altstore.json"),
     ("soci-art/3uFPSync-iOS", "3uFPSync", None, None),
     ("huami1314/Facet", "Facet", None, None),
@@ -41,8 +42,8 @@ COLLECTED = [
 ]
 # 收藏但走 AltGallery 条目（图标/版本现成）：排在收藏区、AltGallery 全量之前
 FAVORITES_ALT = ["Beans Music", "DouDuo", "GuoDuo", "i短剧", "KMusic", "Kumone"]
-# 置顶（牛哥指定 MLoc 最上、iPadn 第二，2026-12-25）：apps/ipas 都排最前
-PINNED_BUNDLES = ["com.huami.mloc", "app.local.iPadn"]
+# 置顶（牛哥指定 Erosion-CN 最上、MLoc 第二、iPadn 第三，2026-12-26）：apps/ipas 都排最前
+PINNED_BUNDLES = ["com.jbdotparty.Erosion", "com.huami.mloc", "app.local.iPadn"]
 # 牛哥同意托管到自己 GitHub 的闭源/下架应用：包在 github-store-ios 的
 # hosted-apps 预发布 Release（必须保持 pre-release，否则 latest 会顶掉商店 IPA）。
 # 本地包在 hosted/ 目录（不入仓，浏览器上传 Release 资产）。
