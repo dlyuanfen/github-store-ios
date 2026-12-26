@@ -5,7 +5,7 @@ Gnoix/商店读 plugins/ipas，AltStore/SideStore 读 apps。
 任一仓库发新版后跑一次并推送 index.json，订阅方下拉刷新即跟上。
 不走 GitHub API（免限流）：latest 跳转 + expanded_assets 解析资产，
 bundle id/版本从 IPA 内 Info.plist 远程 range 读取（不整包下载）。"""
-import json, plistlib, re, struct, sys, urllib.parse, urllib.request, zlib
+import html as html_lib, json, plistlib, re, struct, sys, urllib.parse, urllib.request, zlib
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -49,7 +49,7 @@ PINNED_BUNDLES = ["com.huami.mloc", "app.local.iPadn"]
 HOSTED = [
     {"name": "香色闺阁", "bundleIdentifier": "com.appbox.StandarReader",
      "developerName": "香色闺阁", "subtitle": "小说阅读器",
-     "localizedDescription": "香色闺阁 2.56.1，牛哥收藏托管。",
+     "localizedDescription": "香色闺阁 2.56.1：小说阅读器，支持书源导入、本地书籍与听书。牛哥收藏托管，来自原作者包。",
      "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/xiangse.png",
      "tintColor": "0A84FF", "category": "books", "version": "2.56.1",
      "buildVersion": "2.56.1", "minOSVersion": "10.0", "size": 2256340,
@@ -59,7 +59,7 @@ HOSTED = [
                  "NSPhotoLibraryUsageDescription": "需要您的同意,才能读取照片用于自定义阅读背景,是否允许读取照片?"}},
     {"name": "源阅读", "bundleIdentifier": "com.yuedu.sourceread",
      "developerName": "源阅读", "subtitle": "小说阅读器",
-     "localizedDescription": "源阅读 1.5.0（已下架），牛哥收藏托管，支持书源导入。",
+     "localizedDescription": "源阅读 1.5.0（已下架）：小说阅读器，支持书源导入、换源、本地书籍与听书。牛哥收藏托管。",
      "iconURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/hosted-apps/yuanyuedu.png",
      "tintColor": "0A84FF", "category": "books", "version": "1.5.0",
      "buildVersion": "132", "minOSVersion": "11.0", "size": 30988826,
@@ -104,6 +104,124 @@ def get_json(url):
         except Exception as e:
             last = e
     raise last
+
+
+# ---- 说明充实：仓库 description + README 首段作简介，Release notes 作更新说明 ----
+# 商店端读 subtitle（短）/ localizedDescription（简介）/ versionDescription（最近更新说明），
+# ipas 读 changelog。AltGallery 条目不走这里，原说明保留。
+_meta_cache = {}
+
+def _clean_md(text, limit):
+    text = re.sub(r"```.*?```", " ", text, flags=re.S)
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)          # 图片/徽章
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)       # 链接留文字
+    text = re.sub(r"<[^>]+>", " ", text)
+    lines = []
+    for ln in text.splitlines():
+        ln = ln.strip().lstrip("#>*-+ ").strip()
+        ln = re.sub(r"[*_`~|]", "", ln)
+        ln = re.sub(r"\s+", " ", ln)
+        if len(ln) < 4 or ln.lower().startswith(("http", "www.")):
+            continue
+        if re.fullmatch(r"[-=:\s]+", ln):
+            continue
+        lines.append(ln)
+    out = "\n".join(lines)
+    return out[:limit].rstrip()
+
+def _readme_intro(repo):
+    for fn in ("README.md", "readme.md", "README.MD"):
+        try:
+            with fetch(f"https://raw.githubusercontent.com/{repo}/HEAD/{fn}") as r:
+                md = r.read().decode("utf-8", "ignore")
+        except Exception:
+            continue
+        # 跳过标题/徽章，取前几个有实质内容的段落
+        paras, cur = [], []
+        for ln in md.splitlines():
+            if ln.strip():
+                cur.append(ln)
+            elif cur:
+                paras.append("\n".join(cur)); cur = []
+        if cur:
+            paras.append("\n".join(cur))
+        picked = []
+        for para in paras:
+            cleaned = _clean_md(para, 500)
+            if len(cleaned) < 12:
+                continue
+            if cleaned.lower() in (repo.split("/")[1].lower(),) or " " not in cleaned and len(cleaned) < 30:
+                continue
+            if "://" in cleaned and len(cleaned) < 60:
+                continue
+            picked.append(cleaned)
+            if sum(len(x) for x in picked) > 500 or len(picked) >= 3:
+                break
+        if picked:
+            return "\n".join(picked)[:800]
+    return ""
+
+def repo_meta(repo):
+    """返回 (subtitle, 简介)。仓库 description + README 首段，抓不到返回空。"""
+    if repo in _meta_cache:
+        return _meta_cache[repo]
+    desc = ""
+    try:
+        with fetch(f"https://github.com/{repo}") as r:
+            page = r.read().decode("utf-8", "ignore")
+        m = re.search(r'<meta name="description" content="([^"]*)"', page)
+        if m:
+            desc = html_lib.unescape(m.group(1)).strip()
+            desc = re.sub(rf"\s*-\s*{re.escape(repo)}$", "", desc)
+            desc = re.sub(r"\s*Contribute to .*? development by creating an account on GitHub\.$", "", desc)
+    except Exception as e:
+        print(f"  仓库说明抓取失败 {repo}: {e}", file=sys.stderr)
+    intro = _readme_intro(repo)
+    parts = []
+    for part in (desc, intro):
+        if part and part not in "\n".join(parts):
+            parts.append(part)
+    full = "\n".join(parts)[:1000]
+    first = re.split(r"[。！？\n]", intro or desc)[0].strip()
+    subtitle = first[:60] if len(first) >= 6 else desc[:60]
+    _meta_cache[repo] = (subtitle, full)
+    return _meta_cache[repo]
+
+def release_notes(repo, tag):
+    if not tag:
+        return ""
+    try:
+        with fetch(f"https://github.com/{repo}/releases/tag/{urllib.parse.quote(tag, safe='')}") as r:
+            page = r.read().decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"  Release 说明抓取失败 {repo} {tag}: {e}", file=sys.stderr)
+        return ""
+    i = page.find("markdown-body")
+    if i < 0:
+        return ""
+    seg = page[i:]
+    seg = re.split(r">\s*Assets\b", seg)[0]
+    seg = re.sub(r"</(p|li|h[1-6]|tr|div)>|<br\s*/?>", "\n", seg)
+    seg = re.sub(r"<li[^>]*>", "- ", seg)
+    seg = re.sub(r"<[^>]+>", " ", seg)
+    seg = html_lib.unescape(seg)
+    seg = seg.split(">", 1)[-1] if seg.startswith("markdown-body") else seg
+    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in seg.splitlines()]
+    lines = [ln for ln in lines if ln and "Uh oh!" not in ln and "<" not in ln
+             and "data-view-component" not in ln]
+    return "\n".join(lines)[:2000].rstrip()
+
+def latest_tag(repo):
+    try:
+        with fetch(f"https://github.com/{repo}/releases/latest") as r:
+            return r.geturl().rstrip("/").split("/")[-1]
+    except Exception:
+        return None
+
+def _is_generic(text, name, repo):
+    t = (text or "").strip()
+    return (not t or "牛哥收藏" in t or "收藏应用" in t or "收藏托管" in t
+            or t in (name, repo) or len(t) < 10)
 
 def latest_assets(repo):
     with fetch(f"https://github.com/{repo}/releases/latest") as r:
@@ -173,24 +291,35 @@ old_sha.setdefault(
 
 plugins, ipas, apps = [], [], []
 
-def add_ipa(repo, name, url, developer, meta=None, app_entry=None):
+def add_ipa(repo, name, url, developer, meta=None, app_entry=None, tag=None, changelog_hint=""):
     size, date = head(url)
     filename = url.rsplit("/", 1)[-1]
-    if app_entry:  # 官方源条目：版本/bundle/icon 以官方为准
+    subtitle_m, desc_m = repo_meta(repo)
+    notes = changelog_hint or release_notes(repo, tag or latest_tag(repo))
+    if app_entry:  # 官方源条目：版本/bundle/icon 以官方为准，说明空/套话才补
         ver = (app_entry.get("versions") or [{}])[0].get("version") or app_entry.get("version")
         bundle = app_entry["bundleIdentifier"]
-        changelog = app_entry.get("versionDescription") or ""
+        changelog = app_entry.get("versionDescription") or notes
+        if _is_generic(app_entry.get("subtitle"), name, repo) and subtitle_m:
+            app_entry["subtitle"] = subtitle_m
+        if _is_generic(app_entry.get("localizedDescription"), name, repo) and desc_m:
+            app_entry["localizedDescription"] = desc_m
+        app_entry["versionDescription"] = changelog
+        if app_entry.get("versions"):
+            app_entry["versions"][0]["localizedDescription"] = changelog
         apps.append(app_entry)
     else:
         pl = remote_plist(url, size)
         bundle = pl.get("CFBundleIdentifier") or f"unknown.{repo.replace('/', '.').lower()}"
         ver = pl.get("CFBundleShortVersionString")
-        changelog = ""
+        changelog = notes
         subtitle, desc, icon, tint, category, min_os, build, actual, privacy = meta or (
-            f"{repo} 收藏应用", f"{name}（{repo}），牛哥收藏，来自作者 GitHub Release。",
+            subtitle_m or name, desc_m or f"{name}（{repo}），来自作者 GitHub Release。",
             f"https://github.com/{repo.split('/')[0]}.png", "0A84FF", "utilities",
             pl.get("MinimumOSVersion") or "16.0", pl.get("CFBundleVersion") or "1", None,
             {k: v for k, v in pl.items() if k.startswith("NS") and k.endswith("UsageDescription")})
+        if meta and desc_m and desc_m not in desc:  # 自有条目：原简介 + README 首段
+            desc = (desc + "\n" + desc_m)[:1000]
         ver = actual or ver
         apps.append({
             "name": name, "bundleIdentifier": bundle, "developerName": developer,
@@ -205,7 +334,7 @@ def add_ipa(repo, name, url, developer, meta=None, app_entry=None):
         })
     ipas.append({"id": bundle, "name": name, "filename": filename, "version": ver,
                  "fileSize": size, "sha256": old_sha.get(url), "downloadURL": url,
-                 "updatedAt": date, "changelog": changelog})
+                 "updatedAt": date, "changelog": changelog or release_notes(repo, tag)})
     print(f"  {name} {ver} {size}B")
 
 for repo, name, plugin, bundle in OWN:
@@ -234,12 +363,13 @@ for repo, name, plugin, bundle in OWN:
         if fn.endswith(".gnoixplugin") and plugin:
             size, date = head(url)
             plugins.append({"id": plugin[0], "name": name, "filename": fn, "version": version,
+                            "description": repo_meta(repo)[1],
                             "apiVersion": 1, "entryClass": plugin[1], "fileSize": size,
                             "sha256": plugin_sha.get(url) or old_sha.get(url), "downloadURL": url,
                             "updatedAt": date, "changelog": changelog})
             print(f"  插件 {name} {version}")
         elif fn.endswith(".ipa") and bundle:
-            add_ipa(repo, name, url, "牛哥 (dlyuanfen)", meta=APP_META[repo])
+            add_ipa(repo, name, url, "牛哥 (dlyuanfen)", meta=APP_META[repo], tag=tag, changelog_hint=changelog)
 
 for repo, name, prefer, source_url in COLLECTED:
     print(repo)
@@ -271,12 +401,12 @@ for repo, name, prefer, source_url in COLLECTED:
             entry.setdefault("size", entry["versions"][0].get("size"))
             entry.setdefault("version", entry["versions"][0].get("version"))
             entry.setdefault("versionDate", entry["versions"][0].get("date"))
-            add_ipa(repo, entry["name"], dl, repo.split("/")[0], app_entry=entry)
+            add_ipa(repo, entry["name"], dl, repo.split("/")[0], app_entry=entry, tag=latest_tag(repo))
         else:
             tag, urls = latest_assets(repo)
             ipas_url = [u for u in urls if u.endswith(".ipa")]
             url = next((u for u in ipas_url if prefer and prefer in u), ipas_url[0])
-            add_ipa(repo, name, url, repo.split("/")[0])
+            add_ipa(repo, name, url, repo.split("/")[0], tag=tag)
     except Exception as e:
         print(f"  跳过 {repo}: {e}", file=sys.stderr)
 
@@ -288,10 +418,11 @@ for h in HOSTED:
         "developerName": h["developerName"], "subtitle": h["subtitle"],
         "localizedDescription": h["localizedDescription"], "iconURL": h["iconURL"],
         "tintColor": h["tintColor"], "category": h["category"],
-        "version": h["version"], "versionDate": date, "versionDescription": "",
+        "version": h["version"], "versionDate": date,
+        "versionDescription": h["localizedDescription"],
         "downloadURL": h["downloadURL"], "size": h["size"], "sha256": h["sha256"],
         "versions": [{"version": h["version"], "buildVersion": h["buildVersion"],
-                      "date": date, "localizedDescription": "",
+                      "date": date, "localizedDescription": h["localizedDescription"],
                       "downloadURL": h["downloadURL"], "size": h["size"],
                       "sha256": h["sha256"], "minOSVersion": h["minOSVersion"]}],
         "appPermissions": {"entitlements": [], "privacy": h["privacy"]},
@@ -300,7 +431,7 @@ for h in HOSTED:
                  "filename": h["downloadURL"].rsplit("/", 1)[-1],
                  "version": h["version"], "fileSize": h["size"],
                  "sha256": h["sha256"], "downloadURL": h["downloadURL"],
-                 "updatedAt": date, "changelog": ""})
+                 "updatedAt": date, "changelog": h["localizedDescription"]})
     print(f"  托管 {h['name']} {h['version']}")
 
 # AltGallery 全合并：收藏在前（OWN+COLLECTED+FAVORITES_ALT），其余 Alt 应用在后，按 bundle 去重
