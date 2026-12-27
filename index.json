@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-27T22:43:12+08:00",
+  "updatedAt": "2026-12-27T23:25:41+08:00",
   "apps": [
     {
       "name": "Erosion-CN",
@@ -235,7 +235,7 @@
       "versions": [
         {
           "version": "1.6.9",
-          "buildVersion": "2",
+          "buildVersion": "3",
           "date": "2026-12-27T14:11:32Z",
           "localizedDescription": "新增 Edge 在线语音听书（六位发音人，免费无需 Key）、自动换源、听书定时关闭、章节预加载扩至后续三章、书源测速排序（快源优先）。未经手机验证。",
           "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.9/yuedu.ipa",
@@ -267,7 +267,7 @@
       "versions": [
         {
           "version": "1.2.8",
-          "buildVersion": "6",
+          "buildVersion": "11",
           "date": "2026-12-27T14:12:18Z",
           "localizedDescription": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。未经真机验证。",
           "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.8/hongguo.ipa",
@@ -293,21 +293,21 @@
       "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "tintColor": "24292F",
       "category": "utilities",
-      "version": "1.1.0",
-      "versionDate": "2026-12-25T01:30:06Z",
-      "versionDescription": "GitHub商店 1.1.0：发现页集成 Alxa 源与牛哥订阅源，修复双箭头，内置仓库更新为 imusic/阅读/红果。未经手机验证。",
-      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
-      "size": 380116,
-      "sha256": "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c",
+      "version": "1.1.1",
+      "versionDate": "2026-12-27T15:16:47Z",
+      "versionDescription": "修复设备码登录时网络中断导致授权失败，轮询期间自动重试。",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.1/GitHubStore.ipa",
+      "size": 380468,
+      "sha256": "a2627936cd55c93cd8f90ed010948452f331891f95094e672faabb7dd1960917",
       "versions": [
         {
-          "version": "1.1.0",
-          "buildVersion": "2",
-          "date": "2026-12-25T01:30:06Z",
-          "localizedDescription": "GitHub商店 1.1.0：发现页集成 Alxa 源与牛哥订阅源，修复双箭头，内置仓库更新为 imusic/阅读/红果。未经手机验证。",
-          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
-          "size": 380116,
-          "sha256": "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c",
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-12-27T15:16:47Z",
+          "localizedDescription": "修复设备码登录时网络中断导致授权失败，轮询期间自动重试。",
+          "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.1/GitHubStore.ipa",
+          "size": 380468,
+          "sha256": "a2627936cd55c93cd8f90ed010948452f331891f95094e672faabb7dd1960917",
           "minOSVersion": "16.0"
         }
       ],
@@ -5823,12 +5823,12 @@
       "id": "com.dlyuanfen.githubstore",
       "name": "GitHub 商店",
       "filename": "GitHubStore.ipa",
-      "version": "1.1.0",
-      "fileSize": 380116,
-      "sha256": "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c",
-      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
-      "updatedAt": "2026-12-25T01:30:06Z",
-      "changelog": "GitHub商店 1.1.0：发现页集成 Alxa 源与牛哥订阅源，修复双箭头，内置仓库更新为 imusic/阅读/红果。未经手机验证。"
+      "version": "1.1.1",
+      "fileSize": 380468,
+      "sha256": "a2627936cd55c93cd8f90ed010948452f331891f95094e672faabb7dd1960917",
+      "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.1/GitHubStore.ipa",
+      "updatedAt": "2026-12-27T15:16:47Z",
+      "changelog": "修复设备码登录时网络中断导致授权失败，轮询期间自动重试。"
     },
     {
       "id": "wow.caicai.coda",

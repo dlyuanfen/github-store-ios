@@ -288,6 +288,9 @@ old_sha.setdefault(
     "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
     "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c")
 old_sha.setdefault(
+    "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.1/GitHubStore.ipa",
+    "a2627936cd55c93cd8f90ed010948452f331891f95094e672faabb7dd1960917")
+old_sha.setdefault(
     "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
     "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562")
 
@@ -320,6 +323,8 @@ def add_ipa(repo, name, url, developer, meta=None, app_entry=None, tag=None, cha
             f"https://github.com/{repo.split('/')[0]}.png", "0A84FF", "utilities",
             pl.get("MinimumOSVersion") or "16.0", pl.get("CFBundleVersion") or "1", None,
             {k: v for k, v in pl.items() if k.startswith("NS") and k.endswith("UsageDescription")})
+        if pl.get("CFBundleVersion"):  # build 以包内 Info.plist 为准，APP_META 仅作兜底
+            build = pl["CFBundleVersion"]
         if meta and desc_m and desc_m not in desc:  # 自有条目：原简介 + README 首段
             desc = (desc + "\n" + desc_m)[:1000]
         ver = actual or ver
