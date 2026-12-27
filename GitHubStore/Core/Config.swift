@@ -11,7 +11,7 @@ enum Config {
 
     static let bundleID = "com.dlyuanfen.githubstore"
     static let backgroundRefreshTaskID = "com.dlyuanfen.githubstore.refresh"
-    static let appVersion = "1.1.0"
+    static let appVersion = "1.2.0"
 
     /// 内置订阅源：自己的源（插件 + IPA）在前，Alxa 源在后
     static let pluginSources: [(name: String, url: String)] = [

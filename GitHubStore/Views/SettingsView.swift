@@ -5,6 +5,7 @@ struct SettingsView: View {
     @EnvironmentObject private var store: AppStore
     @Environment(\.dismiss) private var dismiss
     @State private var copiedCode = false
+    @State private var notificationStatus: String = "检查中…"
 
     var body: some View {
         NavigationStack {
@@ -13,6 +14,7 @@ struct SettingsView: View {
                 notificationSection
                 aboutSection
             }
+            .task { await refreshNotificationStatus() }
             .navigationTitle("设置")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -104,12 +106,52 @@ struct SettingsView: View {
                         Task { _ = await Notifications.requestAuthorization() }
                     }
                 }
-            Text("App 会在后台定时检查你星标和关注的仓库（系统决定实际时间，通常几小时一次），发现新 release 就发通知。打开 App 时也会检查一次。单个仓库可在「关注」页左滑关提醒。")
+            Text("打开 App 时自动检查，之后每 15 分钟自动刷新一次；切到后台后由系统调度检查（最早 15 分钟，实际时间系统决定）。发现关注仓库有新 release 就弹窗通知。单个仓库可在「关注」页左滑关提醒。")
                 .font(.footnote)
                 .foregroundColor(.secondary)
+            LabeledContent("系统通知权限", value: notificationStatus)
+            if notificationStatus == "已拒绝" {
+                Button("去系统设置打开通知") {
+                    if let url = URL(string: UIApplication.openSettingsURLString) {
+                        UIApplication.shared.open(url)
+                    }
+                }
+            }
+            Button("发送测试通知") {
+                Task {
+                    if await Notifications.requestAuthorization() {
+                        Notifications.notifyTest()
+                    }
+                    await refreshNotificationStatus()
+                }
+            }
+            Button {
+                Task { await store.refreshFollowing(checkForUpdates: true) }
+            } label: {
+                if store.isRefreshingFollowing {
+                    HStack(spacing: 8) {
+                        ProgressView().controlSize(.small)
+                        Text("正在检查更新…")
+                    }
+                } else {
+                    Text("立即检查更新")
+                }
+            }
+            .disabled(store.isRefreshingFollowing || !store.isLoggedIn)
             if let last = store.lastCheckedAt {
                 LabeledContent("上次检查", value: DateParsing.relative(last))
             }
+        }
+    }
+
+    private func refreshNotificationStatus() async {
+        switch await Notifications.authorizationStatus() {
+        case .authorized, .provisional, .ephemeral:
+            notificationStatus = "已允许"
+        case .denied:
+            notificationStatus = "已拒绝"
+        default:
+            notificationStatus = "未申请"
         }
     }
 

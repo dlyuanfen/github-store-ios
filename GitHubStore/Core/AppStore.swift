@@ -23,6 +23,9 @@ final class AppStore: ObservableObject {
     /// fullName -> 用户已看过的 tag（红点判断）
     @Published private(set) var seenTags: [String: String] = [:]
     @Published private(set) var mutedRepos: Set<String> = []
+    /// fullName -> 已发过通知的 tag。单独记账，避免详情/发现页刷新缓存后
+    /// 把新版「吞掉」导致再也不弹窗（此前收不到通知的原因之一）。
+    @Published private(set) var notifiedTags: [String: String] = [:]
 
     // 设置
     @Published var notificationsEnabled: Bool {
@@ -41,6 +44,7 @@ final class AppStore: ObservableObject {
 
     private enum Keys {
         static let seenTags = "seenTags"
+        static let notifiedTags = "notifiedTags"
         static let mutedRepos = "mutedRepos"
         static let latestCache = "latestCache"
         static let following = "followingCache"
@@ -59,6 +63,7 @@ final class AppStore: ObservableObject {
     private init() {
         notificationsEnabled = defaults.object(forKey: Keys.notificationsEnabled) as? Bool ?? true
         seenTags = Self.load([String: String].self, key: Keys.seenTags, defaults: defaults) ?? [:]
+        notifiedTags = Self.load([String: String].self, key: Keys.notifiedTags, defaults: defaults) ?? [:]
         mutedRepos = Set(defaults.stringArray(forKey: Keys.mutedRepos) ?? [])
         latestCache = Self.load([String: CachedRelease].self, key: Keys.latestCache, defaults: defaults) ?? [:]
         following = Self.load([Repository].self, key: Keys.following, defaults: defaults) ?? []
@@ -91,6 +96,11 @@ final class AppStore: ObservableObject {
 
     /// 启动时恢复登录态并检查一次更新。
     func bootstrap() async {
+        Notifications.configure()
+        if notificationsEnabled {
+            // 已登录的老用户此前从没被申请过通知权限，这里补上
+            _ = await Notifications.requestAuthorization()
+        }
         if api.token != nil {
             await loadCurrentUser()
             await refreshFollowing(checkForUpdates: true)
@@ -168,7 +178,9 @@ final class AppStore: ObservableObject {
                                               publishedAt: release.publishedAt)
         if seenTags[fullName] == nil {
             seenTags[fullName] = release.tagName
+            notifiedTags[fullName] = release.tagName
             save(seenTags, key: Keys.seenTags)
+            save(notifiedTags, key: Keys.notifiedTags)
         }
         save(latestCache, key: Keys.latestCache)
     }
@@ -177,7 +189,9 @@ final class AppStore: ObservableObject {
     func markSeen(_ repo: Repository) {
         guard let latest = latestCache[repo.fullName] else { return }
         seenTags[repo.fullName] = latest.tag
+        notifiedTags[repo.fullName] = latest.tag
         save(seenTags, key: Keys.seenTags)
+        save(notifiedTags, key: Keys.notifiedTags)
     }
 
     /// 拉星标+关注合并去重，并刷新每个仓库的最新 release。
@@ -245,23 +259,34 @@ final class AppStore: ObservableObject {
                     let cached = CachedRelease(tag: release.tagName,
                                                publishedAt: release.publishedAt)
                     let previousSeen = seenTags[fullName]
-                    let previousLatest = latestCache[fullName]?.tag
                     latestCache[fullName] = cached
                     if previousSeen == nil {
                         // 第一次见到这个仓库：直接标记已看，不提醒历史版本
                         seenTags[fullName] = release.tagName
+                        notifiedTags[fullName] = release.tagName
                     } else if notify, notificationsEnabled,
-                              previousLatest != release.tagName,
+                              notifiedTags[fullName] != release.tagName,
                               previousSeen != release.tagName,
                               !mutedRepos.contains(fullName) {
                         Notifications.notifyNewRelease(repoFullName: fullName,
                                                        tag: release.tagName)
+                        notifiedTags[fullName] = release.tagName
                     }
                 }
             }
         }
         save(latestCache, key: Keys.latestCache)
         save(seenTags, key: Keys.seenTags)
+        save(notifiedTags, key: Keys.notifiedTags)
+    }
+
+    /// 距上次检查超过间隔才自动查，避免切前台频繁打接口。
+    func autoCheckIfNeeded(interval: TimeInterval = 15 * 60) async {
+        guard api.token != nil else { return }
+        if let last = lastCheckedAt, Date().timeIntervalSince(last) < interval {
+            return
+        }
+        await refreshFollowing(checkForUpdates: true)
     }
 
     /// 后台刷新入口：查一遍关注仓库，有新版通知。
@@ -379,8 +404,8 @@ enum BackgroundRefresh {
 
     static func schedule() {
         let request = BGAppRefreshTaskRequest(identifier: Config.backgroundRefreshTaskID)
-        // 最早 1 小时后；系统会按使用习惯决定真正时间
-        request.earliestBeginDate = Date(timeIntervalSinceNow: 60 * 60)
+        // 最早 15 分钟后；系统会按使用习惯决定真正时间
+        request.earliestBeginDate = Date(timeIntervalSinceNow: 15 * 60)
         try? BGTaskScheduler.shared.submit(request)
     }
 }

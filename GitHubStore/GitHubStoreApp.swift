@@ -6,6 +6,7 @@ struct GitHubStoreApp: App {
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
+        Notifications.configure()
         BackgroundRefresh.register()
     }
 
@@ -16,14 +17,19 @@ struct GitHubStoreApp: App {
                 .task {
                     await store.bootstrap()
                     BackgroundRefresh.schedule()
+                    // 前台自动刷新：每 15 分钟检查一次关注仓库，有新版弹窗
+                    while !Task.isCancelled {
+                        try? await Task.sleep(nanoseconds: 15 * 60 * 1_000_000_000)
+                        await store.autoCheckIfNeeded()
+                    }
                 }
         }
         .onChange(of: scenePhase) { phase in
             if phase == .background {
                 BackgroundRefresh.schedule()
             } else if phase == .active {
-                // 回到前台检查一次（内部会跳过未登录/正在刷新）
-                Task { await store.refreshFollowing(checkForUpdates: true) }
+                // 回到前台：距上次检查超过 15 分钟才查（内部跳过未登录/正在刷新）
+                Task { await store.autoCheckIfNeeded() }
             }
         }
     }

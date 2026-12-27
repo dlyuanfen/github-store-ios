@@ -1,4 +1,5 @@
 import SwiftUI
+import Translation
 
 struct RepoDetailView: View {
     @EnvironmentObject private var store: AppStore
@@ -88,7 +89,7 @@ struct RepoDetailView: View {
                 }
             }
             if let desc = repo.repoDescription, !desc.isEmpty {
-                Text(desc).font(.subheadline)
+                AutoTranslatedText(original: desc, font: .subheadline)
             }
             HStack(spacing: 12) {
                 if let url = URL(string: repo.htmlURL) {
@@ -116,10 +117,16 @@ struct RepoDetailView: View {
             if let body = release.body,
                !body.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(body)
-                        .font(.footnote)
-                        .foregroundColor(.secondary)
-                        .lineLimit(expandedReleaseIDs.contains(release.id) ? nil : 4)
+                    if expandedReleaseIDs.contains(release.id) {
+                        // 展开更新说明即自动翻译成中文，可切回原文
+                        AutoTranslatedText(original: body, font: .footnote)
+                            .foregroundColor(.secondary)
+                    } else {
+                        Text(body)
+                            .font(.footnote)
+                            .foregroundColor(.secondary)
+                            .lineLimit(4)
+                    }
                     Button(expandedReleaseIDs.contains(release.id) ? "收起" : "展开更新说明") {
                         if expandedReleaseIDs.contains(release.id) {
                             expandedReleaseIDs.remove(release.id)
@@ -244,5 +251,145 @@ private struct AssetRow: View {
             }
         }
         .padding(.vertical, 2)
+    }
+}
+
+/// 介绍 / 更新说明自动翻译成中文：展开即自动翻，可切回原文。
+/// iOS 17.4+ 用系统翻译（免 Key，首次可能提示下载语言包），旧系统走在线兜底。
+struct AutoTranslatedText: View {
+    let original: String
+    var font: Font = .subheadline
+
+    var body: some View {
+        if Translator.isMostlyChinese(original) {
+            Text(original).font(font)
+        } else if #available(iOS 17.4, *) {
+            SystemTranslatedText(original: original, font: font)
+        } else {
+            OnlineTranslatedText(original: original, font: font)
+        }
+    }
+}
+
+private struct TranslatedContent: View {
+    let original: String
+    let translated: String?
+    let isTranslating: Bool
+    let failed: Bool
+    let font: Font
+    let onRetry: () -> Void
+    @State private var showOriginal = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            if let translated, !showOriginal {
+                Text(translated).font(font)
+            } else {
+                Text(original).font(font)
+            }
+            HStack(spacing: 12) {
+                if isTranslating {
+                    HStack(spacing: 6) {
+                        ProgressView().controlSize(.small)
+                        Text("正在翻译成中文…")
+                    }
+                    .font(.caption)
+                    .foregroundColor(.secondary)
+                } else if translated != nil {
+                    Button(showOriginal ? "看中文翻译" : "看原文") {
+                        showOriginal.toggle()
+                    }
+                    .font(.caption)
+                } else if failed {
+                    Text("翻译失败")
+                        .font(.caption)
+                        .foregroundColor(.orange)
+                    Button("重试翻译") { onRetry() }
+                        .font(.caption)
+                }
+            }
+        }
+    }
+}
+
+@available(iOS 17.4, *)
+private struct SystemTranslatedText: View {
+    let original: String
+    let font: Font
+    @State private var translated: String?
+    @State private var isTranslating = false
+    @State private var failed = false
+    @State private var configuration: TranslationSession.Configuration?
+
+    var body: some View {
+        TranslatedContent(original: original, translated: translated,
+                          isTranslating: isTranslating, failed: failed,
+                          font: font) {
+            failed = false
+            if configuration == nil {
+                start()
+            } else {
+                configuration?.invalidate()
+            }
+        }
+        .task(id: original) { start() }
+        .translationTask(configuration) { session in
+            guard configuration != nil, translated == nil else { return }
+            isTranslating = true
+            failed = false
+            do {
+                try await session.prepareTranslation()
+                var parts: [String] = []
+                for chunk in Translator.chunks(Translator.cleaned(original)) {
+                    let response = try await session.translate(chunk)
+                    parts.append(response.targetText)
+                }
+                translated = parts.joined(separator: "\n")
+            } catch {
+                // 系统翻译不可用时尝试在线兜底，仍失败才提示重试
+                if let online = try? await Translator.translateOnline(original) {
+                    translated = online
+                } else {
+                    failed = true
+                }
+            }
+            isTranslating = false
+        }
+    }
+
+    private func start() {
+        guard translated == nil, configuration == nil else { return }
+        configuration = TranslationSession.Configuration(
+            source: Locale.Language(identifier: "en"),
+            target: Locale.Language(identifier: "zh-Hans"))
+    }
+}
+
+private struct OnlineTranslatedText: View {
+    let original: String
+    let font: Font
+    @State private var translated: String?
+    @State private var isTranslating = false
+    @State private var failed = false
+
+    var body: some View {
+        TranslatedContent(original: original, translated: translated,
+                          isTranslating: isTranslating, failed: failed,
+                          font: font) {
+            Task { await translate() }
+        }
+        .task(id: original) { await translate() }
+    }
+
+    private func translate() async {
+        guard translated == nil, !isTranslating else { return }
+        isTranslating = true
+        failed = false
+        do {
+            translated = try await Translator.translateOnline(original)
+        } catch {
+            failed = true
+        }
+        isTranslating = false
     }
 }
