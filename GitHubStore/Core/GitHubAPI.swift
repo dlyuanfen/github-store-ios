@@ -229,7 +229,15 @@ final class GitHubAPI {
                 + "&device_code=\(deviceCode.deviceCode)"
                 + "&grant_type=urn:ietf:params:oauth:grant-type:device_code"
             req.httpBody = Data(body.utf8)
-            let (data, _) = try await session.data(for: req)
+            req.timeoutInterval = 30
+            let data: Data
+            do {
+                (data, _) = try await session.data(for: req)
+            } catch {
+                // 切浏览器授权/Loon 节点切换会断连接，轮询期内重试而非直接失败
+                if Date() < deadline { continue }
+                throw GitHubError.deviceFlow("网络中断，请重新登录。")
+            }
             let tokenResponse = try JSONDecoder().decode(TokenResponse.self, from: data)
             if let accessToken = tokenResponse.accessToken {
                 return accessToken
