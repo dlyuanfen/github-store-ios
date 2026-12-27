@@ -283,6 +283,7 @@ if out_path.exists():
     except Exception:
         pass
 # 新发版资产 expanded_assets 拿不到 digest，本地自检过的 sha 在此补齐
+old_sha.setdefault("https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa", "f95529508f76613456ea3c97919addc9bd99a50d8f26d6ec74aef0412cdaaf17")
 old_sha.setdefault(
     "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.0/GitHubStore.ipa",
     "fe2677c0af57668109687dfe619c6fb3c761cad785e36c0a8632b75689d9168c")
