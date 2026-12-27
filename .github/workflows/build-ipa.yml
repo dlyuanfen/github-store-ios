@@ -53,8 +53,8 @@ jobs:
           build = info.get('CFBundleVersion')
           bundle = info.get('CFBundleIdentifier')
           print(f'version={version} build={build} bundle={bundle}')
-          assert version == '1.1.0', f'expected version 1.1.0, got {version}'
-          assert str(build) == '2', f'expected build 2, got {build}'
+          assert version == '1.1.1', f'expected version 1.1.1, got {version}'
+          assert str(build) == '3', f'expected build 3, got {build}'
           assert bundle == 'com.dlyuanfen.githubstore', f'unexpected bundle {bundle}'
           PY
 
