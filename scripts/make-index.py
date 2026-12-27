@@ -406,6 +406,14 @@ for repo, name, prefer, source_url in COLLECTED:
         else:
             tag, urls = latest_assets(repo)
             ipas_url = [u for u in urls if u.endswith(".ipa")]
+            if not ipas_url:  # 最新版只有 zip 时回退到最近带 .ipa 的 Release（如 3uFPSync）
+                rels = get_json(f"https://api.github.com/repos/{repo}/releases?per_page=10")
+                for rel in rels:
+                    cand = [a["browser_download_url"] for a in rel.get("assets", [])
+                            if a["name"].endswith(".ipa")]
+                    if cand:
+                        tag, ipas_url = rel["tag_name"], cand
+                        break
             url = next((u for u in ipas_url if prefer and prefer in u), ipas_url[0])
             add_ipa(repo, name, url, repo.split("/")[0], tag=tag)
     except Exception as e:
