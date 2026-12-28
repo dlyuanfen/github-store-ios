@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-28T23:14:01+08:00",
+  "updatedAt": "2026-12-29T00:52:55+08:00",
   "apps": [
     {
       "name": "Erosion-CN",
@@ -226,21 +226,21 @@
       "iconURL": "https://raw.githubusercontent.com/dlyuanfen/yuedu/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "0A84FF",
       "category": "books",
-      "version": "1.6.10",
-      "versionDate": "2026-12-28T15:09:01Z",
-      "versionDescription": "修复 Edge 在线语音听书：适配微软语音服务 Sec-MS-GEC v2 校验，恢复六位发音人正常播放；自动换源、听书定时、章节预加载与书源测速排序保持不变。",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.10/yuedu.ipa",
-      "size": 5411961,
-      "sha256": "567908338528b525cbebef36f1f1351dd960aedc92ee06b07363f0ec74caecfb",
+      "version": "1.6.11",
+      "versionDate": "2026-12-28T16:45:44Z",
+      "versionDescription": "界面质感第一批：书架封面圆角与柔和投影、已读进度毛玻璃胶囊；阅读底栏五键改为毛玻璃悬浮胶囊；应用图标更换为软陶风格。整页翻页、搜索弹出下拉关闭与既有设置保持不变。",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/yuedu.ipa",
+      "size": 6611367,
+      "sha256": "8f7d30917e93d86f87e8590e0d1a80fe237d0f6720050992bf8eda6582d71054",
       "versions": [
         {
-          "version": "1.6.10",
-          "buildVersion": "4",
-          "date": "2026-12-28T15:09:01Z",
-          "localizedDescription": "修复 Edge 在线语音听书：适配微软语音服务 Sec-MS-GEC v2 校验，恢复六位发音人正常播放；自动换源、听书定时、章节预加载与书源测速排序保持不变。",
-          "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.10/yuedu.ipa",
-          "size": 5411961,
-          "sha256": "567908338528b525cbebef36f1f1351dd960aedc92ee06b07363f0ec74caecfb",
+          "version": "1.6.11",
+          "buildVersion": "5",
+          "date": "2026-12-28T16:45:44Z",
+          "localizedDescription": "界面质感第一批：书架封面圆角与柔和投影、已读进度毛玻璃胶囊；阅读底栏五键改为毛玻璃悬浮胶囊；应用图标更换为软陶风格。整页翻页、搜索弹出下拉关闭与既有设置保持不变。",
+          "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/yuedu.ipa",
+          "size": 6611367,
+          "sha256": "8f7d30917e93d86f87e8590e0d1a80fe237d0f6720050992bf8eda6582d71054",
           "minOSVersion": "17.0"
         }
       ],
@@ -1652,19 +1652,19 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.3.5",
-          "date": "2026-12-28T04:15:36Z",
-          "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-          "size": 69128217,
+          "version": "3.3.6",
+          "date": "2026-12-28T14:57:59Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+          "size": 69202119,
           "minOSVersion": "16.4"
         }
       ],
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-      "size": 69128217,
-      "version": "3.3.5",
-      "versionDate": "2026-12-28T04:15:36Z",
-      "versionDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+      "size": 69202119,
+      "version": "3.3.6",
+      "versionDate": "2026-12-28T14:57:59Z",
+      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
@@ -4443,19 +4443,19 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.5.3",
-          "date": "2026-12-28T13:45:46Z",
-          "localizedDescription": "## 本次变更（Polaris v0.5.3）\n\n- **版本号显示与比对更干净**：自动清洗第三方仓库自带的复杂标签前缀，不再出现重复拼接的怪异版本号，更新判断更准确。\n- **收藏追更优先取最新版**：同一应用同时出现在开源库和已订阅软件源时，自动采用较新版本，强刷软件源后收藏页立刻同步。\n- **超长更新说明默认折叠**：遇到长篇安装手册或赞助列表自动收起并柔和渐隐，点击「展开全文」即可查看，短说明依然直接完整展示。\n- **搜索结果不再误标安装包类型**：在 GitHub 搜索到未附带安装包的纯源码仓库时，不再误显示 IPA 或 APK 标识，避免误导。\n- **分类筛选栏一屏完整收齐**：首页分类标签去掉括号里的数字，在手机首屏一排即可完整展示全部 6 个分类，浏览更清爽。\n\n\n---\n\n**产物信息**：`polaris-v0.5.3-unsigned.ipa` · 2.12 MB · iOS 16.0+ · SHA-256 `4c152569282a5c30bddda61fd5ce0411530e29c7db23c964ca51e89696857be8`\n\n<details>\n<summary>签名与安装说明</summary>\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.5.3-unsigned.ipa`（切勿下载 Source code），或通过软件源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响核心浏览、离线缓存、转签与软件源管理等全部功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n### 4. 版本与合规说明\n- 最低系统：iOS 16.0 · 文件大小：2.12 MB（2220114 字节）· 线上免签 PWA：[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)\n- 本项目仅索引公开开源项目与外链，不托管安装包本体，不提供签名服务或证书销售；详见仓库 [README](https://github.com/capbeard/polaris#readme)。\n\n</details>",
-          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.3/polaris-v0.5.3-unsigned.ipa",
-          "size": 2220114,
+          "version": "0.6.0",
+          "date": "2026-12-28T15:37:00Z",
+          "localizedDescription": "## 本次变更（Polaris v0.6.0）\n\n- **收藏页升级紧凑更新清单**：去掉顶部分段切换栏，待更新应用自动聚拢为清爽的紧凑列表并记住上次使用的安装器，点右侧「更新」即可一键直装新版，点列表行可就地展开更新说明、历史版本与完整操作；其余收藏依然保持直观的大卡片。\n- **彻底修复更新装错旧包与跨平台误报**：实时追更发现新版时同步切换至最新版真实安装包直链与体积；遇到仅发布其他系统安装包的跨平台版本会自动忽略，绝不误报更新，也不会出现显示新版却装回旧包的情况。\n- **修复刚收藏就误报有新版本**：新加入收藏且尚未下载过的应用，会自动对齐当前真实最新版本，不再因目录时间差刚点完收藏就弹出虚假的更新提醒。\n- **设置页新增令牌快捷创建引导**：在进阶区补充一键前往 GitHub 创建令牌入口与「无需勾选任何权限」提示，并优化本地存储说明，配置起来更省心。\n\n\n---\n\n**产物信息**：`polaris-v0.6.0-unsigned.ipa` · 2.12 MB · iOS 16.0+ · SHA-256 `7ab03047ca3d43be072192af42cff33842d92e2fbd99f80e2494437e9cc9a9c8`\n\n<details>\n<summary>签名与安装说明</summary>\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.6.0-unsigned.ipa`（切勿下载 Source code），或通过软件源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响核心浏览、离线缓存、转签与软件源管理等全部功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n### 4. 版本与合规说明\n- 最低系统：iOS 16.0 · 文件大小：2.12 MB（2225886 字节）· 线上免签 PWA：[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)\n- 本项目仅索引公开开源项目与外链，不托管安装包本体，不提供签名服务或证书销售；详见仓库 [README](https://github.com/capbeard/polaris#readme)。\n\n</details>",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa",
+          "size": 2225886,
           "minOSVersion": "16.0"
         }
       ],
-      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.3/polaris-v0.5.3-unsigned.ipa",
-      "size": 2220114,
-      "version": "0.5.3",
-      "versionDate": "2026-12-28T13:45:46Z",
-      "versionDescription": "## 本次变更（Polaris v0.5.3）\n\n- **版本号显示与比对更干净**：自动清洗第三方仓库自带的复杂标签前缀，不再出现重复拼接的怪异版本号，更新判断更准确。\n- **收藏追更优先取最新版**：同一应用同时出现在开源库和已订阅软件源时，自动采用较新版本，强刷软件源后收藏页立刻同步。\n- **超长更新说明默认折叠**：遇到长篇安装手册或赞助列表自动收起并柔和渐隐，点击「展开全文」即可查看，短说明依然直接完整展示。\n- **搜索结果不再误标安装包类型**：在 GitHub 搜索到未附带安装包的纯源码仓库时，不再误显示 IPA 或 APK 标识，避免误导。\n- **分类筛选栏一屏完整收齐**：首页分类标签去掉括号里的数字，在手机首屏一排即可完整展示全部 6 个分类，浏览更清爽。\n\n\n---\n\n**产物信息**：`polaris-v0.5.3-unsigned.ipa` · 2.12 MB · iOS 16.0+ · SHA-256 `4c152569282a5c30bddda61fd5ce0411530e29c7db23c964ca51e89696857be8`\n\n<details>\n<summary>签名与安装说明</summary>\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.5.3-unsigned.ipa`（切勿下载 Source code），或通过软件源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响核心浏览、离线缓存、转签与软件源管理等全部功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n### 4. 版本与合规说明\n- 最低系统：iOS 16.0 · 文件大小：2.12 MB（2220114 字节）· 线上免签 PWA：[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)\n- 本项目仅索引公开开源项目与外链，不托管安装包本体，不提供签名服务或证书销售；详见仓库 [README](https://github.com/capbeard/polaris#readme)。\n\n</details>",
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa",
+      "size": 2225886,
+      "version": "0.6.0",
+      "versionDate": "2026-12-28T15:37:00Z",
+      "versionDescription": "## 本次变更（Polaris v0.6.0）\n\n- **收藏页升级紧凑更新清单**：去掉顶部分段切换栏，待更新应用自动聚拢为清爽的紧凑列表并记住上次使用的安装器，点右侧「更新」即可一键直装新版，点列表行可就地展开更新说明、历史版本与完整操作；其余收藏依然保持直观的大卡片。\n- **彻底修复更新装错旧包与跨平台误报**：实时追更发现新版时同步切换至最新版真实安装包直链与体积；遇到仅发布其他系统安装包的跨平台版本会自动忽略，绝不误报更新，也不会出现显示新版却装回旧包的情况。\n- **修复刚收藏就误报有新版本**：新加入收藏且尚未下载过的应用，会自动对齐当前真实最新版本，不再因目录时间差刚点完收藏就弹出虚假的更新提醒。\n- **设置页新增令牌快捷创建引导**：在进阶区补充一键前往 GitHub 创建令牌入口与「无需勾选任何权限」提示，并优化本地存储说明，配置起来更省心。\n\n\n---\n\n**产物信息**：`polaris-v0.6.0-unsigned.ipa` · 2.12 MB · iOS 16.0+ · SHA-256 `7ab03047ca3d43be072192af42cff33842d92e2fbd99f80e2494437e9cc9a9c8`\n\n<details>\n<summary>签名与安装说明</summary>\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.6.0-unsigned.ipa`（切勿下载 Source code），或通过软件源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响核心浏览、离线缓存、转签与软件源管理等全部功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n### 4. 版本与合规说明\n- 最低系统：iOS 16.0 · 文件大小：2.12 MB（2225886 字节）· 线上免签 PWA：[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)\n- 本项目仅索引公开开源项目与外链，不托管安装包本体，不提供签名服务或证书销售；详见仓库 [README](https://github.com/capbeard/polaris#readme)。\n\n</details>",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
@@ -5773,15 +5773,15 @@
       "id": "banye",
       "name": "阅读",
       "filename": "banye.gnoixplugin",
-      "version": "1.6.10",
+      "version": "1.6.11",
       "description": "阅读 Gnoix插件+IPA.\n基于 rottenpen/ios-novel「半页」（上游 commit b9cae0f）改的 Gnoix 插件：JSON 书源导入、多源搜索、书架、翻页阅读、离线缓存，另加本地 TXT/EPUB 导入与系统 TTS 听书。界面按书架/发现分段 + 小房子胶囊导航。\n364 个书源，复制下面链接在阅读里导入，链接永久有效、不会过期：\n许可证：GPL-3.0（见 Resources/Licenses），改版同协议开源。",
       "apiVersion": 1,
       "entryClass": "BanyePluginEntry",
-      "fileSize": 4979799,
-      "sha256": "c49e88260025bcd087f051f04b59d5f1436bf3b45e0d60d65d4683b2781d9186",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.10/banye.gnoixplugin",
-      "updatedAt": "2026-12-28T15:08:56Z",
-      "changelog": "修复 Edge 在线语音听书：适配微软语音服务 Sec-MS-GEC v2 校验，恢复六位发音人正常播放；自动换源、听书定时、章节预加载与书源测速排序保持不变。"
+      "fileSize": 4985261,
+      "sha256": "991132533bc6fa4fb2c67b55aaf3da191ab551f2409e2ae4d2e1fc0779c09111",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/banye.gnoixplugin",
+      "updatedAt": "2026-12-28T16:45:46Z",
+      "changelog": "界面质感第一批：书架封面圆角与柔和投影、已读进度毛玻璃胶囊；阅读底栏五键改为毛玻璃悬浮胶囊；应用图标更换为软陶风格。整页翻页、搜索弹出下拉关闭与既有设置保持不变。"
     },
     {
       "id": "hongguo",
@@ -5847,12 +5847,12 @@
       "id": "com.dlyuanfen.yuedu",
       "name": "阅读",
       "filename": "yuedu.ipa",
-      "version": "1.6.10",
-      "fileSize": 5411961,
-      "sha256": "567908338528b525cbebef36f1f1351dd960aedc92ee06b07363f0ec74caecfb",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.10/yuedu.ipa",
-      "updatedAt": "2026-12-28T15:09:01Z",
-      "changelog": "修复 Edge 在线语音听书：适配微软语音服务 Sec-MS-GEC v2 校验，恢复六位发音人正常播放；自动换源、听书定时、章节预加载与书源测速排序保持不变。"
+      "version": "1.6.11",
+      "fileSize": 6611367,
+      "sha256": "8f7d30917e93d86f87e8590e0d1a80fe237d0f6720050992bf8eda6582d71054",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/yuedu.ipa",
+      "updatedAt": "2026-12-28T16:45:44Z",
+      "changelog": "界面质感第一批：书架封面圆角与柔和投影、已读进度毛玻璃胶囊；阅读底栏五键改为毛玻璃悬浮胶囊；应用图标更换为软陶风格。整页翻页、搜索弹出下拉关闭与既有设置保持不变。"
     },
     {
       "id": "com.dlyuanfen.hongguo",
@@ -6253,13 +6253,13 @@
     {
       "id": "com.pxx917144686.App",
       "name": "APP",
-      "filename": "APP_3.3.5.ipa",
-      "version": "3.3.5",
-      "fileSize": 69128217,
+      "filename": "APP_3.3.6.ipa",
+      "version": "3.3.6",
+      "fileSize": 69202119,
       "sha256": null,
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-      "updatedAt": "2026-12-28T04:15:36Z",
-      "changelog": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />"
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+      "updatedAt": "2026-12-28T14:57:59Z",
+      "changelog": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />"
     },
     {
       "id": "io.github.johnny901901901.applesauce",
@@ -7155,13 +7155,13 @@
     {
       "id": "app.polaris.ios",
       "name": "Polaris",
-      "filename": "polaris-v0.5.3-unsigned.ipa",
-      "version": "0.5.3",
-      "fileSize": 2220114,
+      "filename": "polaris-v0.6.0-unsigned.ipa",
+      "version": "0.6.0",
+      "fileSize": 2225886,
       "sha256": null,
-      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.3/polaris-v0.5.3-unsigned.ipa",
-      "updatedAt": "2026-12-28T13:45:46Z",
-      "changelog": "## 本次变更（Polaris v0.5.3）\n\n- **版本号显示与比对更干净**：自动清洗第三方仓库自带的复杂标签前缀，不再出现重复拼接的怪异版本号，更新判断更准确。\n- **收藏追更优先取最新版**：同一应用同时出现在开源库和已订阅软件源时，自动采用较新版本，强刷软件源后收藏页立刻同步。\n- **超长更新说明默认折叠**：遇到长篇安装手册或赞助列表自动收起并柔和渐隐，点击「展开全文」即可查看，短说明依然直接完整展示。\n- **搜索结果不再误标安装包类型**：在 GitHub 搜索到未附带安装包的纯源码仓库时，不再误显示 IPA 或 APK 标识，避免误导。\n- **分类筛选栏一屏完整收齐**：首页分类标签去掉括号里的数字，在手机首屏一排即可完整展示全部 6 个分类，浏览更清爽。\n\n\n---\n\n**产物信息**：`polaris-v0.5.3-unsigned.ipa` · 2.12 MB · iOS 16.0+ · SHA-256 `4c152569282a5c30bddda61fd5ce0411530e29c7db23c964ca51e89696857be8`\n\n<details>\n<summary>签名与安装说明</summary>\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.5.3-unsigned.ipa`（切勿下载 Source code），或通过软件源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响核心浏览、离线缓存、转签与软件源管理等全部功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n### 4. 版本与合规说明\n- 最低系统：iOS 16.0 · 文件大小：2.12 MB（2220114 字节）· 线上免签 PWA：[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)\n- 本项目仅索引公开开源项目与外链，不托管安装包本体，不提供签名服务或证书销售；详见仓库 [README](https://github.com/capbeard/polaris#readme)。\n\n</details>"
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa",
+      "updatedAt": "2026-12-28T15:37:00Z",
+      "changelog": "## 本次变更（Polaris v0.6.0）\n\n- **收藏页升级紧凑更新清单**：去掉顶部分段切换栏，待更新应用自动聚拢为清爽的紧凑列表并记住上次使用的安装器，点右侧「更新」即可一键直装新版，点列表行可就地展开更新说明、历史版本与完整操作；其余收藏依然保持直观的大卡片。\n- **彻底修复更新装错旧包与跨平台误报**：实时追更发现新版时同步切换至最新版真实安装包直链与体积；遇到仅发布其他系统安装包的跨平台版本会自动忽略，绝不误报更新，也不会出现显示新版却装回旧包的情况。\n- **修复刚收藏就误报有新版本**：新加入收藏且尚未下载过的应用，会自动对齐当前真实最新版本，不再因目录时间差刚点完收藏就弹出虚假的更新提醒。\n- **设置页新增令牌快捷创建引导**：在进阶区补充一键前往 GitHub 创建令牌入口与「无需勾选任何权限」提示，并优化本地存储说明，配置起来更省心。\n\n\n---\n\n**产物信息**：`polaris-v0.6.0-unsigned.ipa` · 2.12 MB · iOS 16.0+ · SHA-256 `7ab03047ca3d43be072192af42cff33842d92e2fbd99f80e2494437e9cc9a9c8`\n\n<details>\n<summary>签名与安装说明</summary>\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.6.0-unsigned.ipa`（切勿下载 Source code），或通过软件源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响核心浏览、离线缓存、转签与软件源管理等全部功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n### 4. 版本与合规说明\n- 最低系统：iOS 16.0 · 文件大小：2.12 MB（2225886 字节）· 线上免签 PWA：[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)\n- 本项目仅索引公开开源项目与外链，不托管安装包本体，不提供签名服务或证书销售；详见仓库 [README](https://github.com/capbeard/polaris#readme)。\n\n</details>"
     },
     {
       "id": "com.miguel.psx3ios",
