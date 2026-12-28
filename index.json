@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-28T15:09:19+08:00",
+  "updatedAt": "2026-12-28T19:12:56+08:00",
   "apps": [
     {
       "name": "Erosion-CN",
@@ -206,7 +206,7 @@
           "localizedDescription": "跟随上游 Antunes 5.5（含 5.4）：新增四平台听歌时长上报（网易云、QQ 音乐、汽水、酷狗，实验性功能，提供总开关与各平台独立开关）、音源时长过滤、相似风格漫游与本地优先播放；播放控制条新增左右滑动切歌、进度条美化开关、切歌按钮开关与控制条实时歌词开关，专辑页支持动态封面，未登录状态下亦可下载至「本地聚合」歌单。修复 QQ 歌词翻译缺失与漫游隔离等问题。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽；双播放器底栏继续去掉。",
           "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.4/imusic.ipa",
           "size": 11470138,
-          "sha256": null,
+          "sha256": "d8cf2b9126a28e0b24d394aae53e7400779bfd63dec765fd39719df8c058d07b",
           "minOSVersion": "16.0"
         }
       ],
@@ -651,7 +651,7 @@
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "Install SideStore and LiveContainer directly on your iPhone.",
-      "localizedDescription": "An an app similar to iLoader, but fully on-device on iOS 27\nInstall SideStore and LiveContainer directly on your iPhone. No PC required.\n[!CAUTION]\nOnly install SideInstaller from the official source.\nThis project is open source, which means anyone can fork the code, insert a credential stealer that\nuploads your Apple ID and password to their own server, rebuild it, and redistribute it under the same\nname and icon. A malicious fork looks identical to the real app from the outside.\nThe only builds I publish are:\nWebsite: https://sideinstaller.net/\nRepository: https://github.com/FrizzleM/SideInstaller\nDo not install SideInstaller f",
+      "localizedDescription": "An iOS port of iLoader, but fully on-device on iOS 27\nInstall SideStore and LiveContainer directly on your iPhone. No PC required.\n[!CAUTION]\nOnly install SideInstaller from the official source.\nThis project is open source, which means anyone can fork the code, insert a credential stealer that\nuploads your Apple ID and password to their own server, rebuild it, and redistribute it under the same\nname and icon. A malicious fork looks identical to the real app from the outside.\nThe only builds I publish are:\nWebsite: https://sideinstaller.net/\nRepository: https://github.com/FrizzleM/SideInstaller\nDo not install SideInstaller f",
       "iconURL": "https://github.com/FrizzleM.png",
       "tintColor": "0A84FF",
       "category": "utilities",
@@ -691,20 +691,20 @@
       "iconURL": "https://github.com/oilycn.png",
       "tintColor": "0A84FF",
       "category": "utilities",
-      "version": "1.3.41",
-      "versionDate": "2026-12-26T00:59:00Z",
-      "versionDescription": "• 适配 Apple 最新登录认证变动，修复登录报错 -20970 与 -29004 新设备身份拒签，增强端内 Anisette 瞬断重连\n• 重做 Apple ID 登录与双重认证界面：实时展示登录与身份匹配进度，登录中自动收起键盘\n• 新增单开模式内置真 JIT 支持，并优化宿主与插件首次切换流畅度\n• 优化双协议配对异常与 InvalidHostID 处理，减少无效重签并自动清理失效半边凭证\n• 精准对齐系统设置存储空间统计口径",
-      "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
-      "size": 19166797,
+      "version": "1.3.42",
+      "versionDate": "2026-12-28T10:32:45Z",
+      "versionDescription": "• 新增多 Apple ID 账号管理与自动续签隔离，安装时可独立指定账号不串号，快捷指令支持一键续签全部账号\n• 升级内置 apple-auth 至 v0.1.6，移除硬编码序列号回退，优化云端证书管理（展示关联应用）与 -29004 容错重试\n• 合并社区贡献（ @marshaha ）：完善多容器数据隔离与多任务窗口展示，加固宿主与客态进程同步 Keychain 命名空间隔离\n• 微内核宿主瘦身：将「网络代理 (ProxyVPNPlugin)」与「远程 AI 调试 (MCPPlugin)」拆分为独立按需插件（支持与内置 VPN 扩展一键联动安装），彻底清理废弃自定义网页残留\n• 分享扩展「用 Gnoix 打开」常驻显示，全面支持 .ipa / .gnoixplugin / .gnoixvpnext / .dylib / .deb / .zip 与链接导入\nContributors\n-\nmarshaha",
+      "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
+      "size": 18854694,
       "sha256": null,
       "versions": [
         {
-          "version": "1.3.41",
-          "buildVersion": "215",
-          "date": "2026-12-26T00:59:00Z",
-          "localizedDescription": "• 适配 Apple 最新登录认证变动，修复登录报错 -20970 与 -29004 新设备身份拒签，增强端内 Anisette 瞬断重连\n• 重做 Apple ID 登录与双重认证界面：实时展示登录与身份匹配进度，登录中自动收起键盘\n• 新增单开模式内置真 JIT 支持，并优化宿主与插件首次切换流畅度\n• 优化双协议配对异常与 InvalidHostID 处理，减少无效重签并自动清理失效半边凭证\n• 精准对齐系统设置存储空间统计口径",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
-          "size": 19166797,
+          "version": "1.3.42",
+          "buildVersion": "231",
+          "date": "2026-12-28T10:32:45Z",
+          "localizedDescription": "• 新增多 Apple ID 账号管理与自动续签隔离，安装时可独立指定账号不串号，快捷指令支持一键续签全部账号\n• 升级内置 apple-auth 至 v0.1.6，移除硬编码序列号回退，优化云端证书管理（展示关联应用）与 -29004 容错重试\n• 合并社区贡献（ @marshaha ）：完善多容器数据隔离与多任务窗口展示，加固宿主与客态进程同步 Keychain 命名空间隔离\n• 微内核宿主瘦身：将「网络代理 (ProxyVPNPlugin)」与「远程 AI 调试 (MCPPlugin)」拆分为独立按需插件（支持与内置 VPN 扩展一键联动安装），彻底清理废弃自定义网页残留\n• 分享扩展「用 Gnoix 打开」常驻显示，全面支持 .ipa / .gnoixplugin / .gnoixvpnext / .dylib / .deb / .zip 与链接导入\nContributors\n-\nmarshaha",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
+          "size": 18854694,
           "sha256": null,
           "minOSVersion": "16.0"
         }
@@ -5710,6 +5710,20 @@
   "news": [],
   "plugins": [
     {
+      "id": "threeappbypass",
+      "name": "3 App 自动突破",
+      "filename": "ThreeAppBypassPlugin.gnoixplugin",
+      "version": "1.1.0",
+      "description": "Gnoix 无界面 3 App 自动突破插件源码（AGPL-3.0，仅支持 iOS 27.0–27.2.1，基于 lara-f2 最小内核读写链路）\nGnoix 的 无界面后台插件，只做一件事：在免费 Apple ID 安装独立自签应用被 3 应用上限拦截时，自动移除限制标记并让宿主重试安装。\n无独立 Tab / 无设置页面，只向宿主注册 GnoixThreeAppBypassProviding 后台能力\n宿主在免费 Apple ID 安装被 installd 的 3 应用上限拦截时，自动调用 executeBypass()，成功后重试安装一次\n自动获取并校验当前机型 / 系统 Build 对应的 lara-f2 签名 Profile（Ed25519 + SHA-256），本地缓存；支持自定义镜像\n仅包含 lara-f2 最小链路：\n1. 数据型内核读写（ANE F2）\n2. 沙盒逃逸\n3. 对带 embedded.mobileprovision 且确实含有 com.apple.installd.validatedByFreeProfile 的应用执行 APFS 属主修改\n4. 删除该 xattr，并恢复原始 uid:gid\n不启用 RemoteCall、VFS、字体替换、OTA、文件管理、App Decrypt 等其他功能\n仅支持 iOS 27.0 – 27.2.1，且 lara-f2 签名 Profile 数据库收录的机型和系统 Build\n需要 Gnoix 宿主 Build 227+（包含无界面 3 App 能力接口、设置入口和安装失败自动重试逻辑）\n内核漏洞操作仍可能导致设备重启，使用前请确认风险",
+      "apiVersion": 1,
+      "entryClass": "GnoixThreeAppBypassPlugin",
+      "fileSize": 2756986,
+      "sha256": "a63f8664b355792a81b436c0bd694fd2e2e2a27b210fe10989da53100080e824",
+      "downloadURL": "https://github.com/oilycn/Gnoix-ThreeAppBypassPlugin/releases/download/v1.1.0/ThreeAppBypassPlugin.gnoixplugin",
+      "updatedAt": "2026-12-28T10:09:42Z",
+      "changelog": "Gnoix 无界面后台插件首个开源版本（AGPL-3.0）。\n- 无独立 Tab，只向宿主注册 GnoixThreeAppBypassProviding 后台能力\n- 宿主在免费 Apple ID 安装被 3 应用上限拦截时自动执行突破并重试安装\n- 仅包含 lara-f2 最小链路：数据型内核读写、沙盒逃逸、APFS 原属主恢复与删除 com.apple.installd.validatedByFreeProfile\n- 自动获取并 Ed25519 验签 lara-f2 签名 Profile，支持本地缓存与自定义镜像\n- 仅支持 iOS 27.0–27.2.1，需要 Gnoix 宿主 Build 227+"
+    },
+    {
       "id": "antunes",
       "name": "imusic",
       "filename": "imusic.gnoixplugin",
@@ -5943,13 +5957,13 @@
     {
       "id": "cn.oily.gnoix",
       "name": "Gnoix",
-      "filename": "Gnoix_v1.3.41.ipa",
-      "version": "1.3.41",
-      "fileSize": 19166797,
+      "filename": "Gnoix_v1.3.42.ipa",
+      "version": "1.3.42",
+      "fileSize": 18854694,
       "sha256": null,
-      "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
-      "updatedAt": "2026-12-26T00:59:00Z",
-      "changelog": "• 适配 Apple 最新登录认证变动，修复登录报错 -20970 与 -29004 新设备身份拒签，增强端内 Anisette 瞬断重连\n• 重做 Apple ID 登录与双重认证界面：实时展示登录与身份匹配进度，登录中自动收起键盘\n• 新增单开模式内置真 JIT 支持，并优化宿主与插件首次切换流畅度\n• 优化双协议配对异常与 InvalidHostID 处理，减少无效重签并自动清理失效半边凭证\n• 精准对齐系统设置存储空间统计口径"
+      "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
+      "updatedAt": "2026-12-28T10:32:45Z",
+      "changelog": "• 新增多 Apple ID 账号管理与自动续签隔离，安装时可独立指定账号不串号，快捷指令支持一键续签全部账号\n• 升级内置 apple-auth 至 v0.1.6，移除硬编码序列号回退，优化云端证书管理（展示关联应用）与 -29004 容错重试\n• 合并社区贡献（ @marshaha ）：完善多容器数据隔离与多任务窗口展示，加固宿主与客态进程同步 Keychain 命名空间隔离\n• 微内核宿主瘦身：将「网络代理 (ProxyVPNPlugin)」与「远程 AI 调试 (MCPPlugin)」拆分为独立按需插件（支持与内置 VPN 扩展一键联动安装），彻底清理废弃自定义网页残留\n• 分享扩展「用 Gnoix 打开」常驻显示，全面支持 .ipa / .gnoixplugin / .gnoixvpnext / .dylib / .deb / .zip 与链接导入\nContributors\n-\nmarshaha"
     },
     {
       "id": "com.ry0.ryP0",

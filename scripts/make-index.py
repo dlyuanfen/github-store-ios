@@ -5,7 +5,7 @@ Gnoix/商店读 plugins/ipas，AltStore/SideStore 读 apps。
 任一仓库发新版后跑一次并推送 index.json，订阅方下拉刷新即跟上。
 不走 GitHub API（免限流）：latest 跳转 + expanded_assets 解析资产，
 bundle id/版本从 IPA 内 Info.plist 远程 range 读取（不整包下载）。"""
-import html as html_lib, json, plistlib, re, struct, sys, urllib.parse, urllib.request, zlib
+import hashlib, html as html_lib, json, plistlib, re, struct, sys, urllib.parse, urllib.request, zlib
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -20,6 +20,10 @@ OWN = [
     ("dlyuanfen/hongguo", "红果", ("hongguo", "HongguoPluginEntry"), "com.dlyuanfen.hongguo"),
     ("dlyuanfen/github-store-ios", "GitHub 商店", None, "com.dlyuanfen.githubstore"),
 ]
+# 置顶插件（牛哥指定 2026-12-28 放源最上面、同步更新）：每次刷新自动拉最新 Release
+# repo, 显示名, 插件id, entryClass；plugins 列表第一位
+TOP_PLUGIN = ("oilycn/Gnoix-ThreeAppBypassPlugin", "3 App 自动突破",
+              "threeappbypass", "GnoixThreeAppBypassPlugin")
 # 收藏仓库：repo, 显示名, 优先资产名(子串,None=第一个.ipa), 官方源json(有则直接合并其apps[0])
 COLLECTED = [
     ("Kianuni/Erosion-CN", "Erosion-CN", None, "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json"),
@@ -343,6 +347,29 @@ def add_ipa(repo, name, url, developer, meta=None, app_entry=None, tag=None, cha
                  "fileSize": size, "sha256": old_sha.get(url), "downloadURL": url,
                  "updatedAt": date, "changelog": changelog or release_notes(repo, tag)})
     print(f"  {name} {ver} {size}B")
+
+# 置顶插件：自动跟随上游最新 Release（有更新就更新），排 plugins 第一位
+try:
+    _repo, _name, _pid, _entry = TOP_PLUGIN
+    print(_repo)
+    _tag, _urls = latest_assets(_repo)
+    _url = next(u for u in _urls if u.endswith(".gnoixplugin"))
+    _size, _date = head(_url)
+    _sha = old_sha.get(_url)
+    if not _sha:  # 新版资产 expanded_assets 拿不到 digest，整包下载算 sha（插件包小）
+        _h = hashlib.sha256()
+        with fetch(_url) as _r:
+            for _chunk in iter(lambda: _r.read(1 << 20), b""):
+                _h.update(_chunk)
+        _sha = _h.hexdigest()
+    plugins.append({"id": _pid, "name": _name, "filename": _url.rsplit("/", 1)[-1],
+                    "version": _tag.lstrip("v"), "description": repo_meta(_repo)[1],
+                    "apiVersion": 1, "entryClass": _entry, "fileSize": _size,
+                    "sha256": _sha, "downloadURL": _url, "updatedAt": _date,
+                    "changelog": release_notes(_repo, _tag)})
+    print(f"  置顶插件 {_name} {_tag.lstrip('v')}")
+except Exception as e:
+    print(f"  置顶插件拉取失败: {e}", file=sys.stderr)
 
 for repo, name, plugin, bundle in OWN:
     print(repo)
