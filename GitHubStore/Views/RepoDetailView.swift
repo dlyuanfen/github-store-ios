@@ -255,7 +255,7 @@ private struct AssetRow: View {
 }
 
 /// 介绍 / 更新说明自动翻译成中文：展开即自动翻，可切回原文。
-/// iOS 17.4+ 用系统翻译（免 Key，首次可能提示下载语言包），旧系统走在线兜底。
+/// iOS 18+ 用系统翻译（免 Key，首次可能提示下载语言包），旧系统走在线兜底。
 struct AutoTranslatedText: View {
     let original: String
     var font: Font = .subheadline
@@ -263,7 +263,7 @@ struct AutoTranslatedText: View {
     var body: some View {
         if Translator.isMostlyChinese(original) {
             Text(original).font(font)
-        } else if #available(iOS 17.4, *) {
+        } else if #available(iOS 18.0, *) {
             SystemTranslatedText(original: original, font: font)
         } else {
             OnlineTranslatedText(original: original, font: font)
@@ -312,7 +312,7 @@ private struct TranslatedContent: View {
     }
 }
 
-@available(iOS 17.4, *)
+@available(iOS 18.0, *)
 private struct SystemTranslatedText: View {
     let original: String
     let font: Font

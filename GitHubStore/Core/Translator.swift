@@ -1,7 +1,7 @@
 import Foundation
 
 /// 介绍 / 更新说明自动翻译成中文。
-/// 主路径是系统翻译（见 Views 里的 AutoTranslatedText，iOS 17.4+，免 Key）；
+/// 主路径是系统翻译（见 Views 里的 AutoTranslatedText，iOS 18+，免 Key）；
 /// 这里提供文本清洗、分段与旧系统用的在线兜底。
 enum Translator {
     /// 已经是中文为主的文本不用翻译。
