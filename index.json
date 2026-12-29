@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-29T10:31:23+08:00",
+  "updatedAt": "2026-12-29T16:41:27+08:00",
   "apps": [
     {
       "name": "Erosion-CN",
@@ -226,21 +226,21 @@
       "iconURL": "https://raw.githubusercontent.com/dlyuanfen/yuedu/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "0A84FF",
       "category": "books",
-      "version": "1.6.11",
-      "versionDate": "2026-12-28T16:45:44Z",
-      "versionDescription": "界面质感第一批：书架封面圆角投影与进度毛玻璃胶囊、阅读页底栏五键毛玻璃悬浮、软陶图标。整页翻页、搜索弹出下拉关闭与既有设置保持不变。",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/yuedu.ipa",
-      "size": 6611367,
-      "sha256": "8f7d30917e93d86f87e8590e0d1a80fe237d0f6720050992bf8eda6582d71054",
+      "version": "1.6.13",
+      "versionDate": "2026-12-29T08:36:53Z",
+      "versionDescription": "界面质感第二批：书架浮动磨砂胶囊导航、阅读页顶部小胶囊与底部五键厚玻璃、设置分组列表与彩色图标块。搜索弹出下拉关闭、整页翻页与既有设置保持不变。",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.13/yuedu.ipa",
+      "size": 6663666,
+      "sha256": "7e38af47c5ad6384b7ddb6ecaf753fc4533e8fa97a00907a8a489504f79eeeb2",
       "versions": [
         {
-          "version": "1.6.11",
-          "buildVersion": "5",
-          "date": "2026-12-28T16:45:44Z",
-          "localizedDescription": "界面质感第一批：书架封面圆角投影与进度毛玻璃胶囊、阅读页底栏五键毛玻璃悬浮、软陶图标。整页翻页、搜索弹出下拉关闭与既有设置保持不变。",
-          "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/yuedu.ipa",
-          "size": 6611367,
-          "sha256": "8f7d30917e93d86f87e8590e0d1a80fe237d0f6720050992bf8eda6582d71054",
+          "version": "1.6.13",
+          "buildVersion": "6",
+          "date": "2026-12-29T08:36:53Z",
+          "localizedDescription": "界面质感第二批：书架浮动磨砂胶囊导航、阅读页顶部小胶囊与底部五键厚玻璃、设置分组列表与彩色图标块。搜索弹出下拉关闭、整页翻页与既有设置保持不变。",
+          "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.13/yuedu.ipa",
+          "size": 6663666,
+          "sha256": "7e38af47c5ad6384b7ddb6ecaf753fc4533e8fa97a00907a8a489504f79eeeb2",
           "minOSVersion": "17.0"
         }
       ],
@@ -307,7 +307,7 @@
           "localizedDescription": "本次更新\nGitHub Store v1.2.0 重点完善更新检测与中文阅读体验，并修复通知相关问题，提升日常使用的稳定性与及时性。\n新增与优化\n- 自动刷新与更新通知 ：支持自动刷新已关注仓库的更新状态；发现新版本或更新动态时，可通过通知及时提醒，减少手动检查。\n- 详情介绍自动翻译为中文 ：仓库详情介绍可自动翻译为中文，帮助用户更快速地了解项目功能、安装方式与更新内容。\n- 更新提醒体验优化 ：优化更新检测与提醒逻辑，使提醒时机更合理、内容更清晰。\n问题修复\n- 修复通知权限状态判断不准确的问题，避免已授权时仍反复提示或未授权时无法正常提醒。\n- 修复同一更新可能重复发送提醒的问题，降低重复通知对使用体验的影响。\n- 修复其他已知稳定性问题。\n下载\n请在本页附件中下载 GitHubStore.ipa 。\n感谢使用与反馈。",
           "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.2.0/GitHubStore.ipa",
           "size": 429329,
-          "sha256": "36fae67cc506aa1249bc8b6cf5c4d07811e479bc693dde0fc96ab55483bd2329",
+          "sha256": null,
           "minOSVersion": "16.0"
         }
       ],
@@ -390,20 +390,20 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "tintColor": "0A84FF",
       "category": "utilities",
-      "version": "0.2.6",
-      "versionDate": "2026-12-20T18:00:18Z",
-      "versionDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n- English : Facet_Switches_Verification_Guide_EN.pdf\n- 简体中文 : Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n- AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n- Hide iOS 27 black drop shadows under clear Liquid Glass : removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).\n- Per-surface rim highlight removal : strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n- Surface & app controls : revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer Info.plist Liquid Glass opt-outs, and adjust highlight/border opacity.\n- CarPlay Wallpaper Replacement (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- New System Tweaks (apply on Refresh SpringBoard): numeric Wi-Fi / signal RSSI ( dBm ) in status bar , single-tap status bar to open Control Center (tap left time or right signal/battery area outside the Dynamic Island pill), suppress “No SIM Card Installed” alerts , allow window resizing for all apps ,",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "size": 2621336,
+      "version": "0.4.0",
+      "versionDate": "2026-12-29T05:34:24Z",
+      "versionDescription": "English | 简体中文\n[0.4.0] - 2026-12-29\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n- Real App Icon (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate light and dark icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- WeType (微信输入法) Skin (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import .zip skin packs, separate light/dark configs, automatic backup and one-tap restore.\n- System Font replacement : replace the system font (iOS 27 compatible).\n- SpringBoard tweaks : status-bar time format, hide icon labels, Dock columns, Home Screen grid, grid App Switcher, upside-down mode and UIKit debug overlays, plus SpringBoard preferences / hidden settings.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
+      "size": 3953348,
       "sha256": null,
       "versions": [
         {
-          "version": "0.2.6",
-          "buildVersion": "1",
-          "date": "2026-12-20T18:00:18Z",
-          "localizedDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n- English : Facet_Switches_Verification_Guide_EN.pdf\n- 简体中文 : Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n- AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n- Hide iOS 27 black drop shadows under clear Liquid Glass : removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).\n- Per-surface rim highlight removal : strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n- Surface & app controls : revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer Info.plist Liquid Glass opt-outs, and adjust highlight/border opacity.\n- CarPlay Wallpaper Replacement (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- New System Tweaks (apply on Refresh SpringBoard): numeric Wi-Fi / signal RSSI ( dBm ) in status bar , single-tap status bar to open Control Center (tap left time or right signal/battery area outside the Dynamic Island pill), suppress “No SIM Card Installed” alerts , allow window resizing for all apps ,",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
+          "version": "0.4.0",
+          "buildVersion": "2",
+          "date": "2026-12-29T05:34:24Z",
+          "localizedDescription": "English | 简体中文\n[0.4.0] - 2026-12-29\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n- Real App Icon (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate light and dark icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- WeType (微信输入法) Skin (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import .zip skin packs, separate light/dark configs, automatic backup and one-tap restore.\n- System Font replacement : replace the system font (iOS 27 compatible).\n- SpringBoard tweaks : status-bar time format, hide icon labels, Dock columns, Home Screen grid, grid App Switcher, upside-down mode and UIKit debug overlays, plus SpringBoard preferences / hidden settings.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
+          "size": 3953348,
           "sha256": null,
           "minOSVersion": "16.0"
         }
@@ -5745,15 +5745,15 @@
       "id": "threeappbypass",
       "name": "3 App 自动突破",
       "filename": "ThreeAppBypassPlugin.gnoixplugin",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "Gnoix 无界面 3 App 自动突破插件源码（AGPL-3.0，仅支持 iOS 27.0–27.2.1，基于 lara-f2 最小内核读写链路）\nGnoix 的 无界面后台插件，只做一件事：在免费 Apple ID 安装独立自签应用被 3 应用上限拦截时，自动移除限制标记并让宿主重试安装。\n无独立 Tab / 无设置页面，只向宿主注册 GnoixThreeAppBypassProviding 后台能力\n宿主在免费 Apple ID 安装被 installd 的 3 应用上限拦截时，自动调用 executeBypass()，成功后重试安装一次\n自动获取并校验当前机型 / 系统 Build 对应的 lara-f2 签名 Profile（Ed25519 + SHA-256），本地缓存；支持自定义镜像\n仅包含 lara-f2 最小链路：\n1. 数据型内核读写（ANE F2）\n2. 沙盒逃逸\n3. 对带 embedded.mobileprovision 且确实含有 com.apple.installd.validatedByFreeProfile 的应用执行 APFS 属主修改\n4. 删除该 xattr，并恢复原始 uid:gid\n不启用 RemoteCall、VFS、字体替换、OTA、文件管理、App Decrypt 等其他功能\n仅支持 iOS 27.0 – 27.2.1，且 lara-f2 签名 Profile 数据库收录的机型和系统 Build\n需要 Gnoix 宿主 Build 227+（包含无界面 3 App 能力接口、设置入口和安装失败自动重试逻辑）\n内核漏洞操作仍可能导致设备重启，使用前请确认风险",
       "apiVersion": 1,
       "entryClass": "GnoixThreeAppBypassPlugin",
-      "fileSize": 2758658,
-      "sha256": "65593c20241d24d755053f6e9dfbb3945c18b9f88817837cccde83a2358cf50b",
-      "downloadURL": "https://github.com/oilycn/Gnoix-ThreeAppBypassPlugin/releases/download/v1.1.1/ThreeAppBypassPlugin.gnoixplugin",
-      "updatedAt": "2026-12-29T02:08:49Z",
-      "changelog": "v1.1.1 稳定性修复：\n- 修复宿主进入后台/超时取消发生在 Profile 获取阶段时，取消信号被 ds_run() 清零并继续执行内核链路的问题\n- 取消后不再进入内核初始化/沙盒逃逸；后台/超时取消现在能可靠生效\n- 缓存 Profile 改为通过 lara_profile_init() 走完整结构不变量校验，并正确同步 C 侧 gProfileReady\n- 修复刷新 Profile 返回状态中 isRunning 仍为 true 的状态竞态\n- APFS 设置 gid 失败时回滚原 uid；chown 失败时尝试恢复原属主"
+      "fileSize": 2761219,
+      "sha256": "a04e1701c27fd5a059080f1ac4d414a2656a6ce204ecfca23446659abac94147",
+      "downloadURL": "https://github.com/oilycn/Gnoix-ThreeAppBypassPlugin/releases/download/v1.1.2/ThreeAppBypassPlugin.gnoixplugin",
+      "updatedAt": "2026-12-29T03:29:43Z",
+      "changelog": "v1.1.2 修复 3 App 突破 removexattr: Operation not permitted ：\n- 按 lara-f2 PR #169，在 apfs_own 后调用 apfs_mod(0755) ，再移除 com.apple.installd.validatedByFreeProfile\n- 检测并临时清理目录 blocking flags（immutable / append / restricted），完成后与 uid/gid/mode 一并恢复\n- APFS 属性写入失败会返回明确错误码并尝试恢复原始属性\n- 增加逐应用处理日志，失败时显示 errno/mode/flags/uid/gid"
     },
     {
       "id": "antunes",
@@ -5773,15 +5773,15 @@
       "id": "banye",
       "name": "阅读",
       "filename": "banye.gnoixplugin",
-      "version": "1.6.11",
+      "version": "1.6.13",
       "description": "阅读 Gnoix插件+IPA.\n基于 rottenpen/ios-novel「半页」（上游 commit b9cae0f）改的 Gnoix 插件：JSON 书源导入、多源搜索、书架、翻页阅读、离线缓存，另加本地 TXT/EPUB 导入与系统 TTS 听书。界面按书架/发现分段 + 小房子胶囊导航。\n364 个书源，复制下面链接在阅读里导入，链接永久有效、不会过期：\n许可证：GPL-3.0（见 Resources/Licenses），改版同协议开源。",
       "apiVersion": 1,
       "entryClass": "BanyePluginEntry",
-      "fileSize": 4985261,
-      "sha256": "991132533bc6fa4fb2c67b55aaf3da191ab551f2409e2ae4d2e1fc0779c09111",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/banye.gnoixplugin",
-      "updatedAt": "2026-12-28T16:45:46Z",
-      "changelog": "界面质感第一批：书架封面圆角投影与进度毛玻璃胶囊、阅读页底栏五键毛玻璃悬浮、软陶图标。整页翻页、搜索弹出下拉关闭与既有设置保持不变。"
+      "fileSize": 5041782,
+      "sha256": "dccc27a4e1414684fc3633db79b5d3ba6d805c1b64c3fb373daa831208914f51",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.13/banye.gnoixplugin",
+      "updatedAt": "2026-12-29T08:36:51Z",
+      "changelog": "界面质感第二批：书架浮动磨砂胶囊导航、阅读页顶部小胶囊与底部五键厚玻璃、设置分组列表与彩色图标块。搜索弹出下拉关闭、整页翻页与既有设置保持不变。"
     },
     {
       "id": "hongguo",
@@ -5847,12 +5847,12 @@
       "id": "com.dlyuanfen.yuedu",
       "name": "阅读",
       "filename": "yuedu.ipa",
-      "version": "1.6.11",
-      "fileSize": 6611367,
-      "sha256": "8f7d30917e93d86f87e8590e0d1a80fe237d0f6720050992bf8eda6582d71054",
-      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.11/yuedu.ipa",
-      "updatedAt": "2026-12-28T16:45:44Z",
-      "changelog": "界面质感第一批：书架封面圆角投影与进度毛玻璃胶囊、阅读页底栏五键毛玻璃悬浮、软陶图标。整页翻页、搜索弹出下拉关闭与既有设置保持不变。"
+      "version": "1.6.13",
+      "fileSize": 6663666,
+      "sha256": "7e38af47c5ad6384b7ddb6ecaf753fc4533e8fa97a00907a8a489504f79eeeb2",
+      "downloadURL": "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.13/yuedu.ipa",
+      "updatedAt": "2026-12-29T08:36:53Z",
+      "changelog": "界面质感第二批：书架浮动磨砂胶囊导航、阅读页顶部小胶囊与底部五键厚玻璃、设置分组列表与彩色图标块。搜索弹出下拉关闭、整页翻页与既有设置保持不变。"
     },
     {
       "id": "com.dlyuanfen.hongguo",
@@ -5901,13 +5901,13 @@
     {
       "id": "com.huami.facet",
       "name": "Facet",
-      "filename": "Facet_0.2.6.ipa",
-      "version": "0.2.6",
-      "fileSize": 2621336,
+      "filename": "Facet_0.4.0.ipa",
+      "version": "0.4.0",
+      "fileSize": 3953348,
       "sha256": null,
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "updatedAt": "2026-12-20T18:00:18Z",
-      "changelog": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n- English : Facet_Switches_Verification_Guide_EN.pdf\n- 简体中文 : Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n- AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n- Hide iOS 27 black drop shadows under clear Liquid Glass : removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).\n- Per-surface rim highlight removal : strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n- Surface & app controls : revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer Info.plist Liquid Glass opt-outs, and adjust highlight/border opacity.\n- CarPlay Wallpaper Replacement (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- New System Tweaks (apply on Refresh SpringBoard): numeric Wi-Fi / signal RSSI ( dBm ) in status bar , single-tap status bar to open Control Center (tap left time or right signal/battery area outside the Dynamic Island pill), suppress “No SIM Card Installed” alerts , allow window resizing for all apps ,"
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
+      "updatedAt": "2026-12-29T05:34:24Z",
+      "changelog": "English | 简体中文\n[0.4.0] - 2026-12-29\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n- Real App Icon (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate light and dark icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- WeType (微信输入法) Skin (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import .zip skin packs, separate light/dark configs, automatic backup and one-tap restore.\n- System Font replacement : replace the system font (iOS 27 compatible).\n- SpringBoard tweaks : status-bar time format, hide icon labels, Dock columns, Home Screen grid, grid App Switcher, upside-down mode and UIKit debug overlays, plus SpringBoard preferences / hidden settings."
     },
     {
       "id": "com.ooiua.hongguo.ios",
@@ -5915,7 +5915,7 @@
       "filename": "Hongguo-iOS-0.2.2-unsigned.ipa",
       "version": "0.2.2",
       "fileSize": 4545893,
-      "sha256": "f2f6452256669cf830c9efafc8aaa4d1b26b719da561c2f6a98e976a29dad56c",
+      "sha256": null,
       "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
       "updatedAt": "2026-12-16T15:32:37Z",
       "changelog": "修复部分剧集无法开始播放、声音偏小以及返回首页后试看进度丢失的问题。\n首页新增「真人剧」，发现页支持左右滑动切换频道。片单新增「概览」和「追更」，可在「我的」查看观看统计。\n支持 0.5× 至 3× 无级调速、画面比例切换、横屏调节亮度和音量，以及边看边读评论。\n优化首页续播、推荐预加载、云端收藏和真人剧预约，支持境外手机号验证码登录。\n未签名 IPA，需使用本人的证书签名后安装。"
