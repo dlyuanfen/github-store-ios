@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-29T10:15:17+08:00",
+  "updatedAt": "2026-12-29T10:31:23+08:00",
   "apps": [
     {
       "name": "Erosion-CN",
@@ -260,7 +260,7 @@
       "category": "entertainment",
       "version": "1.2.8",
       "versionDate": "2026-12-27T14:12:18Z",
-      "versionDescription": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。未经真机验证。",
+      "versionDescription": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。",
       "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.8/hongguo.ipa",
       "size": 8130757,
       "sha256": "a8cd7ce386317e86ae46cf5595166b15ab4792d9b2275c507a636ab16a6755bb",
@@ -269,7 +269,7 @@
           "version": "1.2.8",
           "buildVersion": "11",
           "date": "2026-12-27T14:12:18Z",
-          "localizedDescription": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。未经真机验证。",
+          "localizedDescription": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。",
           "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.8/hongguo.ipa",
           "size": 8130757,
           "sha256": "a8cd7ce386317e86ae46cf5595166b15ab4792d9b2275c507a636ab16a6755bb",
@@ -5795,7 +5795,7 @@
       "sha256": "a637b52c0349676401e7c3ea21e39f27d92648524e92915d4f076849912a5a07",
       "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.8/hongguo.gnoixplugin",
       "updatedAt": "2026-12-27T14:12:13Z",
-      "changelog": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。未经真机验证。"
+      "changelog": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。"
     }
   ],
   "ipas": [
@@ -5863,7 +5863,7 @@
       "sha256": "a8cd7ce386317e86ae46cf5595166b15ab4792d9b2275c507a636ab16a6755bb",
       "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.2.8/hongguo.ipa",
       "updatedAt": "2026-12-27T14:12:18Z",
-      "changelog": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。未经真机验证。"
+      "changelog": "同步上游 v0.2.3-beta.3：横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦。"
     },
     {
       "id": "com.dlyuanfen.githubstore",
@@ -5915,7 +5915,7 @@
       "filename": "Hongguo-iOS-0.2.2-unsigned.ipa",
       "version": "0.2.2",
       "fileSize": 4545893,
-      "sha256": null,
+      "sha256": "f2f6452256669cf830c9efafc8aaa4d1b26b719da561c2f6a98e976a29dad56c",
       "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
       "updatedAt": "2026-12-16T15:32:37Z",
       "changelog": "修复部分剧集无法开始播放、声音偏小以及返回首页后试看进度丢失的问题。\n首页新增「真人剧」，发现页支持左右滑动切换频道。片单新增「概览」和「追更」，可在「我的」查看观看统计。\n支持 0.5× 至 3× 无级调速、画面比例切换、横屏调节亮度和音量，以及边看边读评论。\n优化首页续播、推荐预加载、云端收藏和真人剧预约，支持境外手机号验证码登录。\n未签名 IPA，需使用本人的证书签名后安装。"
