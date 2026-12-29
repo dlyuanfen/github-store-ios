@@ -76,7 +76,7 @@ HOSTED = [
 ]
 ALTGALLERY_URL = "https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json"
 APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, build, 实际版本, privacy
-    "dlyuanfen/imusic": ("音乐播放器", "imusic：基于 Antunes 的音乐播放器 IPA，与 Gnoix 插件同步发布。",
+    "dlyuanfen/imusic": ("音乐播放器", "imusic：聚合音乐播放器 IPA，网易云、QQ、酷狗、汽水、Apple Music 五平台，与 Gnoix 插件同步发布。",
         "https://raw.githubusercontent.com/dlyuanfen/imusic/main/ipa/AppIcon.appiconset/AppIcon.png",
         "FF2D55", "music", "16.0", "1", None,
         {"NSPhotoLibraryAddUsageDescription": "用于把分享的评论卡片保存到相册。"}),
