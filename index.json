@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-31T03:05:31+08:00",
+  "updatedAt": "2026-12-31T03:36:22+08:00",
   "apps": [
     {
       "name": "Cyanide Terminus",
@@ -261,21 +261,21 @@
       "iconURL": "https://raw.githubusercontent.com/dlyuanfen/imusic/main/ipa/AppIcon.appiconset/AppIcon.png",
       "tintColor": "FF2D55",
       "category": "music",
-      "version": "3.0.5",
-      "versionDate": "2026-12-29T01:30:55Z",
-      "versionDescription": "新增大图主页（默认仍为列表主页）、汽水音乐听歌时长上报补齐、CarPlay 车载滚动歌词；板块管理默认全开并一次性迁移；QQ 音乐逐字歌词补全、歌词翻译与注音切换防跳动、横屏 Cover Flow 跟随播放。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽，实体底栏与双播放器底栏均不启用。修复歌词注音资源查找，开启注音不再有崩溃风险。更换软陶黑胶唱片图标。",
-      "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.5/imusic.ipa",
-      "size": 14498265,
-      "sha256": "087e0af14626b32b2f27d0daede94d05da5f49f7b72564f0305b5c02823eb297",
+      "version": "3.0.6",
+      "versionDate": "2026-12-30T19:30:24Z",
+      "versionDescription": "新增 DLNA 音频投送（小爱等音箱搜索/手动 IP，投送时手机静音）、歌词对应时间开关、板块管理实时预览、听歌时长上报状态、CarPlay 双栏播放页、设置页整理与玻璃控制条防误触。修复汽水登录验证码乱码、实体底栏进度条圆角，缓存合并管理。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽。",
+      "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.6/imusic.ipa",
+      "size": 14690741,
+      "sha256": "e849a800acb9e62092ac99b6ec1ca3bee8f060b0858d731755eb4e77564bf3c1",
       "versions": [
         {
-          "version": "3.0.5",
+          "version": "3.0.6",
           "buildVersion": "1",
-          "date": "2026-12-29T01:30:55Z",
-          "localizedDescription": "新增大图主页（默认仍为列表主页）、汽水音乐听歌时长上报补齐、CarPlay 车载滚动歌词；板块管理默认全开并一次性迁移；QQ 音乐逐字歌词补全、歌词翻译与注音切换防跳动、横屏 Cover Flow 跟随播放。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽，实体底栏与双播放器底栏均不启用。修复歌词注音资源查找，开启注音不再有崩溃风险。更换软陶黑胶唱片图标。",
-          "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.5/imusic.ipa",
-          "size": 14498265,
-          "sha256": "087e0af14626b32b2f27d0daede94d05da5f49f7b72564f0305b5c02823eb297",
+          "date": "2026-12-30T19:30:24Z",
+          "localizedDescription": "新增 DLNA 音频投送（小爱等音箱搜索/手动 IP，投送时手机静音）、歌词对应时间开关、板块管理实时预览、听歌时长上报状态、CarPlay 双栏播放页、设置页整理与玻璃控制条防误触。修复汽水登录验证码乱码、实体底栏进度条圆角，缓存合并管理。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽。",
+          "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.6/imusic.ipa",
+          "size": 14690741,
+          "sha256": "e849a800acb9e62092ac99b6ec1ca3bee8f060b0858d731755eb4e77564bf3c1",
           "minOSVersion": "16.0"
         }
       ],
@@ -5932,15 +5932,15 @@
       "id": "antunes",
       "name": "imusic",
       "filename": "imusic.gnoixplugin",
-      "version": "3.0.5",
+      "version": "3.0.6",
       "description": "imusic 音乐app与Gnoix 插件：网易云、QQ、酷狗、汽水、Apple Music 五平台聚合播放\nimusic 音乐app与Gnoix 插件\n聚合音乐客户端：网易云 / QQ / 酷狗 / 汽水 / 波点五平台，Gnoix 插件\n与独立 IPA 同仓发布。当前版本 3.0.6。\n本版新增：DLNA 音频投送（搜索小爱等音箱或手动输入 IP，投送时\n手机静音续播，播放页音频输出里选择）；歌词对应时间开关；板块\n管理实时模拟预览，调整底栏与板块时即时看到效果；听歌时长上报\n状态展示；CarPlay 车机双栏播放页（左封面控制、右滚动歌词）；\n设置页结构整理，底栏与播放控制条相关设置归到一处。修复汽水\n登录验证码乱码、实体底栏进度条圆角等问题，缓存合并管理。\nimusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方\n全宽；双播放器底栏继续整个去掉，竖式底栏与实体底栏均不生效\n（与 imusic 底栏几何冲突）。",
       "apiVersion": 1,
       "entryClass": "AntunesPluginEntry",
-      "fileSize": 16284528,
-      "sha256": "65a30bbbb2901b053b2019a71bdfce1cd5b7ea976aa1b6f56e27e877b9e0f432",
-      "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.5/imusic.gnoixplugin",
-      "updatedAt": "2026-12-29T01:30:43Z",
-      "changelog": "新增大图主页（默认仍为列表主页）、汽水音乐听歌时长上报补齐、CarPlay 车载滚动歌词；板块管理默认全开并一次性迁移；QQ 音乐逐字歌词补全、歌词翻译与注音切换防跳动、横屏 Cover Flow 跟随播放。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽，实体底栏与双播放器底栏均不启用。修复歌词注音资源查找，开启注音不再有崩溃风险。更换软陶黑胶唱片图标。"
+      "fileSize": 16606188,
+      "sha256": "1e0f7beaf4fd7f53235ec7a6e0c90bde94c9b16135796d7445ee001c9edf7992",
+      "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.6/imusic.gnoixplugin",
+      "updatedAt": "2026-12-30T19:30:19Z",
+      "changelog": "新增 DLNA 音频投送（小爱等音箱搜索/手动 IP，投送时手机静音）、歌词对应时间开关、板块管理实时预览、听歌时长上报状态、CarPlay 双栏播放页、设置页整理与玻璃控制条防误触。修复汽水登录验证码乱码、实体底栏进度条圆角，缓存合并管理。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽。"
     },
     {
       "id": "banye",
@@ -6031,12 +6031,12 @@
       "id": "com.dlyuanfen.imusic",
       "name": "imusic",
       "filename": "imusic.ipa",
-      "version": "3.0.5",
-      "fileSize": 14498265,
-      "sha256": "087e0af14626b32b2f27d0daede94d05da5f49f7b72564f0305b5c02823eb297",
-      "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.5/imusic.ipa",
-      "updatedAt": "2026-12-29T01:30:55Z",
-      "changelog": "新增大图主页（默认仍为列表主页）、汽水音乐听歌时长上报补齐、CarPlay 车载滚动歌词；板块管理默认全开并一次性迁移；QQ 音乐逐字歌词补全、歌词翻译与注音切换防跳动、横屏 Cover Flow 跟随播放。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽，实体底栏与双播放器底栏均不启用。修复歌词注音资源查找，开启注音不再有崩溃风险。更换软陶黑胶唱片图标。"
+      "version": "3.0.6",
+      "fileSize": 14690741,
+      "sha256": "e849a800acb9e62092ac99b6ec1ca3bee8f060b0858d731755eb4e77564bf3c1",
+      "downloadURL": "https://github.com/dlyuanfen/imusic/releases/download/v3.0.6/imusic.ipa",
+      "updatedAt": "2026-12-30T19:30:24Z",
+      "changelog": "新增 DLNA 音频投送（小爱等音箱搜索/手动 IP，投送时手机静音）、歌词对应时间开关、板块管理实时预览、听歌时长上报状态、CarPlay 双栏播放页、设置页整理与玻璃控制条防误触。修复汽水登录验证码乱码、实体底栏进度条圆角，缓存合并管理。imusic 底栏保持不变：单播放栏与小房子同排等高、歌词栏下方全宽。"
     },
     {
       "id": "com.dlyuanfen.yuedu",
