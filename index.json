@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-31T03:36:22+08:00",
+  "updatedAt": "2026-12-31T03:39:50+08:00",
   "apps": [
     {
       "name": "Cyanide Terminus",
@@ -51,21 +51,21 @@
       "iconURL": "https://raw.githubusercontent.com/dlyuanfen/aixuexi-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "FF9500",
       "category": "education",
-      "version": "1.4.2",
-      "versionDate": "2026-12-30T19:00:34Z",
-      "versionDescription": "爱学习 1.4.2 更新内容\n- 拼读慢速拆读 ：拼读示范不再一口气读完，改成四段慢读——先读声母的呼读音，再读韵母，然后拼合读出汉字，最后整读一次拼音。例如「人」读作：r（日）— en（恩）— 人 — rén，每段之间留停顿，小朋友能跟上拼的过程。\n- 界面同步高亮 ：拆读时屏幕上显示 r — en — 人 = rén，读到哪一段就高亮哪一段。\n- 覆盖范围 ：拼读小课堂的拼读表点选、听音拼、跟读拼，课程地图的读一步和拼一步，跟读闯关的单字示范，拼音乐园卡片详情的例字拼读。\n- 整体认读音节（zhi、chi、shi 等）不拆声韵，按呼读加整读慢读；带 ü 的音节（ju、lüe 等）按 ü 正确拆读。\n- 语音包补充声母呼读音和韵母音片段，拆读全程保持标准普通话神经语音。\n同一 Release 提供 Aixuexi.ipa 独立版。",
-      "downloadURL": "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.4.2/Aixuexi.ipa",
-      "size": 36519052,
-      "sha256": "3ef0172d002a3a193cbf7e7149a463609200429391dfe45ca5ee18693b38ec2e",
+      "version": "1.4.3",
+      "versionDate": "2026-12-30T19:34:22Z",
+      "versionDescription": "爱学习 1.4.3 更新内容\n新增功能\n- 跟读词语、短句逐字拆读 ：跟读闯关的词语和短句点「听一听」，先完整读一遍，再逐字慢速拆读。例如「老师」先读老师，然后 l—ao—老、sh—i—师；短句同样先读整句，再一个字一个字拆开拼读。\n- 拆读同步高亮 ：拆读时屏幕上的拆读条显示当前字的拼读过程，大字里的当前字也会变绿放大，孩子能跟着看到读到哪个字、拼到哪一段。\n问题修复\n- 修复跟读词语、短句没有拆读 ：上一版只有单字示范会慢速拆读，词语和短句点「听一听」只是整读一遍，孩子听不到每个字的拼读过程。本版补齐：词语、短句全部先整读、再逐字拆读，整体认读音节（shi、zhi 等）不拆声韵、按呼读加整读慢读，轻声字正常拆读。\n同一 Release 提供 Aixuexi.ipa 独立版。",
+      "downloadURL": "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.4.3/Aixuexi.ipa",
+      "size": 36523530,
+      "sha256": "8a21b077fe5620c814970c9c9642328d2eb033355fd8a9598ded9bf795f30365",
       "versions": [
         {
-          "version": "1.4.2",
-          "buildVersion": "10",
-          "date": "2026-12-30T19:00:34Z",
-          "localizedDescription": "爱学习 1.4.2 更新内容\n- 拼读慢速拆读 ：拼读示范不再一口气读完，改成四段慢读——先读声母的呼读音，再读韵母，然后拼合读出汉字，最后整读一次拼音。例如「人」读作：r（日）— en（恩）— 人 — rén，每段之间留停顿，小朋友能跟上拼的过程。\n- 界面同步高亮 ：拆读时屏幕上显示 r — en — 人 = rén，读到哪一段就高亮哪一段。\n- 覆盖范围 ：拼读小课堂的拼读表点选、听音拼、跟读拼，课程地图的读一步和拼一步，跟读闯关的单字示范，拼音乐园卡片详情的例字拼读。\n- 整体认读音节（zhi、chi、shi 等）不拆声韵，按呼读加整读慢读；带 ü 的音节（ju、lüe 等）按 ü 正确拆读。\n- 语音包补充声母呼读音和韵母音片段，拆读全程保持标准普通话神经语音。\n同一 Release 提供 Aixuexi.ipa 独立版。",
-          "downloadURL": "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.4.2/Aixuexi.ipa",
-          "size": 36519052,
-          "sha256": "3ef0172d002a3a193cbf7e7149a463609200429391dfe45ca5ee18693b38ec2e",
+          "version": "1.4.3",
+          "buildVersion": "11",
+          "date": "2026-12-30T19:34:22Z",
+          "localizedDescription": "爱学习 1.4.3 更新内容\n新增功能\n- 跟读词语、短句逐字拆读 ：跟读闯关的词语和短句点「听一听」，先完整读一遍，再逐字慢速拆读。例如「老师」先读老师，然后 l—ao—老、sh—i—师；短句同样先读整句，再一个字一个字拆开拼读。\n- 拆读同步高亮 ：拆读时屏幕上的拆读条显示当前字的拼读过程，大字里的当前字也会变绿放大，孩子能跟着看到读到哪个字、拼到哪一段。\n问题修复\n- 修复跟读词语、短句没有拆读 ：上一版只有单字示范会慢速拆读，词语和短句点「听一听」只是整读一遍，孩子听不到每个字的拼读过程。本版补齐：词语、短句全部先整读、再逐字拆读，整体认读音节（shi、zhi 等）不拆声韵、按呼读加整读慢读，轻声字正常拆读。\n同一 Release 提供 Aixuexi.ipa 独立版。",
+          "downloadURL": "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.4.3/Aixuexi.ipa",
+          "size": 36523530,
+          "sha256": "8a21b077fe5620c814970c9c9642328d2eb033355fd8a9598ded9bf795f30365",
           "minOSVersion": "17.0"
         }
       ],
@@ -5987,12 +5987,12 @@
       "id": "com.dlyuanfen.aixuexi",
       "name": "爱学习",
       "filename": "Aixuexi.ipa",
-      "version": "1.4.2",
-      "fileSize": 36519052,
-      "sha256": "3ef0172d002a3a193cbf7e7149a463609200429391dfe45ca5ee18693b38ec2e",
-      "downloadURL": "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.4.2/Aixuexi.ipa",
-      "updatedAt": "2026-12-30T19:00:34Z",
-      "changelog": "爱学习 1.4.2 更新内容\n- 拼读慢速拆读 ：拼读示范不再一口气读完，改成四段慢读——先读声母的呼读音，再读韵母，然后拼合读出汉字，最后整读一次拼音。例如「人」读作：r（日）— en（恩）— 人 — rén，每段之间留停顿，小朋友能跟上拼的过程。\n- 界面同步高亮 ：拆读时屏幕上显示 r — en — 人 = rén，读到哪一段就高亮哪一段。\n- 覆盖范围 ：拼读小课堂的拼读表点选、听音拼、跟读拼，课程地图的读一步和拼一步，跟读闯关的单字示范，拼音乐园卡片详情的例字拼读。\n- 整体认读音节（zhi、chi、shi 等）不拆声韵，按呼读加整读慢读；带 ü 的音节（ju、lüe 等）按 ü 正确拆读。\n- 语音包补充声母呼读音和韵母音片段，拆读全程保持标准普通话神经语音。\n同一 Release 提供 Aixuexi.ipa 独立版。"
+      "version": "1.4.3",
+      "fileSize": 36523530,
+      "sha256": "8a21b077fe5620c814970c9c9642328d2eb033355fd8a9598ded9bf795f30365",
+      "downloadURL": "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.4.3/Aixuexi.ipa",
+      "updatedAt": "2026-12-30T19:34:22Z",
+      "changelog": "爱学习 1.4.3 更新内容\n新增功能\n- 跟读词语、短句逐字拆读 ：跟读闯关的词语和短句点「听一听」，先完整读一遍，再逐字慢速拆读。例如「老师」先读老师，然后 l—ao—老、sh—i—师；短句同样先读整句，再一个字一个字拆开拼读。\n- 拆读同步高亮 ：拆读时屏幕上的拆读条显示当前字的拼读过程，大字里的当前字也会变绿放大，孩子能跟着看到读到哪个字、拼到哪一段。\n问题修复\n- 修复跟读词语、短句没有拆读 ：上一版只有单字示范会慢速拆读，词语和短句点「听一听」只是整读一遍，孩子听不到每个字的拼读过程。本版补齐：词语、短句全部先整读、再逐字拆读，整体认读音节（shi、zhi 等）不拆声韵、按呼读加整读慢读，轻声字正常拆读。\n同一 Release 提供 Aixuexi.ipa 独立版。"
     },
     {
       "id": "com.jbdotparty.Erosion",
