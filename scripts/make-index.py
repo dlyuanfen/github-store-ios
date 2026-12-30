@@ -19,6 +19,7 @@ OWN = [
     ("dlyuanfen/yuedu", "阅读", ("banye", "BanyePluginEntry"), "com.dlyuanfen.yuedu"),
     ("dlyuanfen/hongguo", "红果", ("hongguo", "HongguoPluginEntry"), "com.dlyuanfen.hongguo"),
     ("dlyuanfen/github-store-ios", "GitHub 商店", None, "com.dlyuanfen.githubstore"),
+    ("dlyuanfen/aixuexi-ios", "爱学习", None, "com.dlyuanfen.aixuexi"),
 ]
 # 置顶插件（牛哥指定 2026-12-28 放源最上面、同步更新）：每次刷新自动拉最新 Release
 # repo, 显示名, 插件id, entryClass；plugins 列表第一位
@@ -48,7 +49,7 @@ COLLECTED = [
 # 收藏但走 AltGallery 条目（图标/版本现成）：排在收藏区、AltGallery 全量之前
 FAVORITES_ALT = ["Beans Music", "DouDuo", "GuoDuo", "i短剧", "KMusic", "Kumone"]
 # 置顶（牛哥 2026-12-30 指定 Cyanide Terminus 最上，其后 Erosion-CN、MLoc、iPadn 原有顺序不变）：apps/ipas 都排最前
-PINNED_BUNDLES = ["com.zeroxjf.ios-cyanide1", "com.jbdotparty.Erosion", "com.huami.mloc", "app.local.iPadn"]
+PINNED_BUNDLES = ["com.zeroxjf.ios-cyanide1", "com.dlyuanfen.aixuexi", "com.jbdotparty.Erosion", "com.huami.mloc", "app.local.iPadn"]
 # 牛哥同意托管到自己 GitHub 的闭源/下架应用：包在 github-store-ios 的
 # hosted-apps 预发布 Release（必须保持 pre-release，否则 latest 会顶掉商店 IPA）。
 # 本地包在 hosted/ 目录（不入仓，浏览器上传 Release 资产）。
@@ -92,6 +93,11 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
     "dlyuanfen/github-store-ios": ("GitHub 仓库商店", "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
         "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
         "24292F", "utilities", "16.0", "2", None, {}),
+    "dlyuanfen/aixuexi-ios": ("拼音与数学学习", "爱学习：小朋友的学习 App。拼音课程地图 63 课、拼读小课堂、拼音测验、跟读闯关读对表扬、拼音小练习与小游戏、奖杯墙；数学 15 种一年级题型点选答题；内置标准普通话语音，点读发音标准清晰。",
+        "https://github.com/dlyuanfen.png",
+        "FF9500", "education", "17.0", "6", None,
+        {"NSMicrophoneUsageDescription": "爱学习需要使用麦克风，听小朋友跟读拼音，读对了会表扬他。",
+         "NSSpeechRecognitionUsageDescription": "爱学习需要语音识别，判断小朋友跟读得对不对，读对了会表扬他。"}),
 }
 
 
@@ -317,6 +323,9 @@ old_sha.setdefault(
 old_sha.setdefault(
     "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
     "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562")
+old_sha.setdefault(
+    "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.3.0/Aixuexi.ipa",
+    "5b91c51c8e9f732f775442773ab1244bf81e3b619697e5e05c1a3716e96836a7")
 
 plugins, ipas, apps = [], [], []
 
@@ -503,7 +512,7 @@ except Exception as e:
     print(f"  AltGallery 拉取失败: {e}", file=sys.stderr)
     alt_apps = []
 alt_by_bundle = {a["bundleIdentifier"]: a for a in alt_apps}
-OWN_ICON_NAMES = {"imusic", "阅读", "GitHub 商店"} | {h["name"] for h in HOSTED}
+OWN_ICON_NAMES = {"imusic", "阅读", "GitHub 商店", "爱学习"} | {h["name"] for h in HOSTED}
 for a in apps:  # 补图标：只替换作者头像占位，自己的/托管的/官方源真实图标不覆盖
     # （imusic 与 Antunes 同 bundle，曾被 AltGallery 上游图标覆盖）
     if a["name"] in OWN_ICON_NAMES:
@@ -553,7 +562,7 @@ for bundle in reversed(PINNED_BUNDLES):
 
 now = datetime.now(timezone(timedelta(hours=8))).isoformat(timespec="seconds")
 out = {"name": "牛哥的插件源", "identifier": "com.dlyuanfen.source",
-       "subtitle": "imusic / 阅读 / 红果 / GitHub 商店 + 收藏应用",
+       "subtitle": "imusic / 阅读 / 红果 / GitHub 商店 / 爱学习 + 收藏应用",
        "description": "牛哥的插件与 IPA 订阅源：Gnoix 插件看 plugins，AltStore/SideStore 看 apps，同一链接通用。收藏应用来自各作者 GitHub Release。",
        "iconURL": APP_META["dlyuanfen/github-store-ios"][2], "tintColor": "0A84FF",
        "sourceURL": SOURCE_URL, "updatedAt": now,
