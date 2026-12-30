@@ -94,7 +94,7 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
         "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
         "24292F", "utilities", "16.0", "2", None, {}),
     "dlyuanfen/aixuexi-ios": ("拼音与数学学习", "爱学习：小朋友的学习 App。拼音课程地图 63 课、拼读小课堂、拼音测验、跟读闯关读对表扬、拼音小练习与小游戏、奖杯墙；数学 15 种一年级题型点选答题；内置标准普通话语音，点读发音标准清晰。",
-        "https://github.com/dlyuanfen.png",
+        "https://raw.githubusercontent.com/dlyuanfen/aixuexi-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
         "FF9500", "education", "17.0", "6", None,
         {"NSMicrophoneUsageDescription": "爱学习需要使用麦克风，听小朋友跟读拼音，读对了会表扬他。",
          "NSSpeechRecognitionUsageDescription": "爱学习需要语音识别，判断小朋友跟读得对不对，读对了会表扬他。"}),
