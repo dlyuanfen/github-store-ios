@@ -26,6 +26,7 @@ TOP_PLUGIN = ("oilycn/Gnoix-ThreeAppBypassPlugin", "3 App 自动突破",
               "threeappbypass", "GnoixThreeAppBypassPlugin")
 # 收藏仓库：repo, 显示名, 优先资产名(子串,None=第一个.ipa), 官方源json(有则直接合并其apps[0])
 COLLECTED = [
+    ("kolbicz/Cyanide-terminus", "Cyanide Terminus", None, None),
     ("Kianuni/Erosion-CN", "Erosion-CN", None, "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json"),
     ("Wow-CaiCai/Coda", "Coda", None, "https://github.com/Wow-CaiCai/Coda/releases/latest/download/altstore.json"),
     ("soci-art/3uFPSync-iOS", "3uFPSync", None, None),
@@ -46,8 +47,8 @@ COLLECTED = [
 ]
 # 收藏但走 AltGallery 条目（图标/版本现成）：排在收藏区、AltGallery 全量之前
 FAVORITES_ALT = ["Beans Music", "DouDuo", "GuoDuo", "i短剧", "KMusic", "Kumone"]
-# 置顶（牛哥指定 Erosion-CN 最上、MLoc 第二、iPadn 第三，2026-12-26）：apps/ipas 都排最前
-PINNED_BUNDLES = ["com.jbdotparty.Erosion", "com.huami.mloc", "app.local.iPadn"]
+# 置顶（牛哥 2026-12-30 指定 Cyanide Terminus 最上，其后 Erosion-CN、MLoc、iPadn 原有顺序不变）：apps/ipas 都排最前
+PINNED_BUNDLES = ["com.zeroxjf.ios-cyanide1", "com.jbdotparty.Erosion", "com.huami.mloc", "app.local.iPadn"]
 # 牛哥同意托管到自己 GitHub 的闭源/下架应用：包在 github-store-ios 的
 # hosted-apps 预发布 Release（必须保持 pre-release，否则 latest 会顶掉商店 IPA）。
 # 本地包在 hosted/ 目录（不入仓，浏览器上传 Release 资产）。
@@ -216,10 +217,22 @@ def release_notes(repo, tag):
              and "data-view-component" not in ln]
     return "\n".join(lines)[:2000].rstrip()
 
+def _first_release_tag(repo):
+    """全部是 pre-release 的仓库 /releases/latest 落回列表页，取列表里第一个 tag。"""
+    with fetch(f"https://github.com/{repo}/releases") as r:
+        page = r.read().decode("utf-8", "ignore")
+    m = re.search(rf'href="/{re.escape(repo)}/releases/tag/([^"]+)"', page)
+    if not m:
+        raise RuntimeError(f"{repo} releases 列表页找不到 tag")
+    return urllib.parse.unquote(m.group(1))
+
 def latest_tag(repo):
     try:
         with fetch(f"https://github.com/{repo}/releases/latest") as r:
-            return r.geturl().rstrip("/").split("/")[-1]
+            tag = r.geturl().rstrip("/").split("/")[-1]
+        if tag == "releases":  # 全 pre-release：回退取列表第一个
+            tag = _first_release_tag(repo)
+        return tag
     except Exception:
         return None
 
@@ -231,10 +244,14 @@ def _is_generic(text, name, repo):
 def latest_assets(repo):
     with fetch(f"https://github.com/{repo}/releases/latest") as r:
         tag = r.geturl().rstrip("/").split("/")[-1]
-    with fetch(f"https://github.com/{repo}/releases/expanded_assets/{tag}") as r:
+    if tag == "releases":  # 全 pre-release：回退取列表第一个 tag
+        tag = _first_release_tag(repo)
+    with fetch(f"https://github.com/{repo}/releases/expanded_assets/{urllib.parse.quote(tag, safe='')}") as r:
         html = r.read().decode("utf-8", "ignore")
     urls = ["https://github.com" + u for u in
             re.findall(r'href="(/[^"]+/releases/download/[^"]+)"', html)]
+    if not urls:
+        raise RuntimeError(f"{repo} {tag} expanded_assets 无资产")
     return tag, urls
 
 def head(url):
@@ -294,6 +311,9 @@ old_sha.setdefault(
 old_sha.setdefault(
     "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.1.1/GitHubStore.ipa",
     "a2627936cd55c93cd8f90ed010948452f331891f95094e672faabb7dd1960917")
+old_sha.setdefault(
+    "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+    "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9")
 old_sha.setdefault(
     "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
     "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562")

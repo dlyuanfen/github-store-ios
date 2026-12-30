@@ -6,8 +6,42 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2026-12-30T07:44:26+08:00",
+  "updatedAt": "2026-12-30T08:38:02+08:00",
   "apps": [
+    {
+      "name": "Cyanide Terminus",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "subtitle": "Supported devices",
+      "localizedDescription": "Private Cyanide 2.0 / Terminus iOS 27 development.\nSupported devices\nSelected iPhones on iOS 27.0 – 27.2.1, through the Terminus ANE primitive. Each model and build needs its own offsets, so only the ones listed here work.\n 🧪 Terminus (beta) Tweaks confirmed with Beta 5 or 6: iPhone 11 Pro on 27.2.1; iPhone 12 and 12 Pro on 27.0.1; iPhone 13 on 27.0; iPhone 14 on 27.0.1; iPhone 15 Pro Max on 27.2 and 27.2.1; iPhone 16, 16 Pro and 16 Pro Max on 27.2.1; iPhone 17 on 27.0; iPhone 17 Pro on 27.0 and 27.2.1; iPhone 17 Pro Max on 27.0 and 27.0.1; iPhone Air on 27.0.1; iPhone 18 Pro on 27.0.1 and 27.2.1; iPhone 18 Pro Max on 27.2 and 27.2.1; iPad Air 5 (iPad13,17) on 27.0 and 27.0.1; see Beta 7. The rows below may still",
+      "iconURL": "https://github.com/kolbicz.png",
+      "tintColor": "0A84FF",
+      "category": "utilities",
+      "version": "2.0.9",
+      "versionDate": "2026-12-29T21:34:06Z",
+      "versionDescription": "Cyanide Terminus — Beta 7\n⚠️ Still an early beta. On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\nBeta 7 brings live tweaks, CarPlay without Siri, Powercuff and App Decrypt to iOS 27. Carrier Alias is new, Double-Tap to Lock should keep working after you install apps, and Supervision works again. It should also stop the restarts on the iPhone 15 Pro and 15 Pro Max with iOS 27.0.1.\nThe app shows this beta as version 2.0.9. Beta 6 was 2.0.8. On the Home Screen it is now called Cyanide Terminus .\nBefore you update: close Cyanide, restart your device, then install Beta 7 over Beta 6. Install it normally, not in LiveContainer.\nOn iOS 17.0 – 18.7.1 or 26.0 – 26.0.1? Use Cyanide 1.x instead. Don't install Beta 7 there: it replaces Cyanide 1.x and only shows you where to get it.\nDon't update to iOS 27.3. Apple closed the hole there. Cyanide only runs on iOS 27.0 to 27.2.1.\nNew on iOS 27\nMost of these haven't been confirmed on many devices yet. Try them one at a time and tell us how it went.\n- Live tweaks: StatBar, NSBar, NiceBar Lite, Axon Lite, Gravity Lite, Themer, SnowBoard Lite, LiveWP, Stage Strip, QuickLoader and repo tweaks can be turned on again. Cyanide has to stay open in the background for them, so it turns Keep Alive back on. Turn live tweaks off before you close Cyanide. Otherwise the Home Screen can freeze until iOS restarts it. Start with a single one: so far only Gravity Lite has been confirmed, in a short test on the iPhone 17 Pro Max with 27.0.1.\n- CarPlay without Siri: use CarPlay while Siri is turned off. Apply it once per connection, while the car is connected.\n- Powercuff: slows down the CPU and GPU to keep the device cooler. Apply it on its own, not together with other tweaks. It lasts until you restart.\n- App Decrypt: makes a decrypted",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+      "size": 7961073,
+      "sha256": "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "buildVersion": "2000009",
+          "date": "2026-12-29T21:34:06Z",
+          "localizedDescription": "Cyanide Terminus — Beta 7\n⚠️ Still an early beta. On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\nBeta 7 brings live tweaks, CarPlay without Siri, Powercuff and App Decrypt to iOS 27. Carrier Alias is new, Double-Tap to Lock should keep working after you install apps, and Supervision works again. It should also stop the restarts on the iPhone 15 Pro and 15 Pro Max with iOS 27.0.1.\nThe app shows this beta as version 2.0.9. Beta 6 was 2.0.8. On the Home Screen it is now called Cyanide Terminus .\nBefore you update: close Cyanide, restart your device, then install Beta 7 over Beta 6. Install it normally, not in LiveContainer.\nOn iOS 17.0 – 18.7.1 or 26.0 – 26.0.1? Use Cyanide 1.x instead. Don't install Beta 7 there: it replaces Cyanide 1.x and only shows you where to get it.\nDon't update to iOS 27.3. Apple closed the hole there. Cyanide only runs on iOS 27.0 to 27.2.1.\nNew on iOS 27\nMost of these haven't been confirmed on many devices yet. Try them one at a time and tell us how it went.\n- Live tweaks: StatBar, NSBar, NiceBar Lite, Axon Lite, Gravity Lite, Themer, SnowBoard Lite, LiveWP, Stage Strip, QuickLoader and repo tweaks can be turned on again. Cyanide has to stay open in the background for them, so it turns Keep Alive back on. Turn live tweaks off before you close Cyanide. Otherwise the Home Screen can freeze until iOS restarts it. Start with a single one: so far only Gravity Lite has been confirmed, in a short test on the iPhone 17 Pro Max with 27.0.1.\n- CarPlay without Siri: use CarPlay while Siri is turned off. Apply it once per connection, while the car is connected.\n- Powercuff: slows down the CPU and GPU to keep the device cooler. Apply it on its own, not together with other tweaks. It lasts until you restart.\n- App Decrypt: makes a decrypted",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+          "size": 7961073,
+          "sha256": "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Cyanide uses your location to show local weather in NiceBar Lite."
+        }
+      }
+    },
     {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
@@ -5800,6 +5834,17 @@
   ],
   "ipas": [
     {
+      "id": "com.zeroxjf.ios-cyanide1",
+      "name": "Cyanide Terminus",
+      "filename": "Cyanide-2.0.9-beta7.ipa",
+      "version": "2.0.9",
+      "fileSize": 7961073,
+      "sha256": "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+      "updatedAt": "2026-12-29T21:34:06Z",
+      "changelog": "Cyanide Terminus — Beta 7\n⚠️ Still an early beta. On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\nBeta 7 brings live tweaks, CarPlay without Siri, Powercuff and App Decrypt to iOS 27. Carrier Alias is new, Double-Tap to Lock should keep working after you install apps, and Supervision works again. It should also stop the restarts on the iPhone 15 Pro and 15 Pro Max with iOS 27.0.1.\nThe app shows this beta as version 2.0.9. Beta 6 was 2.0.8. On the Home Screen it is now called Cyanide Terminus .\nBefore you update: close Cyanide, restart your device, then install Beta 7 over Beta 6. Install it normally, not in LiveContainer.\nOn iOS 17.0 – 18.7.1 or 26.0 – 26.0.1? Use Cyanide 1.x instead. Don't install Beta 7 there: it replaces Cyanide 1.x and only shows you where to get it.\nDon't update to iOS 27.3. Apple closed the hole there. Cyanide only runs on iOS 27.0 to 27.2.1.\nNew on iOS 27\nMost of these haven't been confirmed on many devices yet. Try them one at a time and tell us how it went.\n- Live tweaks: StatBar, NSBar, NiceBar Lite, Axon Lite, Gravity Lite, Themer, SnowBoard Lite, LiveWP, Stage Strip, QuickLoader and repo tweaks can be turned on again. Cyanide has to stay open in the background for them, so it turns Keep Alive back on. Turn live tweaks off before you close Cyanide. Otherwise the Home Screen can freeze until iOS restarts it. Start with a single one: so far only Gravity Lite has been confirmed, in a short test on the iPhone 17 Pro Max with 27.0.1.\n- CarPlay without Siri: use CarPlay while Siri is turned off. Apply it once per connection, while the car is connected.\n- Powercuff: slows down the CPU and GPU to keep the device cooler. Apply it on its own, not together with other tweaks. It lasts until you restart.\n- App Decrypt: makes a decrypted"
+    },
+    {
       "id": "com.jbdotparty.Erosion",
       "name": "Erosion-CN",
       "filename": "Erosion_v1.0.19_Bilingual.ipa",
@@ -5915,7 +5960,7 @@
       "filename": "Hongguo-iOS-0.2.2-unsigned.ipa",
       "version": "0.2.2",
       "fileSize": 4545893,
-      "sha256": null,
+      "sha256": "f2f6452256669cf830c9efafc8aaa4d1b26b719da561c2f6a98e976a29dad56c",
       "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
       "updatedAt": "2026-12-16T15:32:37Z",
       "changelog": "修复部分剧集无法开始播放、声音偏小以及返回首页后试看进度丢失的问题。\n首页新增「真人剧」，发现页支持左右滑动切换频道。片单新增「概览」和「追更」，可在「我的」查看观看统计。\n支持 0.5× 至 3× 无级调速、画面比例切换、横屏调节亮度和音量，以及边看边读评论。\n优化首页续播、推荐预加载、云端收藏和真人剧预约，支持境外手机号验证码登录。\n未签名 IPA，需使用本人的证书签名后安装。"
