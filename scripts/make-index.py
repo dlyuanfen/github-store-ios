@@ -93,9 +93,9 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
     "dlyuanfen/github-store-ios": ("GitHub 仓库商店", "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
         "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
         "24292F", "utilities", "16.0", "2", None, {}),
-    "dlyuanfen/aixuexi-ios": ("拼音与数学学习", "爱学习：小朋友的学习 App。拼音课程地图 63 课、拼读小课堂、拼音测验、跟读闯关读对表扬、拼音小练习与小游戏、奖杯墙；数学 15 种一年级题型点选答题；内置标准普通话语音，点读发音标准清晰。",
+    "dlyuanfen/aixuexi-ios": ("拼音与数学学习", "爱学习：小朋友的学习 App。拼音课程地图 63 课、拼读小课堂、拼音测验、跟读闯关读对表扬、独立游戏乐园 20 个动态游戏（拖拽拼读、声调滑梯、过河搭桥、拼音消消乐、喂小熊猫、拼音大转盘、记忆翻牌、凑十搬苹果等）、陪学小熊猫撒花表扬、奖杯墙；数学 15 种一年级题型点选答题；内置标准普通话语音，点读发音标准清晰。",
         "https://raw.githubusercontent.com/dlyuanfen/aixuexi-ios/main/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-        "FF9500", "education", "17.0", "11", None,
+        "FF9500", "education", "17.0", "12", None,
         {"NSMicrophoneUsageDescription": "爱学习需要使用麦克风，听小朋友跟读拼音，读对了会表扬他。",
          "NSSpeechRecognitionUsageDescription": "爱学习需要语音识别，判断小朋友跟读得对不对，读对了会表扬他。"}),
 }
@@ -338,6 +338,12 @@ old_sha.setdefault(
 old_sha.setdefault(
     "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.4.3/Aixuexi.ipa",
     "8a21b077fe5620c814970c9c9642328d2eb033355fd8a9598ded9bf795f30365")
+old_sha.setdefault(
+    "https://github.com/dlyuanfen/yuedu/releases/download/v1.6.15/yuedu.ipa",
+    "7f9ef91382f0c7ca330d6d25621a6c2853532e989595afba9ea0e98308b88c31")
+old_sha.setdefault(
+    "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.5.0/Aixuexi.ipa",
+    "632b2d07ba04a24d62c393de8fc81e51170a02167bde288189290f76399acd4b")
 
 plugins, ipas, apps = [], [], []
 
