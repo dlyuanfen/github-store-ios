@@ -6,7 +6,7 @@
   "iconURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/GitHubStore/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
   "tintColor": "0A84FF",
   "sourceURL": "https://raw.githubusercontent.com/dlyuanfen/github-store-ios/main/index.json",
-  "updatedAt": "2027-01-01T01:06:36+08:00",
+  "updatedAt": "2027-01-01T01:42:50+08:00",
   "apps": [
     {
       "name": "Cyanide Terminus",
@@ -327,21 +327,21 @@
       "iconURL": "https://raw.githubusercontent.com/OOIUa/hongguo-ios/main/distribution/icon.png",
       "tintColor": "FF3B30",
       "category": "entertainment",
-      "version": "1.3.0",
-      "versionDate": "2026-12-30T19:44:04Z",
-      "versionDescription": "新增功能：追剧单剧同步到账号；账号页收藏与预约按钮对齐，相关作品以卡片展示；播放进度条显示缓冲进度，播放器底栏布局优化，横竖屏进度条颜色统一；弹幕轨道分布优化；已看分集在选集面板中置灰；剧评列表与总数按整剧统计。问题修复：解锁后自动重试读取账号数据；续播拖回时弹幕正常显示；播放进度重复上报修复，失败时可手动重试；画中画中断后恢复可继续播放下一集；详情页评分不再跳变；界面保持固定浅色。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦、横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。",
-      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.0/hongguo.ipa",
-      "size": 8214789,
-      "sha256": "b8ce81b4ee909ba3fa3c1c1bde986fa54ac71a1fe0c7c71a9ea34c519b135c08",
+      "version": "1.3.1",
+      "versionDate": "2026-12-31T17:37:24Z",
+      "versionDescription": "新增功能：选集已看灰色、未看橙色、正在播放高亮，打开选集自动定位当前集；追剧更新提醒（追更日历开启后，打开应用检查发现新集通知一次）；集数更新日历（追更日历按有更新未看/连载中/已追平已完结分组，显示更新频率）；继续观看显示剩余集数，追平显示已追平。问题修复：播放失败自动换线路重试范围扩大（取流空响应、片源暂时不可用、视频文件不完整等自动换线重试并提示）。保留无底栏、继续胶囊与小房子、界面固定浅色、季数选季、弹幕、画中画续播、iPad 布局。",
+      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.1/hongguo.ipa",
+      "size": 8244026,
+      "sha256": "3ce4c375e5d8321329035a09e1bd738dd12e1591362fe041dd7cb0bf21388d16",
       "versions": [
         {
-          "version": "1.3.0",
-          "buildVersion": "13",
-          "date": "2026-12-30T19:44:04Z",
-          "localizedDescription": "新增功能：追剧单剧同步到账号；账号页收藏与预约按钮对齐，相关作品以卡片展示；播放进度条显示缓冲进度，播放器底栏布局优化，横竖屏进度条颜色统一；弹幕轨道分布优化；已看分集在选集面板中置灰；剧评列表与总数按整剧统计。问题修复：解锁后自动重试读取账号数据；续播拖回时弹幕正常显示；播放进度重复上报修复，失败时可手动重试；画中画中断后恢复可继续播放下一集；详情页评分不再跳变；界面保持固定浅色。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦、横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。",
-          "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.0/hongguo.ipa",
-          "size": 8214789,
-          "sha256": "b8ce81b4ee909ba3fa3c1c1bde986fa54ac71a1fe0c7c71a9ea34c519b135c08",
+          "version": "1.3.1",
+          "buildVersion": "14",
+          "date": "2026-12-31T17:37:24Z",
+          "localizedDescription": "新增功能：选集已看灰色、未看橙色、正在播放高亮，打开选集自动定位当前集；追剧更新提醒（追更日历开启后，打开应用检查发现新集通知一次）；集数更新日历（追更日历按有更新未看/连载中/已追平已完结分组，显示更新频率）；继续观看显示剩余集数，追平显示已追平。问题修复：播放失败自动换线路重试范围扩大（取流空响应、片源暂时不可用、视频文件不完整等自动换线重试并提示）。保留无底栏、继续胶囊与小房子、界面固定浅色、季数选季、弹幕、画中画续播、iPad 布局。",
+          "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.1/hongguo.ipa",
+          "size": 8244026,
+          "sha256": "3ce4c375e5d8321329035a09e1bd738dd12e1591362fe041dd7cb0bf21388d16",
           "minOSVersion": "16.0"
         }
       ],
@@ -5960,15 +5960,15 @@
       "id": "hongguo",
       "name": "红果",
       "filename": "hongguo.gnoixplugin",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "红果短剧app与Gnoix 插件：短剧播放、追剧、收藏与离线缓存.\n红果短剧客户端，Gnoix 插件与独立 IPA 同仓发布，当前版本 1.3.1。\n下载 hongguo.gnoixplugin 导入 Gnoix 即可。更新在 Gnoix 插件管理里\n完成（manifest 的 updateURL 指向本仓库 raw update.json），\n更新走本仓库通道。\n同一 Release 另有独立版 hongguo.ipa（bundle\ncom.dlyuanfen.hongguo，与插件同版本同 UI、小房子导航保留，\n无签名需自行签名安装；数据在 App 自己沙盒，与插件互不相通）。\nIPA 更新通道为本仓库 raw update-ipa.json。",
       "apiVersion": 1,
       "entryClass": "HongguoPluginEntry",
-      "fileSize": 6717169,
-      "sha256": "f590ac395764849cfbc383cea93f13e452961dfdfef70a73e7695c4aef6b85f9",
-      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.0/hongguo.gnoixplugin",
-      "updatedAt": "2026-12-30T19:44:02Z",
-      "changelog": "新增功能：追剧单剧同步到账号；账号页收藏与预约按钮对齐，相关作品以卡片展示；播放进度条显示缓冲进度，播放器底栏布局优化，横竖屏进度条颜色统一；弹幕轨道分布优化；已看分集在选集面板中置灰；剧评列表与总数按整剧统计。问题修复：解锁后自动重试读取账号数据；续播拖回时弹幕正常显示；播放进度重复上报修复，失败时可手动重试；画中画中断后恢复可继续播放下一集；详情页评分不再跳变；界面保持固定浅色。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦、横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。"
+      "fileSize": 6751519,
+      "sha256": "c4fd10c761ac10c82c49f6abd2f5e7c7e399fdd49649af4f2f32d819ec2eb32e",
+      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.1/hongguo.gnoixplugin",
+      "updatedAt": "2026-12-31T17:37:22Z",
+      "changelog": "新增功能：选集已看灰色、未看橙色、正在播放高亮，打开选集自动定位当前集；追剧更新提醒（追更日历开启后，打开应用检查发现新集通知一次）；集数更新日历（追更日历按有更新未看/连载中/已追平已完结分组，显示更新频率）；继续观看显示剩余集数，追平显示已追平。问题修复：播放失败自动换线路重试范围扩大（取流空响应、片源暂时不可用、视频文件不完整等自动换线重试并提示）。保留无底栏、继续胶囊与小房子、界面固定浅色、季数选季、弹幕、画中画续播、iPad 布局。"
     }
   ],
   "ipas": [
@@ -6053,12 +6053,12 @@
       "id": "com.dlyuanfen.hongguo",
       "name": "红果",
       "filename": "hongguo.ipa",
-      "version": "1.3.0",
-      "fileSize": 8214789,
-      "sha256": "b8ce81b4ee909ba3fa3c1c1bde986fa54ac71a1fe0c7c71a9ea34c519b135c08",
-      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.0/hongguo.ipa",
-      "updatedAt": "2026-12-30T19:44:04Z",
-      "changelog": "新增功能：追剧单剧同步到账号；账号页收藏与预约按钮对齐，相关作品以卡片展示；播放进度条显示缓冲进度，播放器底栏布局优化，横竖屏进度条颜色统一；弹幕轨道分布优化；已看分集在选集面板中置灰；剧评列表与总数按整剧统计。问题修复：解锁后自动重试读取账号数据；续播拖回时弹幕正常显示；播放进度重复上报修复，失败时可手动重试；画中画中断后恢复可继续播放下一集；详情页评分不再跳变；界面保持固定浅色。保留无底栏、继续胶囊与小房子、季数选季、全线重试与小窗解耦、横屏退出画幅修复、透明倍速菜单、与其他应用同时播放、默认静音、倒计时自动重试、自动续播下一季、收藏夹分组、创作者合集、评分标签与同制作方、iPad 布局。"
+      "version": "1.3.1",
+      "fileSize": 8244026,
+      "sha256": "3ce4c375e5d8321329035a09e1bd738dd12e1591362fe041dd7cb0bf21388d16",
+      "downloadURL": "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.1/hongguo.ipa",
+      "updatedAt": "2026-12-31T17:37:24Z",
+      "changelog": "新增功能：选集已看灰色、未看橙色、正在播放高亮，打开选集自动定位当前集；追剧更新提醒（追更日历开启后，打开应用检查发现新集通知一次）；集数更新日历（追更日历按有更新未看/连载中/已追平已完结分组，显示更新频率）；继续观看显示剩余集数，追平显示已追平。问题修复：播放失败自动换线路重试范围扩大（取流空响应、片源暂时不可用、视频文件不完整等自动换线重试并提示）。保留无底栏、继续胶囊与小房子、界面固定浅色、季数选季、弹幕、画中画续播、iPad 布局。"
     },
     {
       "id": "com.dlyuanfen.githubstore",
