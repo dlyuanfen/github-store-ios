@@ -87,7 +87,7 @@ APP_META = {  # 自己的 app: subtitle, 描述, icon, tint, category, minOS, bu
         "0A84FF", "books", "17.0", "2", None, {}),
     "dlyuanfen/hongguo": ("短剧播放器", "红果：短剧客户端 IPA，与 Gnoix 插件同步发布，无底栏小房子导航。",
         "https://raw.githubusercontent.com/OOIUa/hongguo-ios/main/distribution/icon.png",
-        "FF3B30", "entertainment", "16.0", "6", None,
+        "FF3B30", "entertainment", "16.0", "16", None,
         {"NSLocalNetworkUsageDescription": "用于发现同一局域网内的 DLNA 电视，在你选择设备后投放当前剧集。",
          "NSPhotoLibraryAddUsageDescription": "用于把红果账号登录二维码保存到相册，便于在另一台设备上扫码。"}),
     "dlyuanfen/github-store-ios": ("GitHub 仓库商店", "浏览/搜索 GitHub 仓库，下载 IPA 与 Gnoix 插件，关注仓库有新版时提醒。",
@@ -344,6 +344,13 @@ old_sha.setdefault(
 old_sha.setdefault(
     "https://github.com/dlyuanfen/aixuexi-ios/releases/download/v1.5.0/Aixuexi.ipa",
     "632b2d07ba04a24d62c393de8fc81e51170a02167bde288189290f76399acd4b")
+old_sha.setdefault(
+    "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.3/hongguo.ipa",
+    "8515f61e1aebb2a2db365fbd37c588ea9d4dfa13d1fefdb73b1818735d618886")
+
+old_sha.setdefault(
+    "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.3/hongguo.gnoixplugin",
+    "777edaa7edb164ba93d570b5b53d78688007d45039a2fa8b4ee075c8def9913b")
 
 plugins, ipas, apps = [], [], []
 
