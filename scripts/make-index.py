@@ -28,6 +28,7 @@ TOP_PLUGIN = ("oilycn/Gnoix-ThreeAppBypassPlugin", "3 App 自动突破",
 # 收藏仓库：repo, 显示名, 优先资产名(子串,None=第一个.ipa), 官方源json(有则直接合并其apps[0])
 COLLECTED = [
     ("kolbicz/Cyanide-terminus", "Cyanide Terminus", None, None),
+    ("34306/jinsb", "jinsb", "jinsb.ipa", None),
     ("Kianuni/Erosion-CN", "Erosion-CN", None, "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json"),
     ("Wow-CaiCai/Coda", "Coda", None, "https://github.com/Wow-CaiCai/Coda/releases/latest/download/altstore.json"),
     ("soci-art/3uFPSync-iOS", "3uFPSync", None, None),
@@ -349,8 +350,18 @@ old_sha.setdefault(
     "8515f61e1aebb2a2db365fbd37c588ea9d4dfa13d1fefdb73b1818735d618886")
 
 old_sha.setdefault(
+    "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+    "a5b367decdc5200188dce352573f4608b6ce6b6a1377c5a6f6ea1e39dcf3163b")
+old_sha.setdefault(
     "https://github.com/dlyuanfen/hongguo/releases/download/v1.3.3/hongguo.gnoixplugin",
     "777edaa7edb164ba93d570b5b53d78688007d45039a2fa8b4ee075c8def9913b")
+
+# 收藏条目中文说明覆盖：repo -> (subtitle, 描述, {版本: 更新说明})
+COLLECTED_META = {
+    "34306/jinsb": ("插件注入与软件源", "jinsb：iOS 27 插件注入工具，支持软件源添加插件、向应用注入插件、内置去广告插件，注入效果持续到目标应用关闭。", {
+        "2.7.0": "新增功能：\n- 最多同时注入 10 个应用，关闭的应用可再次注入。\n- 脚本 setPref() 在独立运行时也可用，超过 192KB 的脚本也可独立保留。\n- 插件源支持用 Logos 编写插件。\n问题修复：\n- 键盘插件不再导致键盘进程数秒后结束。\n- 关闭 ClipLog 且其列表打开时，SpringBoard 不再崩溃。\n- 更新已关闭的插件后保持关闭状态。\n- 系统自带应用在注入前直接拒绝。\n- 后台启动超时自动重试；插件运行时注销桌面更可靠。",
+    }),
+}
 
 plugins, ipas, apps = [], [], []
 
@@ -376,6 +387,11 @@ def add_ipa(repo, name, url, developer, meta=None, app_entry=None, tag=None, cha
         bundle = pl.get("CFBundleIdentifier") or f"unknown.{repo.replace('/', '.').lower()}"
         ver = pl.get("CFBundleShortVersionString")
         changelog = notes
+        _cm = COLLECTED_META.get(repo)
+        if _cm:
+            subtitle_m, desc_m = _cm[0], _cm[1]
+            if ver in _cm[2]:
+                changelog = _cm[2][ver]
         subtitle, desc, icon, tint, category, min_os, build, actual, privacy = meta or (
             subtitle_m or name, desc_m or f"{name}（{repo}），来自作者 GitHub Release。",
             f"https://github.com/{repo.split('/')[0]}.png", "0A84FF", "utilities",
