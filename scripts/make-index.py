@@ -359,13 +359,16 @@ old_sha.setdefault(
 old_sha.setdefault(
     "https://github.com/dlyuanfen/freeside-cn/releases/download/v1.0.2/Freeside.ipa",
     "650cc9b120f623414a17467ff5f87b174ab15457ce37bec1d9542ebdc868aad6")
+old_sha.setdefault(
+    "https://github.com/dlyuanfen/freeside-cn/releases/download/v1.0.2-build19/Freeside.ipa",
+    "a5ca46b41aeb96a420522ae0fd2b7d5b6528047045a4b63959ef965f637837ca")
 
 # 收藏条目中文说明覆盖：repo -> (subtitle, 描述, {版本: 更新说明})
 COLLECTED_ICON = {
     "dlyuanfen/freeside-cn": "https://raw.githubusercontent.com/dlyuanfen/freeside-cn/main/Freeside/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
 }
 COLLECTED_META = {
-    "dlyuanfen/freeside-cn": ("机端签名安装 · 中文界面", "汉化版：Freeside 全界面简体中文，机端 IPA 签名与安装工具。在 iPhone 上直接签名、安装 IPA，默认复用同一描述文件安装，不占额外 App ID 名额；描述文件过期放松，不用 7 天续签。支持软件源、资料库、更新与覆盖安装、卸载；安装前可改应用名、包名、版本号、替换图标、注入 dylib/deb 插件、移除扩展或 Watch 应用；可用免费或付费 Apple ID 在机端创建开发证书，也可导入已有证书文件；内置常用软件源、实时日志与注销桌面工具。发布包为未签名 IPA，需用自己的身份签名后安装，装好后把同一套证书与描述文件导入应用内；首次写入过期放松偏好后需重启一次手机，之后每次重启打开应用开启设备访问。目标系统 iOS 27.0.1，其他版本为实验性。当前源内为 1.0.2（构建 17）。", {
+    "dlyuanfen/freeside-cn": ("机端签名安装 · 中文界面", "汉化版：Freeside 全界面简体中文，机端 IPA 签名与安装工具。在 iPhone 上直接签名、安装 IPA，默认复用同一描述文件安装，不占额外 App ID 名额；描述文件过期放松，不用 7 天续签。支持软件源、资料库、更新与覆盖安装、卸载；安装前可改应用名、包名、版本号、替换图标、注入 dylib/deb 插件、移除扩展或 Watch 应用；可用免费或付费 Apple ID 在机端创建开发证书，也可导入已有证书文件；内置常用软件源、实时日志与注销桌面工具。发布包为未签名 IPA，需用自己的身份签名后安装，装好后把同一套证书与描述文件导入应用内；首次写入过期放松偏好后需重启一次手机，之后每次重启打开应用开启设备访问。目标系统 iOS 27.0.1，其他版本为实验性。当前源内为 1.0.2（构建 19）。", {
         "1.0.2": "新增功能：\n- 全界面简体中文：主页、应用、软件源、安装选项、证书与配对流程、错误提示与权限说明。\n- 更新检查指向本仓库。\n- 构建 19 设置页新增「清理缓存」：扫描并清理系统侧 ANE 克隆与临时残留，显示可清理大小，确认后删除；设备访问运行中会提示重启后再清理，不影响已装应用、证书与描述文件。\n问题修复：\n- 构建 18 修复系统数据持续增长：模型卸载成功后清理系统侧 ANE 克隆目录，清理结果写入日志。\n- 日志超过 5 MB 自动轮转，不再无限增长。\n- 安装结束自动删除重签包副本；启动时清理签名临时残留与超过一天的替换备份。\n- 资料库删除应用后，撤销窗口过期即删除对应 IPA 文件。",
     }),
     "34306/jinsb": ("插件注入与软件源", "jinsb：iOS 27 插件注入工具，支持软件源添加插件、向应用注入插件、内置去广告插件，注入效果持续到目标应用关闭。", {
